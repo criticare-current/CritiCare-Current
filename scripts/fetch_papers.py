@@ -11,7 +11,7 @@ from google.genai import types
 EMAIL = os.environ.get("CONTACT_EMAIL", "your-email@example.com")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 GEMINI_MODEL = "gemini-2.5-flash-lite"
-LOOKBACK_DAYS = 7
+LOOKBACK_DAYS = 365
 MIN_IMPACT = 1.0
 OUTPUT_PATH = Path("data/articles.json")
 
