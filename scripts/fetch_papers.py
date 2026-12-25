@@ -87,8 +87,12 @@ def fetch_openalex_icu():
     since_date = (datetime.now(timezone.utc) - timedelta(days=LOOKBACK_DAYS)).strftime("%Y-%m-%d")
     url = "https://api.openalex.org/works"
     params = {
-        "search": ICU_SEARCH,
-        "filter": f"from_publication_date:{since_date},type:article,primary_location.source.type:journal",
+        "filter": (
+            f"title_and_abstract.search:{ICU_SEARCH},"
+            f"from_publication_date:{since_date},"
+            "type:article,"
+            "primary_location.source.type:journal"
+        ),
         "sort": "publication_date:desc",
         "per-page": 100,
         "mailto": EMAIL,
