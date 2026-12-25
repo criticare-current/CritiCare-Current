@@ -89,12 +89,15 @@ def summarize_with_gemini(title, journal, abstract):
 
 
 def fetch_openalex_icu():
-    since_date = (datetime.now(timezone.utc) - timedelta(days=LOOKBACK_DAYS)).strftime("%Y-%m-%d")
+    now = datetime.now(timezone.utc)
+    since_date = (now - timedelta(days=LOOKBACK_DAYS)).strftime("%Y-%m-%d")
+    today_date = now.strftime("%Y-%m-%d")
     url = "https://api.openalex.org/works"
     params = {
         "filter": (
             f"title_and_abstract.search:{ICU_SEARCH},"
             f"from_publication_date:{since_date},"
+            f"to_publication_date:{today_date},"
             "type:article,"
             "primary_location.source.type:journal"
         ),
