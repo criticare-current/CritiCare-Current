@@ -27,6 +27,13 @@ CORE_TERMS = [
     "renal replacement", "delirium", "prone positioning", "tracheostomy",
     "cardiogenic shock", "hemodynamic"
 ]
+EXCLUDE_TERMS = [
+    "neonat", "nicu", "newborn", "preterm", "premature infant",
+    "low birth weight", "vlbw", "elbw", "infant", "perinatal",
+    "gestational", "birth weight", "maternal", "fetal", "foetal",
+    "pediatric", "paediatric", "picu", "childhood", "children",
+    "neonate", "neonates"
+]
 
 HEADERS = {"User-Agent": f"CritiCareCurrent/1.0 (mailto:{EMAIL})"}
 source_impact_cache = {}
@@ -143,6 +150,13 @@ def main():
 
         if not any(term in text_blob for term in CORE_TERMS):
             continue
+        text_blob = f"{title_text.lower()} {abstract.lower()} {journal_name.lower()}"
+
+        if not any(term in text_blob for term in CORE_TERMS):
+            continue
+
+        if any(term in text_blob for term in EXCLUDE_TERMS):
+            continue    
 
         oa_info = w.get("open_access") or {}
         is_oa = bool(oa_info.get("is_oa"))
