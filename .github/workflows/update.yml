@@ -1,0 +1,38 @@
+name: Update CritiCare Current Feed
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # Runs automatically every day at 08:00 AM AST (05:00 UTC)
+  workflow_dispatch:       # Gives you a manual "Run workflow" button
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests google-genai
+
+      - name: Fetch OpenAlex + Gemini summaries
+        env:
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/fetch_papers.py
+
+      - name: Commit updated articles.json
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/articles.json
+          git diff --staged --quiet || git commit -m "chore: update CritiCare Current articles $(date -u +%Y-%m-%d)"
+          git push
