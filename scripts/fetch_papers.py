@@ -10,9 +10,9 @@ from google.genai import types
 # --- SETTINGS ---
 EMAIL = os.environ.get("CONTACT_EMAIL", "your-email@example.com")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
-GEMINI_MODEL = "gemini-2.5-flash-lite"  # Free tier model for fast summaries
-LOOKBACK_DAYS = 365                       # Looks back 7 days so nothing is missed
-MIN_IMPACT = 1.0                        # OpenAlex 2yr_mean_citedness (mirrors IF)
+GEMINI_MODEL = "gemini-2.5-flash-lite"
+LOOKBACK_DAYS = 7
+MIN_IMPACT = 1.0
 OUTPUT_PATH = Path("data/articles.json")
 
 ICU_SEARCH = (
@@ -20,13 +20,20 @@ ICU_SEARCH = (
     'OR "ARDS" OR "mechanical ventilation" OR "ECMO" OR "vasopressor" OR "extubation")'
 )
 
+CORE_TERMS = [
+    "intensive care", "critical care", "icu", "sepsis", "septic shock",
+    "ards", "acute respiratory distress", "mechanical ventilation", "ecmo",
+    "vasopressor", "norepinephrine", "extubation", "intubation", "crrt",
+    "renal replacement", "delirium", "prone positioning", "tracheostomy",
+    "cardiogenic shock", "hemodynamic"
+]
+
 HEADERS = {"User-Agent": f"CritiCareCurrent/1.0 (mailto:{EMAIL})"}
 source_impact_cache = {}
 gemini_client = genai.Client(api_key=GEMINI_API_KEY) if GEMINI_API_KEY else None
 
 
 def get_journal_impact(source_id):
-    """Checks and caches a journal's 2-year citation impact from OpenAlex."""
     if not source_id:
         return 0.0
     if source_id in source_impact_cache:
@@ -47,7 +54,6 @@ def get_journal_impact(source_id):
 
 
 def reconstruct_abstract(inverted_index):
-    """Converts OpenAlex abstract format into normal readable text."""
     if not inverted_index:
         return ""
     words = {}
@@ -58,7 +64,6 @@ def reconstruct_abstract(inverted_index):
 
 
 def summarize_with_gemini(title, journal, abstract):
-    """Generates a 3-bullet PICO + Bottom Line summary using Gemini free tier."""
     if not gemini_client or not abstract:
         return ""
     prompt = (
@@ -127,25 +132,19 @@ def main():
         impact = get_journal_impact(source.get("id"))
 
         if impact <= MIN_IMPACT:
-            continue  # Skip journals with 2-year impact <= 1.0
+            continue
+
+        abstract = reconstruct_abstract(w.get("abstract_inverted_index"))
+        title_text = w.get("title") or "Untitled"
+        text_blob = f"{title_text.lower()} {abstract.lower()}"
+
+        if not any(term in text_blob for term in CORE_TERMS):
+            continue
 
         oa_info = w.get("open_access") or {}
         is_oa = bool(oa_info.get("is_oa"))
         oa_url = oa_info.get("oa_url") or loc.get("pdf_url") or ""
         doi = (w.get("doi") or "").replace("https://doi.org/", "")
-        abstract = reconstruct_abstract(w.get("abstract_inverted_index"))
-        # Skip papers that don't truly focus on ICU/critical care
-        title_lower = (w.get("title") or "").lower()
-        text_blob = f"{title_lower} {abstract.lower()}"
-        CORE_TERMS = [
-          "intensive care", "critical care", "icu", "sepsis", "septic shock",
-          "ards", "acute respiratory distress", "mechanical ventilation", "ecmo",
-          "vasopressor", "norepinephrine", "extubation", "intubation", "crrt",
-          "renal replacement", "delirium", "prone positioning", "tracheostomy",
-          "cardiogenic shock", "hemodynamic"
-       ]
-       if not any(term in text_blob for term in CORE_TERMS):
-          continue
 
         authorships = w.get("authorships") or []
         first_author = ""
@@ -153,16 +152,15 @@ def main():
             name = (authorships[0].get("author") or {}).get("display_name") or ""
             first_author = name + (" et al." if len(authorships) > 1 else "")
 
-        # Generate AI summary for new papers (limit to 15 per run for free tier)
         ai_summary = ""
         if gemini_client and abstract and kept < 15:
-            ai_summary = summarize_with_gemini(w.get("title") or "", journal_name, abstract)
+            ai_summary = summarize_with_gemini(title_text, journal_name, abstract)
             time.sleep(6.5)
 
         existing[work_id] = {
             "id": work_id,
             "doi": doi,
-            "title": w.get("title") or "Untitled",
+            "title": title_text,
             "journal": journal_name,
             "impact_proxy": round(impact, 2),
             "authors": first_author,
@@ -178,7 +176,7 @@ def main():
         existing.values(),
         key=lambda x: (x.get("pub_date", ""), x.get("impact_proxy", 0)),
         reverse=True,
-    )[:1000]
+    )[:200]
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     payload = {
