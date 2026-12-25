@@ -11,7 +11,7 @@ from google.genai import types
 EMAIL = os.environ.get("CONTACT_EMAIL", "your-email@example.com")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 GEMINI_MODEL = "gemini-2.5-flash-lite"  # Free tier model for fast summaries
-LOOKBACK_DAYS = 7                       # Looks back 7 days so nothing is missed
+LOOKBACK_DAYS = 365                       # Looks back 7 days so nothing is missed
 MIN_IMPACT = 1.0                        # OpenAlex 2yr_mean_citedness (mirrors IF)
 OUTPUT_PATH = Path("data/articles.json")
 
@@ -178,7 +178,7 @@ def main():
         existing.values(),
         key=lambda x: (x.get("pub_date", ""), x.get("impact_proxy", 0)),
         reverse=True,
-    )[:200]
+    )[:1000]
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     payload = {
