@@ -134,6 +134,18 @@ def main():
         oa_url = oa_info.get("oa_url") or loc.get("pdf_url") or ""
         doi = (w.get("doi") or "").replace("https://doi.org/", "")
         abstract = reconstruct_abstract(w.get("abstract_inverted_index"))
+        # Skip papers that don't truly focus on ICU/critical care
+        title_lower = (w.get("title") or "").lower()
+        text_blob = f"{title_lower} {abstract.lower()}"
+        CORE_TERMS = [
+          "intensive care", "critical care", "icu", "sepsis", "septic shock",
+          "ards", "acute respiratory distress", "mechanical ventilation", "ecmo",
+          "vasopressor", "norepinephrine", "extubation", "intubation", "crrt",
+          "renal replacement", "delirium", "prone positioning", "tracheostomy",
+          "cardiogenic shock", "hemodynamic"
+       ]
+       if not any(term in text_blob for term in CORE_TERMS):
+          continue
 
         authorships = w.get("authorships") or []
         first_author = ""
