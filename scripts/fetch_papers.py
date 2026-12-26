@@ -95,26 +95,38 @@ def summarize_with_gemini(title, journal, abstract):
         return ""
 
 
+MAX_PAGES = 5  # 5 pages × 100 = up to 500 candidate papers per run
+
 def fetch_openalex_icu():
     now = datetime.now(timezone.utc)
     since_date = (now - timedelta(days=LOOKBACK_DAYS)).strftime("%Y-%m-%d")
     today_date = now.strftime("%Y-%m-%d")
     url = "https://api.openalex.org/works"
-    params = {
-        "filter": (
-            f"title_and_abstract.search:{ICU_SEARCH},"
-            f"from_publication_date:{since_date},"
-            f"to_publication_date:{today_date},"
-            "type:article,"
-            "primary_location.source.type:journal"
-        ),
-        "sort": "publication_date:desc",
-        "per-page": 100,
-        "mailto": EMAIL,
-    }
-    r = requests.get(url, params=params, headers=HEADERS, timeout=30)
-    r.raise_for_status()
-    return r.json().get("results", [])
+    all_results = []
+
+    for page in range(1, MAX_PAGES + 1):
+        params = {
+            "filter": (
+                f"title_and_abstract.search:{ICU_SEARCH},"
+                f"from_publication_date:{since_date},"
+                f"to_publication_date:{today_date},"
+                "type:article,"
+                "primary_location.source.type:journal"
+            ),
+            "sort": "cited_by_count:desc",
+            "per-page": 100,
+            "page": page,
+            "mailto": EMAIL,
+        }
+        r = requests.get(url, params=params, headers=HEADERS, timeout=30)
+        r.raise_for_status()
+        batch = r.json().get("results", [])
+        if not batch:
+            break
+        all_results.extend(batch)
+        time.sleep(0.2)
+
+    return all_results
 
 
 def main():
@@ -155,9 +167,7 @@ def main():
         if not any(term in text_blob for term in CORE_TERMS):
             continue
 
-        if any(term in text_blob for term in EXCLUDE_TERMS):
-            continue    
-
+       
         oa_info = w.get("open_access") or {}
         is_oa = bool(oa_info.get("is_oa"))
         oa_url = oa_info.get("oa_url") or loc.get("pdf_url") or ""
@@ -193,7 +203,7 @@ def main():
         existing.values(),
         key=lambda x: (x.get("pub_date", ""), x.get("impact_proxy", 0)),
         reverse=True,
-    )[:200]
+    )[:500]
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     payload = {
