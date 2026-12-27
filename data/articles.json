@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 11:33 UTC",
-  "count": 475,
+  "updated_at": "2026-12-27 11:41 UTC",
+  "count": 479,
   "articles": [
     {
       "id": "https://openalex.org/W7128908050",
@@ -1563,6 +1563,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7161239969",
+      "doi": "10.1080/19490976.2026.2671382",
+      "title": "Indole-3-carboxaldehyde from Limosilactobacillus reuteri targets the DUSP1/ERK/NOX2/ROS axis to enhance the bactericidal activity of macrophages and protects against sepsis",
+      "journal": "Gut Microbes",
+      "impact_proxy": 18.04,
+      "authors": "Li Z et al.",
+      "pub_date": "2026-05-14",
+      "is_oa": true,
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/19490976.2026.2671382?needAccess=true",
+      "abstract": "The gut microbiota plays a critical regulatory role in the pathogenesis of sepsis, yet the immunomodulatory mechanisms of Limosilactobacillus reuteri (L. reuteri) and its metabolites in sepsis remain to be fully elucidated. This study found that the abundance of intestinal L. reuteri was significantly reduced in patients with bacterial sepsis and showed a negative correlation with disease severity. In a mouse model of sepsis induced by cecal ligation and puncture, fecal microbiota transplantation and live bacterial supplementation further confirmed that live L. reuteri effectively attenuated sepsis progression. Integrated metabolomic and network pharmacological analysis identified indole-3-carboxaldehyde (IAld), a metabolite derived from L. reuteri, which enhances macrophage bactericidal function and alleviates sepsis-associated organ damage. Mechanistically, IAld directly targets DUSP1 in macrophages, inhibits its phosphatase activity, thereby promoting ERK phosphorylation, upregulating NOX2 expression, stimulating reactive oxygen species production, and ultimately enhancing bacterial clearance. Notably, circulating IAld levels in septic patients were significantly inversely correlated with SOFA score, APACHE II score, and arterial lactate levels, and IAld safely enhanced the bactericidal function of human macrophages in vitro. This study is the first to systematically demonstrate that L. reuteri and its metabolite IAld exert a protective effect against sepsis through the DUSP1/ERK/NOX2/ROS axis, providing novel mechanistic insights and potential therapeutic targets for immunometabolic intervention in sepsis.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7161055086",
       "doi": "10.1186/s12951-026-04503-1",
       "title": "Exosomal nanovesicles derived from Atractylodes macrocephala delivering exogenous miRNA-146a-5p for treatment of sepsis-induced acute kidney injury",
@@ -1690,6 +1703,19 @@
       "is_oa": true,
       "oa_url": "https://doi.org/10.1080/15548627.2026.2665391",
       "abstract": "Acute kidney injury (AKI) is a clinically significant syndrome characterized by a rapid decline in renal function, affecting over 50% of patients in intensive care units. Ferroptosis, a recently identified form of regulated cell death, is driven by iron-dependent lipid peroxidation and has been implicated in AKI pathogenesis. Emerging evidence suggests that lipophagy - a selective autophagic degradation of lipid droplets - potentiates ferroptosis, though the upstream regulatory mechanisms remain poorly understood. ESRRA (estrogen related receptor, alpha), a key transcriptional regulator of fatty acid metabolism and macroautophagy/autophagy, may play a critical role in this process. In this study, we identified ESRRA as a pivotal transcription factor in proximal tubular epithelial cells using single-cell transcriptomic analysis. To investigate its functional role, we employed wild-type mice and tubular epithelial cell-specific Esrra deficient mice to establish AKI models. Our findings demonstrated that ESRRA exerted a protective effect by modulating the RAB7-dependent lipophagy-ferroptosis axis. Furthermore, integrating chromatin Immunoprecipitation (ChIP)-seq and JASPAR database analyses, we predicted PIK3CA as a direct transcriptional target of ESRRA. Mechanistically, ESRRA bind to a specific promoter region within Pik3ca, enhancing its expression and subsequently activating the AKT-MTOR signaling pathway, which is required for the suppression of RAB7 mediated lipophagy in renal tubular epithelial cells, thereby attenuating AKI progression. Abbreviations: ACSL4: acyl-CoA synthetase long-chain family member 4; AKI: acute kidney injury; AKT/PKB: Akt serine/threonine kinase; ChIP: chromatin Immunoprecipitation; Cis-AKI: cisplatin-induced acute kidney injury; CI-AKI: contrast-induced acute kidney injury; ER: endoplasmic reticulum; ESRRA: estrogen related receptor, alpha; FFAs: free fatty acids; FA-AKI: folic acids-induced acute kidney injury; GPX4: glutathione peroxidase 4; GSH: glutathione; HK-2 cells: human renal proximal tubular epithelial cells; LDs: lipid droplets; LV: lentivirus; MAP1LC3B/LC3B: microtubule-associated protein 1 light chain 3 beta; MTOR: mechanistic target of rapamycin kinase; PPARGC1A/PGC1-α: PPARG coactivator 1 alpha; PIK3CA: phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha; PLIN2: perilipin 2; PNPLA2/ATGL: patatin-like phospholipase domain containing 2; PT: proximal tubular epithelial cells; PUFA: polyunsaturated fatty acid; RAB7: RAB7, member RAS oncogene family; ROS: reactive oxygen species; SQSTM1: sequestosome 1.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7165480830",
+      "doi": "10.1093/jamiaopen/ooag108",
+      "title": "Understanding uncertainty in large language model predictions of early death in critically ill patients: a conformal prediction approach",
+      "journal": "JAMIA Open",
+      "impact_proxy": 6.91,
+      "authors": "Fatemeh Shah-Mohammadi et al.",
+      "pub_date": "2026-05-05",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1093/jamiaopen/ooag108",
+      "abstract": "Background: Early prediction of in-hospital death remains a significant challenge due to the limited availability of structured data during initial admission. Unstructured clinical notes, which often contain important observations and impressions, are an underutilized resource for real-time risk stratification. While leveraging recent advances in large language models (LLMs) is a promising approach to use this unstructured information, the lack of understanding of the uncertainty of LLM predictions, at the patient level, for such critical forecasts is a serious deterrence for their use in clinical settings. Objective: This study aims to demonstrate the use of conformal prediction to evaluate the effectiveness and confidence in predicting in-hospital death probability for an individual patient using LLMs, specifically GPT-4o and unstructured clinical notes. Methods: We applied conformal prediction to quantify the uncertainty of GPT-4o's zero-shot predictions for in-hospital death, leveraging concatenated clinical notes documented from the first 24 h of intensive care unit (ICU) admission in MIMIC-III for patients with acute kidney failure who were admitted through the emergency department (ED). Results: Across both classes \"in-hospital death\" and \"in-hospital survive,\" the GPT model performed better on the in-hospital death class, achieving precision of 0.52 (95% CI 0.48-0.56), recall of 0.93 (95% CI, 0.90-0.95), and F1-score 0.66 (95% CI, 0.63-0.70). The conformal prediction (CP) framework provided an overall empirical coverage of 90.4%, exceeding the target threshold of 90%. However, class-specific coverage was imbalanced, with 99.7% for the death and 81.1% for the survived class. Conclusions: The model's outputs exhibit overconfidence, particularly in cases of incorrect predictions. Integrating conformal prediction provides a promising approach to quantifying and calibrating uncertainty in large language model outputs for individual patient predictions, thereby enhancing their potential applicability for clinical decision-making.",
       "ai_summary": ""
     },
     {
@@ -2148,6 +2174,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7151392684",
+      "doi": "10.1007/s00134-026-08404-7",
+      "title": "Measuring signatures of host resistance, disease tolerance, and damage in human sepsis: a prospective cohort study",
+      "journal": "Intensive Care Medicine",
+      "impact_proxy": 7.1,
+      "authors": "Arnab Chowdhury et al.",
+      "pub_date": "2026-04-07",
+      "is_oa": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00134-026-08404-7.pdf",
+      "abstract": "PURPOSE: To understand how protein biomarkers in blood and urine that are aligned with host resistance to infection, disease tolerance, and damage are associated with clinical outcomes and sepsis subtypes in community-onset sepsis. METHODS: Adults meeting Sepsis-3 criteria were prospectively enrolled within 6 h of emergency department arrival and assigned clinical subtypes (α, β, γ, δ), using the Sepsis ENdotyping in Emergency CAre (SENECA) approach. Using structured expert ranking with consensus adjudication, 16 plasma and urinary biomarkers obtained from remnant biospecimens were grouped into three mechanistic axes contributing to sepsis pathophysiology: host resistance to infection, disease tolerance, and damage to the host. Biomarkers for each concept were analyzed with principal component analysis as a signature, and multivariable logistic regression tested associations of each signature with 90-day mortality and sepsis subtype membership. RESULTS: Among 444 adults, the mean age was 60 years [SD: 16], the mean SOFA score was 4.3 [SD: 2.3], and 90-day mortality was 17%. After adjustment for age, sex, and race, greater damage to the host was associated with increased 90-day mortality (adjusted odds ratio (aOR) = 1.70; 95% CI 1.38-2.11; p < 0.001), while greater host resistance (aOR = 0.83; 95% CI 0.54-1.10; p = 0.4) and greater disease tolerance (aOR = 0.83; 95% CI 0.68-1.01; p = 0.06) were not. Differences across sepsis subtypes were most pronounced for disease tolerance and damage signatures, where the δ‑type patients exhibited higher damage and lower disease tolerance and the α‑type patients had lower damage and higher disease tolerance. CONCLUSION: Biomarker signatures aligned with host resistance to infection, disease tolerance, and damage to the host, informed by expert consensus, were associated with clinical outcomes and sepsis subtype membership.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7151229760",
       "doi": "10.3390/jcm15072799",
       "title": "Prevalence and Multidrug Resistance of WHO-Priority Bacterial Pathogens in a Romanian Intensive Care Unit",
@@ -2405,6 +2444,19 @@
       "is_oa": true,
       "oa_url": "https://www.jmir.org/2026/1/e72083/PDF",
       "abstract": "BACKGROUND: The prediction of the onset of sepsis, a life-threatening condition resulting from a dysregulated response to an infection, is one of the most common prediction tasks in intensive care-related machine learning research. To assess the performance of such models, different evaluation strategies, including fixed horizon (a single prediction at a set time before onset), peak score (a single prediction using the maximum predicted risk across time), and continuous evaluation (multiple predictions assessed continuously across time), are commonly implemented, but there is no clear consensus on which approach should be used in order to provide clinically meaningful performance evaluation. OBJECTIVE: This study aimed to assess different evaluation approaches of sepsis prediction models trained on a public intensive care dataset applied to German intensive care data. METHODS: In this retrospective, observational cohort study, we assessed the efficacy of machine learning models, pretrained on the Medical Information Mart for Intensive Care IV dataset, when applied to BerlinICU, a multisite German intensive care dataset. To understand the real-world impact of implementing these models, we examined the performance variability across various evaluation strategies. RESULTS: The BerlinICU dataset includes 40,132 intensive care admissions spanning 10 years (2012-2021). Using the latest Sepsis-3 definition, we identified 4134 septic admissions (10.3% prevalence). Application of a temporal convolutional network model to BerlinICU yielded an area under the receiver operating characteristic curve (AUROC) of 0.67 (95% CI 0.66-0.68) for continuous evaluation with a 6-hour prediction horizon, compared with 0.84 (95% CI 0.83-0.85) on the test set of Medical Information Mart for Intensive Care IV. On BerlinICU, peak score evaluation showed a similar AUROC compared with continuous evaluation, while fixed horizon evaluation showed a reduced AUROC of 0.61 (95% CI 0.60-0.62). Onset matching had minimal impact on performance estimates using continuous evaluation or fixed horizon evaluation, but increased estimates for peak score evaluation. Performance metrics improved with shorter prediction horizons across all strategies. CONCLUSIONS: Our results demonstrate that the choice of evaluation strategy has a significant impact on the performance metrics of intensive care prediction models. The same model applied to the same dataset yields markedly different performance metrics depending on the evaluation approach. Therefore, careful selection of the evaluation approach is essential to ensure that the interpretation of performance metrics aligns with clinical intentions and enables meaningful comparisons between studies. In our view, the continuous evaluation approach best reflects the continual monitoring of patients that is performed in real-world clinical practice. In contrast, fixed-horizon and peak score evaluation approaches may produce skewed results when not properly matching the length of stay distributions between sepsis cases and control cases. Especially for peak score evaluation, longer visits tend to produce higher maximum scores because sampling from more values increases the likelihood of capturing higher values purely by chance.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7140167124",
+      "doi": "10.1186/s40560-026-00875-6",
+      "title": "SOFA-2 versus SOFA-1 for mortality prediction in critically ill patients",
+      "journal": "Journal of Intensive Care",
+      "impact_proxy": 9.73,
+      "authors": "Songjie Bai et al.",
+      "pub_date": "2026-03-24",
+      "is_oa": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1186/s40560-026-00875-6.pdf",
+      "abstract": "We validated the SOFA-2 score against the SOFA-1 score using 65,366 critically ill patients from the Medical Information Mart for Intensive Care IV (MIMIC-IV) database. SOFA-2 demonstrated superior discrimination for ICU mortality (AUROC: 0.829 [95% CI 0.823-0.835] vs. 0.796 [0.789-0.803]) and in-hospital mortality (0.789 [0.783-0.794] vs. 0.763 [0.757-0.769]) compared with SOFA-1. Of 65,366 patients, 40,990 (62.7%) were reclassified to higher scores under SOFA-2. Within each SOFA-1 stratum, those assigned higher SOFA-2 scores consistently demonstrated higher ICU mortality, confirming clinically meaningful reclassification. These findings provide additional external validation supporting the advantages of SOFA-2 for risk stratification in critically ill patients.",
       "ai_summary": ""
     },
     {
