@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 11:41 UTC",
-  "count": 479,
+  "updated_at": "2026-12-28 14:02 UTC",
+  "count": 482,
   "articles": [
     {
       "id": "https://openalex.org/W7128908050",
@@ -1144,6 +1144,19 @@
       "is_oa": false,
       "oa_url": "",
       "abstract": "BACKGROUND: In patients who are unresponsive after resuscitation from cardiac arrest, limiting oxygen exposure to that necessary to achieve acceptable oxygenation may increase the likelihood of survival with a favorable functional outcome. METHODS: We randomly assigned unresponsive adults receiving mechanical ventilation in the intensive care unit (ICU) after cardiac arrest to conservative or liberal oxygen therapy. In the two groups, the default lower limit of arterial oxygen saturation as measured by pulse oximetry (Spo2) was 90%. In the conservative-oxygen group, the alarm for the upper limit of the Spo2 was set at 95%, and the fraction of inspired oxygen (Fio2) was decreased to 0.21 provided that the Spo2 was above the lower limit. In the liberal-oxygen group, there were no measures limiting the upper Spo2, but the minimum Fio2 permitted during mechanical ventilation was 0.3. The primary outcome was survival with a favorable functional outcome at 180 days, assessed with the Extended Glasgow Outcome Scale (GOS-E). Levels on the GOS-E range from 1 (death) to 8 (\"upper good recovery\"). We defined survival with a favorable functional outcome as a GOS-E level of 5 (\"lower moderate disability\") or higher. RESULTS: A total of 1840 patients were recruited from 53 ICUs in Australia, New Zealand, and Ireland, with 882 assigned to conservative oxygen therapy and 958 assigned to liberal oxygen therapy. A favorable functional outcome at 180 days was observed for 313 of 819 patients (38.2%) in the conservative-oxygen group and 353 of 890 patients (39.7%) in the liberal-oxygen group (relative risk, 0.97; 95% confidence interval, 0.87 to 1.09; P = 0.65). No adverse events were reported. CONCLUSIONS: Among unresponsive adults undergoing mechanical ventilation in the ICU after a cardiac arrest, the percentage who survived with a favorable functional outcome was not higher with conservative oxygen therapy than with liberal oxygen therapy. (Funded by the Health Research Council of New Zealand and others; LOGICAL Australian New Zealand Clinical Trials Registry number, ACTRN12621000518864.).",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7164166838",
+      "doi": "10.1038/s41467-026-74248-w",
+      "title": "Bioresorbable electrochemical sensors for continuous deep-tissue lactate monitoring in critical care",
+      "journal": "Nature Communications",
+      "impact_proxy": 20.93,
+      "authors": "Chen Hu et al.",
+      "pub_date": "2026-06-10",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1038/s41467-026-74248-w",
+      "abstract": "Lactate is a key metabolite and prognostic biomarker, reflecting oxygen delivery, cellular demand, and mitochondrial function. Current clinical lactate monitoring, however, relies on intermittent blood sampling, limiting localized interrogation, dynamic tracking and early intervention in critical care. Here, we report a bioresorbable and flexible electrochemical sensor for continuous deep-tissue lactate monitoring. By leveraging a previously unreported enzyme-assisted proton-intercalation mechanism, we establish a unique electrochemical sensing interface that enables high-performance lactate detection entirely with biodegradable materials. Integrated with a wireless module, the device enables in vivo real-time recording with excellent sensitivity and stable operation over clinically relevant timescales (> 10 days), without requiring secondary surgeries for device retrieval. The sensor robustly captures organ-specific lactate dynamics during hypoxia and epileptic seizures. Notably, we identify that increases in pericardial lactate precede systemic changes detected by conventional monitoring in septic shock, providing a prominent marker for early warning and timely intervention. Pericardial lactate-guided treatment markedly improves hemodynamic stability and prevents septic shock within the monitoring window. This work enables paradigm-shifting strategies for bioresorbable, implantable sensors that monitor vital metabolites in real time, supporting early diagnosis, guided intervention and improved outcomes in intensive care.",
       "ai_summary": ""
     },
     {
@@ -5957,6 +5970,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7117655559",
+      "doi": "10.1038/s41598-025-34126-9",
+      "title": "Single-cell analysis of B cell dysregulation in pediatric sepsis stratified by disease severity",
+      "journal": "Scientific Reports",
+      "impact_proxy": 6.75,
+      "authors": "Fahd Alhamdan et al.",
+      "pub_date": "2025-12-31",
+      "is_oa": true,
+      "oa_url": "https://www.nature.com/articles/s41598-025-34126-9_reference.pdf",
+      "abstract": "Sepsis is a life-threatening condition arising from a dysregulated host response to infection, characterized by a complex interplay between pro-inflammatory and anti-inflammatory immune mechanisms. B cells, that are key components of humoral immunity, are essential for antibody production, antigen presentation, and immune modulation. Sepsis is commonly associated with B cell lymphopenia, particularly in severe cases, as evidenced by a marked reduction in circulating B cells in both adult and pediatric patients. However, the mechanisms driving this depletion have not been completely understood, particularly in pediatric sepsis. In this study, we employed single-cell RNA sequencing (scRNA-seq) to profile peripheral blood leukocytes from pediatric patients with sepsis (three with mild and three with severe condition) alongside four healthy controls. Our analysis revealed a broad depletion of immune cells in sepsis, with B cells showing the most pronounced reduction and the strongest capacity to discriminate between mild and severe disease states. Subset-level analysis identified significant loss and transcriptional reprogramming of natural killer-like B cells (ΝΚΒ), MHC IIhighnaïve, and MHC IIlownaïve B cells in severe sepsis, accompanied by signatures indicative of intrinsic and extrinsic apoptosis, disrupted differentiation, and enhanced migratory potential. Importantly, we identified and validated the population of NKB cells in both pediatric and adult cohorts, broadening the known landscape of B cell phenotypes in human sepsis. We also explored intercellular communications, focusing on B cell-neutrophil interactions, given the notable neutrophilia observed, revealing potential crosstalk that may contribute to the overall immune dysregulation in sepsis. Collectively, these findings offer new insights into the cellular and molecular drivers of immune dysfunction in pediatric sepsis, shedding light on B cell depletion as a central feature of disease severity. This work lays the foundation for future diagnostic and therapeutic strategies targeting B cell-mediated immunity in septic children. The study was registered on ClinicalTrials.gov (NCT04103268), with registration date on 2019-09-23, before the first patient was enrolled.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7123583509",
       "doi": "10.33549/physiolres.935751",
       "title": "Skeletal Muscle as an Auto-, Para- and Endocrine Organ: The Role of Myokines in Muscle Metabolism and Other Metabolic Organs",
@@ -5980,6 +6006,19 @@
       "is_oa": true,
       "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jpen.70041",
       "abstract": "BACKGROUND: Muscle wasting is a hallmark of critical illness. We evaluated the effect of amino acid supplementation and mobilization on early muscle loss in critically ill patients. METHODS: We conducted a randomized parallel-group trial involving adult patients admitted to the surgical intensive care unit of a tertiary hospital. Participants were randomly assigned to two groups, both receiving standard care nutrition and mobilization. The intervention group also received a daily intravenous amino acid bolus with 45 min of cycle ergometry, starting on days 3-4 for a mean of 6 days. The primary co-outcomes were changes in vastus lateralis myofiber cross-sectional area (from biopsies) and ultrasound-derived rectus femoris cross-sectional area, measured between the preintervention (day 2) and postintervention (day 8) time points. Analyses were conducted using mixed-model analysis of variance and least significant difference testing. Secondary outcomes included the protein-to-DNA ratio, muscle echogenicity, whole-body phase angle, muscle strength (Medical Research Council sum score) and physical capability (6-min walk test). RESULTS: Fifty patients (90% male, age 37 ± 12 years) were included. Standard of care participants received 1.23 ± 0.18 g/kg/day protein; intervention participants 1.57 ± 0.27 g/kg/day, including 0.37 ± 0.05 g/kg/day from the supplement. Muscle loss occurred significantly over time (biopsy P = 0.01; ultrasound P < 0.001), with no significant differences between groups. Similarly, no significant differences were observed in protein-to-DNA ratio, muscle echogenicity, phase angle, muscle strength, or physical capability. CONCLUSION: A short-duration combined intervention of intravenous bolus amino acids and cycle ergometry, limited to the acute phase of critical illness, did not reduce muscle loss or improve muscle quality, strength, or physical capability.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7117735250",
+      "doi": "10.20408/jti.2025.0125",
+      "title": "Comparing the Full Outline of Unresponsiveness (FOUR) score and the Glasgow Coma Scale (GCS) for predicting outcomes in traumatic brain injury: a comparative study",
+      "journal": "Journal of Trauma and Injury",
+      "impact_proxy": 1.3,
+      "authors": "Harsh Jain et al.",
+      "pub_date": "2025-12-31",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.20408/jti.2025.0125",
+      "abstract": "PURPOSE: Traumatic brain injuries (TBIs) are a leading cause of morbidity, mortality, socioeconomic loss, and diminished quality of life among survivors of all injury types. The Glasgow Coma Scale (GCS), though commonly used in the intensive care unit (ICU), has limitations that may be addressed by the Full Outline of Unresponsiveness (FOUR) score. We compared the ability of the FOUR and GCS scores to predict outcomes in patients with TBI. METHODS: This prospective observational study included all patients presenting with head injury who survived beyond 24 hours between 2020 and 2022. Basic demographic data, prehospital care details, and neurological findings were collected. TBI severity was assessed using both the GCS and FOUR scores, and outcomes were graded using the Glasgow Outcome Score (GOS). RESULTS: Among 225 patients (mean age, 42.4±19.7 years; male sex, 77.8%) with TBIs, the mortality rate was 4.4%, and 15.1% experienced a poor outcome (GOS ≤2). Receiver operating characteristic curve analysis showed good predictive ability for both the FOUR score (area under the curve [AUC], 0.85) and GCS (AUC, 0.88). FOUR score ≤12 and GCS ≤10 were identified as optimal cutoff values for predicting poor outcomes (P<0.001), with the FOUR score demonstrating sensitivity and specificity of 79.4% and 77.5%, respectively. A FOUR score ≤12 at admission was significantly associated with intubation (odds ratio [OR], 8.2; 95% confidence interval [CI], 4.6-14.4; P<0.001), tracheostomy (OR, 21.8; 95% CI. 6.9-68.8; P<0.001), and neurological complications, including mental function deficits (OR, 7.5; 95% CI, 3.2-17.7; P<0.001), cranial nerve palsy (OR, 4.1; 95% CI, 1.6-10.4; P=0.002), and motor deficits (OR, 9.4; 95% CI, 4.6-19.2; P<0.001). A strong correlation was observed between the FOUR score and GOS (r=0.7). CONCLUSIONS: The FOUR score is a reliable tool for assessing TBI severity and predicting outcomes, with performance comparable to the GCS. An admission FOUR score ≤12 was associated with poor neurological outcomes, increased need for advanced airway management, and long-term disability. By capturing additional neurological parameters beyond the GCS, the FOUR score may offer clinical advantages in ICU settings for early prognostication and management of patients with TBI.",
       "ai_summary": ""
     },
     {
