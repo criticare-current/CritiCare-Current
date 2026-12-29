@@ -95,6 +95,7 @@ def summarize_with_gemini(title, journal, abstract):
         return ""
 
 
+
 MAX_PAGES = 5  # 5 pages × 100 = up to 500 candidate papers per run
 
 def fetch_openalex_icu():
@@ -118,9 +119,17 @@ def fetch_openalex_icu():
             "page": page,
             "mailto": EMAIL,
         }
-        r = requests.get(url, params=params, headers=HEADERS, timeout=30)
-        r.raise_for_status()
-        batch = r.json().get("results", [])
+        batch = []
+        for attempt in range(3):
+            r = requests.get(url, params=params, headers=HEADERS, timeout=30)
+            if r.status_code in (500, 502, 503, 504):
+                wait = 5 * (attempt + 1)
+                print(f"OpenAlex {r.status_code} on page {page}, retrying in {wait}s...")
+                time.sleep(wait)
+                continue
+            r.raise_for_status()
+            batch = r.json().get("results", [])
+            break
         if not batch:
             break
         all_results.extend(batch)
