@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29 08:36 UTC",
-  "count": 482,
+  "updated_at": "2026-12-29 13:26 UTC",
+  "count": 485,
   "articles": [
     {
       "id": "https://openalex.org/W7128908050",
@@ -835,6 +835,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7202165285",
+      "doi": "10.1007/s00134-026-08575-3",
+      "title": "Ultra-early versus early adjunctive vasopressin initiation after norepinephrine escalation in septic shock: a target trial emulation",
+      "journal": "Intensive Care Medicine",
+      "impact_proxy": 7.11,
+      "authors": "Takaya Nakashima et al.",
+      "pub_date": "2026-08-11",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.21203/rs.3.rs-9454619/v1",
+      "abstract": "Purpose Whether earlier initiation of adjunctive vasopressin improves outcomes in patients with septic shock remains unclear. Previous studies have compared vasopressin use with non-use and defined time zero as shock onset rather than norepinephrine escalation, making it difficult to distinguish the effect of vasopressin addition from that of earlier timing. We therefore conducted a targeted trial emulation, defining time zero as norepinephrine escalation to ≥ 0.25 µg/kg/min to compare ultra-early (0–3 hours) with early (> 3–6 hours) vasopressin initiation. Methods We emulated a target trial using two large electronic health record databases (MIMIC-IV 2008–2022 and eICU-CRD 2014–2015). Adults with septic shock whose norepinephrine-equivalent dose reached ≥ 0.25 µg/kg/min were eligible. Time zero was the first time the norepinephrine threshold was met. The primary outcome was the 28-day mortality. We used the clone-censor-weight method to estimate cumulative incidence curves under the ultra-early and early initiation strategies and compared them via the weighted Cox model. Results Among 5,157 eligible patients, ultra-early initiation lowered 28-day mortality (35.7% versus 41.2%; risk difference − 5.5 percentage points, 95% confidence interval [CI] − 6.9 to − 4.4; restricted mean survival time difference + 1.49 days, 95% CI 1.18–1.82; hazard ratio [HR] 0.81, 95% CI 0.78–0.85). Ultra-early initiation also showed lower rates of acute kidney injury (KDIGO stage ≥ 2: HR 0.94, 95% CI 0.92–0.97) and renal replacement therapy (HR 0.65, 0.61–0.70) including continuous renal replacement therapy (HR 0.75, 0.68–0.83). Conclusions Among patients with septic shock whose norepinephrine dose reached ≥ 0.25 µg/kg/min, ultra-early vasopressin initiation (0–3 h) was associated with lower 28-day mortality than early initiation (> 3–6 h).",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7202156167",
       "doi": "10.1177/21925682261470356",
       "title": "Impact of Immunosuppression Type on 30-Day Postoperative Outcomes Following Anterior Cervical Discectomy and Fusion: A Retrospective National Cohort Study of 66,162 Patients",
@@ -936,6 +949,19 @@
       "is_oa": true,
       "oa_url": "https://doi.org/10.1016/j.mtbio.2026.103471",
       "abstract": "The plasma protein corona (PC) critically influences the in vivo fate of nanomedicines, yet its composition and impact on extracellular vesicles (EVs) remain poorly defined. Using a biomimetic circulation system, we characterized PC formation and modulation on two clinically relevant EV types: mesenchymal stromal cell-derived EVs (MSC-EVs) and HEK293F-derived EVs (293F-EVs). Under dynamic flow, both EV types acquired stable coronas, resulting in increased particle size and decreased surface charge. Proteomic profiling revealed a shared corona signature enriched in immunoglobulins, complements, and other plasma components. Functionally, PC formation enhanced macrophage uptake and triggered inflammatory activation, primarily via interactions between corona-bound immunoglobulins or complement C3 and their respective receptors. To disrupt this process, we developed a charge-shielding strategy using positively charged chitosan oligosaccharide (COS) to inhibit PC assembly. COS coating effectively neutralized EV surface charge and reduced opsonin adsorption and non-specific macrophage clearance, thereby reshaping EV biodistribution-limiting hepatic sequestration and enhancing delivery to extrahepatic organs. In a murine sepsis model, COS-modified MSC-EVs further improved renal and pulmonary outcomes and markedly increased survival. Collectively, these findings elucidate the molecular architecture and immunological impact of the EV-associated plasma PC and introduce a promising anti-corona strategy for engineering stealthier and more effective EV-based nanotherapeutics.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7169589225",
+      "doi": "10.1007/s00134-026-08551-x",
+      "title": "Persistent tissue hypoperfusion improves risk stratification beyond vasopressor dose in refractory septic shock: a secondary analysis of the ANDROMEDA-SHOCK-2 trial",
+      "journal": "Intensive Care Medicine",
+      "impact_proxy": 7.11,
+      "authors": "Eduardo Kattan et al.",
+      "pub_date": "2026-07-15",
+      "is_oa": false,
+      "oa_url": "",
+      "abstract": "",
       "ai_summary": ""
     },
     {
@@ -2496,6 +2522,19 @@
       "is_oa": true,
       "oa_url": "https://doi.org/10.1128/mbio.03958-25",
       "abstract": "Understanding the fundamental mechanisms that govern innate immune and inflammatory responses during Klebsiella pneumoniae (Kp) infection is critical for developing effective therapeutic strategies against this public health threat. We found that hypervirulent Kp (hvKp) infection led to a significant depletion of alveolar macrophages (AMs) in mice. Single-cell RNA sequencing (scRNA-Seq) analyses suggested that this loss was associated with the activation of cell death signaling pathways. Further investigation confirmed that hvKp infection simultaneously activated key executioners of pyroptosis, apoptosis, and necroptosis, indicating the induction of PANoptosis, a synergistic cell death process. Cell-cell communication analysis revealed significant enhancement of pro-inflammatory signaling pathways, including TNF and IFN-II, in infected lungs. Mechanistically, cytokines produced during infection, particularly IFN-γ in combination with others, synergistically induced PANoptosis in macrophages. The key transcription factor STAT1 was significantly activated upon infection. STAT1-deficient mice exhibited markedly reduced AM loss, bacterial burdens, tissue damage, and mortality following hvKp challenge, alongside impaired activation of key PANoptotic effectors. Furthermore, STAT1 deficiency indirectly regulated inflammatory death in AMs by impairing IFN-γ production in immune cells like NK cells. In summary, this study reveals that hvKp infection triggers STAT1-dependent PANoptosis in AMs, leading to immune cell death, organ failure, and high mortality, providing new insights into the pathogenesis of severe Kp infections.IMPORTANCEKlebsiella pneumoniae, particularly hypervirulent strains (hvKp), poses a critical public health threat due to its capacity to cause severe, rapidly progressing infections such as pneumonia and sepsis, often leading to acute lung injury (ALI) and high mortality. Despite the recognized role of excessive inflammation and cytokine storms in hvKp pathogenesis, the precise mechanisms linking immune hyperactivation to fatal tissue damage remain poorly defined. This study reveals that hvKp infection triggers a coordinated form of inflammatory cell death, PANoptosis, in AMs, the frontline immune defenders in the lungs. We identify the transcription factor STAT1 as a central regulator of this process, driven by a synergistic cytokine milieu, especially involving IFN-γ. Our findings establish a direct mechanistic pathway from hvKp-induced cytokine release to STAT1-mediated PANoptosis, macrophage depletion, and subsequent lung failure. This work not only advances the understanding of hvKp virulence but also highlights host signaling pathways and specific cytokines as potential therapeutic targets to modulate immunopathology and improve outcomes in severe Klebsiella infections.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7140198764",
+      "doi": "10.1111/anae.70191",
+      "title": "Safer prehospital anaesthesia: updated guidelines from the Association of Anaesthetists",
+      "journal": "Anaesthesia",
+      "impact_proxy": 4.57,
+      "authors": "David Lockey et al.",
+      "pub_date": "2026-03-24",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1111/anae.70191",
+      "abstract": "INTRODUCTION: Prehospital emergency anaesthesia is recognised as a high-risk clinical intervention. These updated guidelines consider changes in prehospital practice and parallel changes in the practice of in-hospital emergency anaesthesia, with the aim of encouraging standardised safe anaesthetic practice in a challenging clinical area. METHOD: A working group was set up by the Association of Anaesthetists to include experts and resident doctors working in prehospital emergency medicine, anaesthesia, intensive care medicine and emergency medicine. There was also representation from relevant specialist groups and societies. We used a modified Delphi process and conducted targeted literature reviews to inform recommendations. RESULTS: We formulated recommendations in several key areas of prehospital emergency anaesthetic practice including general techniques; sedation before prehospital emergency anaesthesia; personnel and training; equipment and monitoring; prehospital emergency anaesthesia in children; and transport. DISCUSSION: Clinical teams that provide prehospital emergency anaesthesia must be well trained and competent to deliver the procedure to the same standards as their colleagues in the receiving emergency department. Although patients requiring prehospital emergency anaesthesia are often physiologically unstable and have pathology associated with a high mortality, there is good evidence that prehospital emergency anaesthesia can be delivered safely and to high standards.",
       "ai_summary": ""
     },
     {
