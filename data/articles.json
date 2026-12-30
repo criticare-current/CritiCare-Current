@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29 13:26 UTC",
-  "count": 485,
+  "updated_at": "2026-12-30 12:42 UTC",
+  "count": 496,
   "articles": [
     {
       "id": "https://openalex.org/W7128908050",
@@ -770,6 +770,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7203740453",
+      "doi": "10.1093/cid/ciag511",
+      "title": "Clinical Impact of Rapid Molecular Diagnosis of Bloodstream Infections: A Randomized Controlled Trial",
+      "journal": "Clinical Infectious Diseases",
+      "impact_proxy": 7.04,
+      "authors": "Keun Ju Kim et al.",
+      "pub_date": "2026-08-20",
+      "is_oa": false,
+      "oa_url": "",
+      "abstract": "BACKGROUND: Rapid identification of pathogens and antimicrobial resistance is important for optimizing therapies for bloodstream infections. We conducted a randomized controlled trial comparing standard of care (SOC) culture and phenotypic antimicrobial susceptibility testing with SOC plus BioFire BCID2 testing (Multiplex PCR arm). METHODS: Patients with positive blood cultures were randomized 1:1 to the SOC or multiplex PCR arm, both with antimicrobial stewardship. The primary outcome was the time from randomization to the first effective antimicrobial modification within 120 hours. The secondary outcomes were persistent bloodstream infections, mortality, and length of hospital stay. RESULTS: Among 418 patients (208 SOC, 210 multiplex PCR), the median time to first effective antimicrobial modification was significantly shorter in the multiplex PCR arm (23.2 vs 64.5 hours; P < .001). This was consistent across Gram-negative (30.5 vs 77.1 hour; P < .001), Gram-positive (22.7 vs 53.5 hours; P = .001), and yeast infections (2.9 vs 27.7 hours; P < .001). The reduction was maintained regardless of laboratory hours (regular hours: 9.3 vs 66.7 hours; off-hours: 37.5 vs 60.5 hours; P < .001) and intensive care unit (ICU) status (ICU: 20.5 vs 84.8 hours; P < .001; non-ICU: 23.4 vs 55.5 hours; P < .001). The multiplex PCR arm showed a lower rate of persistent bloodstream infections (5.7% vs 11.5%, P = .038). No significant differences were observed in 30-day mortality or length of stay. CONCLUSIONS: Rapid multiplex PCR shortened the time to effective antimicrobial modification in patients with bloodstream infections.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7168359284",
       "doi": "10.1088/1361-6579/ae8b55",
       "title": "Updated consensus terminology and definitions in chest electrical impedance tomography",
@@ -1121,6 +1134,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7164553441",
+      "doi": "10.1080/15548627.2026.2679643",
+      "title": "H3K18la- driven neutrophil secretory autophagy promotes pulmonary endothelial dysfunction in sepsis-induced lung injury",
+      "journal": "Autophagy",
+      "impact_proxy": 12.82,
+      "authors": "Yinjiaozhi Li et al.",
+      "pub_date": "2026-06-12",
+      "is_oa": false,
+      "oa_url": "",
+      "abstract": "Endothelial dysfunction is a critical determinant of sepsis-associated organ injury, often driven by its interaction with overactivated immune cells. Neutrophils, the dominant early responders in sepsis, contribute to endothelial barrier disruption, yet the underlying metabolic and epigenetic mechanisms remain poorly understood. Here, we observed elevated intracellular lactate levels in neutrophils from septic patients which correlated with organ dysfunction and systemic inflammatory markers. Mechanistically, lactate-induced histone H3K18 lactylation (H3K18la) enhanced ATG7/GSA7 (autophagy related 7) transcription, initiating a non-degradative, secretory autophagy program. This facilitated the extracellular release of IL1B/IL-1B (interleukin 1 beta), a key driver of endothelial dysfunction. Interference of lactate production, ATG7 expression or IL1B signaling alleviated endothelial dysfunction in vitro. In vivo, myeloid-specific deletion of the lactylation writer EP300/p300 (EP300 lysine acetyltransferase) mitigated pulmonary endothelial dysfunction and lung injury. Additionally, the stress-responsive transcription factor ATF4/CREB-2 (activating transcription factor 4) was found to directly interact with both EP300 and H3K18la, amplifying H3K18la-driven ATG7 transcription. Our findings uncover a metabolically driven, epigenetically regulated secretory autophagy pathway in neutrophils that mediates endothelial dysfunction. Our study provides mechanistic insights into neutrophil-endothelial crosstalk in sepsis and identifies EP300, ATG7, and IL1B as potential therapeutic targets for sepsis. Abbreviations: ALI: acute lung injury; ANOVA: analysis of variance; ATF4/CREB-2: activating transcription factor 4; ATG7/GSA7: autophagy related 7; ATP: adenosine triphosphate; BafA1: bafilomycin A1; BMDN: bone marrow-derived neutrophil; C-CASP1: cleaved-caspase 1; CDH5/CD144: cadherin 5; CRP/PTX1: C-reactive protein; CST3: cystatin C; CXCL8/IL-8: C-X-C motif chemokine ligand 8; DAPI: 4',6-diamidino-2-phenylindole; DEG: differentially expressed gene; dHL-60: dimethyl sulfoxide-differentiated HL-60 cell; DMSO: dimethyl sulfoxide; ELISA: enzyme-linked immunosorbent assay; EP300/p300: EP300 lysine acetyltransferase; GOT1/AST: glutamic-oxaloacetic transaminase 1; GPT/ALT: glutamic - pyruvic transaminase; GSDMD-N: gasdermin D N-terminal; H&E: hematoxylin and eosin; H3K18la: histone H3K18 lactylation; HRP: horseradish peroxidase; ICU: intensive care unit; IHC: immunohistochemistry; IL1B/IL-1B: interleukin 1 beta; IL1R1/CD121A: interleukin 1 receptor type 1; IL6/IL-6: interleukin 6; KEGG: Kyoto Encyclopedia of Genes and Genomes; LAMP1/CD107a: lysosome associated membrane protein 1; LDHA: lactate dehydrogenase A; LPS: lipopolysaccharide; 3-MA: 3-methyladenine; NLRP3/NALP3: NLR family pyrin domain containing 3; PBS: phosphate-buffered saline; PCT: procalcitonin; PMN: peripheral neutrophils; Rapa: rapamycin; RNA-seq: RNA-sequencing; SERPINE1/PAI1: serpin family E member 1; SDS-PAGE: sodium dodecyl sulfate polyacrylamide gel electrophoresis; SOFA: Sequential Organ Failure Assessment; SQSTM1/p62: sequestosome 1; TEM: transmission electron microscopy; TNF/TNF-alpha: tumor necrosis factor; panKla: pan-histone lactylation; VCAM1/CD106: vascular cell adhesion molecule 1.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W4417166096",
       "doi": "10.2196/88356",
       "title": "Knowledge-Augmented Large Language Model for Multimodal Electronic Health Record–Based Risk Prediction: Development and Validation Study",
@@ -1287,6 +1313,19 @@
       "is_oa": true,
       "oa_url": "https://www.amjtransplant.org/article/S1600-6135(26)02580-3/pdf",
       "abstract": "Respiratory syncytial virus (RSV) is associated with high morbidity in solid organ transplant recipients (SOTRs) and the effectiveness of the RSV vaccine in this population is unknown. We sought to assess the real-world performance of the RSV vaccine in SOTRs through a retrospective cohort study emulating a target trial using Epic Cosmos. We identified SOTRs with posttransplant follow-up between October 1, 2023, and March 31, 2025, and were aged ≥60 years. Risk-set matching was used to account for the timing of vaccination. Outcomes included RSV infection, hospitalization, intensive care unit admission, intubation, and all-cause mortality. Multivariable Cox regression was used to compare RSV-related events between vaccinated and unvaccinated SOTRs. Of 63 108 total patients, 17 315 vaccinated SOTRs were risk-set matched to 34 617 unvaccinated SOTRs. After adjusting for relevant confounders, vaccination was associated with a lower risk of RSV infection (hazard ratio [HR], 0.70; 95% CI, 0.56-0.88; P = .002), RSV-related hospitalization (HR, 0.61; 95% CI, 0.43-0.86; P = .005), and all-cause mortality (HR, 0.45; 95% CI, 0.41-0.50; P < .001), but not intensive care unit admission or intubation. These findings were largely consistent across sensitivity and subgroup analyses. RSV vaccination is associated with lower risk for RSV infection, RSV-related hospitalization, and all-cause mortality among SOTRs. SOTRs should be encouraged to receive the RSV vaccine.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7163748768",
+      "doi": "10.1111/anae.70262",
+      "title": "Prospective development and validation of an objective classification for difficult facemask ventilation: the MASCAN score",
+      "journal": "Anaesthesia",
+      "impact_proxy": 4.57,
+      "authors": "Viktor Alexander Wünsch et al.",
+      "pub_date": "2026-06-05",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1111/anae.70262",
+      "abstract": "INTRODUCTION: Difficult facemask ventilation is an entity that lacks a robust definition, leading to inconsistent identification in clinical practice and research. The aim of this study was to develop and validate an objective classification and numeric score for difficult facemask ventilation. METHODS: Four hundred patients who required tracheal intubation for ear, nose and throat or maxillofacial surgery participated in this prospective single centre study. After induction of anaesthesia, facemask ventilation was attempted using pressure-controlled mechanical ventilation. The primary outcome was difficult facemask ventilation documented as an alert in the patient health records. An independent observer assessed for potential indicators of difficult facemask ventilation: two-handed grip; oral airway use; jaw thrust; senior consultant anaesthetist taking over; conversion to manual rescue ventilation; peripheral oxygen saturation drop; tidal volume; and leak fraction. RESULTS: Difficult facemask ventilation occurred in 43 (10.8%) patients. Five eligible indicators were selected by cross-validated least absolute shrinkage selector operator regression and used to develop a multivariable logistic regression model (MASCAN model) and score (MASCAN score). These indicators were: two-handed grip; oral airway use; jaw thrust; tidal volume ≤ 2 ml.kg-1; and peripheral oxygen saturation drop ≥ 10%. The area under the receiver operating characteristic curve was 0.96 (95%CI 0.93-0.98) for the MASCAN model and 0.94 (95%CI 0.91-0.98) for the MASCAN score. DISCUSSION: The MASCAN score is an objective, data-driven classification for difficult facemask ventilation with clearly defined thresholds that may improve airway documentation and inform future airway management.",
       "ai_summary": ""
     },
     {
@@ -1950,6 +1989,19 @@
       "is_oa": true,
       "oa_url": "https://research-repository.uwa.edu.au/en/publications/89ab90fe-9bc8-4e21-a415-528855487fe9",
       "abstract": "BACKGROUND: Whether treatment with balanced crystalloid fluid leads to better outcomes than 0.9% saline in children treated for septic shock is debated. METHODS: In this pragmatic clinical trial conducted at 47 emergency departments in five countries, patients (2 months to <18 years of age) with suspected septic shock and abnormal perfusion were randomly assigned to receive fluid resuscitation with either balanced fluid or 0.9% saline for up to 48 hours. The primary outcome was a major adverse kidney event (a composite of death, new renal-replacement therapy, or persistent kidney dysfunction) at 30 days after enrollment or hospital discharge, whichever occurred first. RESULTS: Of 9041 enrolled patients, 277 (6.1%) in the balanced-fluid group and 282 (6.2%) in the 0.9%-saline group withdrew from the trial, leaving 4235 and 4247 patients, respectively, for analysis. A primary-outcome event occurred in 137 patients (3.4%) in the balanced-fluid group and in 124 (3.0%) in the 0.9%-saline group (difference, 0.4 percentage points; 95% confidence interval [CI], -0.5 to 1.3; risk ratio, 1.10; 95% CI, 0.88 to 1.40; P = 0.85). The median number of hospital-free days during 28 days after enrollment was 23 (interquartile range, 19 to 25) in both groups. Hyperchloremia occurred in 868 patients (31.4%) in the balanced-fluid group and in 1383 (49.0%) in the 0.9%-saline group; hypernatremia in 52 (1.8%) and 89 (3.1%), respectively; and hyperlactatemia in 260 (19.8%) and 228 (16.7%). No differences in other safety outcomes or adverse events were seen. CONCLUSIONS: Among children treated for septic shock, no significant difference was seen in the incidence of death, new renal-replacement therapy, or persistent kidney dysfunction when fluid resuscitation was administered with balanced fluid as compared with 0.9% saline. (Funded by Eunice Kennedy Shriver National Institute of Child Health and Human Development and others; PRoMPT BOLUS ClinicalTrials.gov number, NCT04102371.).",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7155084425",
+      "doi": "10.1172/jci.insight.201057",
+      "title": "Low-density neutrophil heterogeneity and spleen tyrosine kinase as therapeutic targets in sepsis",
+      "journal": "JCI Insight",
+      "impact_proxy": 7.94,
+      "authors": "Heather Teague et al.",
+      "pub_date": "2026-04-21",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1172/jci.insight.201057",
+      "abstract": "Sepsis is a leading cause of death for which host-directed therapies are urgently needed. We performed high-dimensional flow cytometry, measurement of soluble biomarkers, and lipopolysaccharide (LPS) stimulation of neutrophils to characterize neutrophil heterogeneity and function in patients with sepsis. We observed that in patients with sepsis, low-density neutrophils (LDNs) are elevated and phenotypically diverse populations of innate immune cells with varying degrees of maturity and myeloperoxidase expression. Spleen tyrosine kinase (SYK) expression was found to be higher in whole blood neutrophils and LDNs of patients with sepsis compared with healthy donors. Importantly, SYK+ LDNs associated with increased levels of intracellular myeloperoxidase (MPO) and soluble biomarkers. Furthermore, SYK+ LDNs correlated with clinical outcomes of sepsis disease severity, including sequential organ failure assessment score, mechanical ventilation, and vasopressors. Functionally, the SYK inhibitor R406 suppressed changes in neutrophil features of activation from normal-density neutrophils and LDNs, including the SYK+ and SYK- neutrophil subsets, and MPO release from LDNs following LPS stimulation of sepsis neutrophils. Combined, these results establish LDNs as a heterogenous population of neutrophils that express high levels of SYK and support SYK inhibition as a potentially novel therapeutic target aimed at suppressing overactive neutrophils in sepsis.",
       "ai_summary": ""
     },
     {
@@ -3214,6 +3266,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7133726013",
+      "doi": "10.3390/jcm15051990",
+      "title": "sFlt-1/PlGF Ratio as a Central Biomarker for Preeclampsia and Perinatal Outcomes: A Multisystem Retrospective Cohort Study",
+      "journal": "Journal of Clinical Medicine",
+      "impact_proxy": 4.94,
+      "authors": "Anca-Florina Tătaru-Copos et al.",
+      "pub_date": "2026-03-05",
+      "is_oa": true,
+      "oa_url": "https://www.mdpi.com/2077-0383/15/5/1990/pdf?version=1772706282",
+      "abstract": "Background: Preeclampsia is a major cause of maternal and perinatal morbidity, characterized by placental dysfunction and angiogenic imbalance. The soluble fms-like tyrosine kinase-1-to-placental growth factor (sFlt-1/PlGF) ratio has emerged as a promising biomarker for preeclampsia; however, its prognostic value for maternal and neonatal outcomes remains incompletely defined. Methods: This retrospective cohort study included 320 pregnant women, of whom 68 were diagnosed with preeclampsia, and 252 served as non-preeclamptic controls. Maternal serum sFlt-1 and PlGF levels were measured after 20 weeks of gestation at the time of clinical evaluation for suspected hypertensive disorders of pregnancy. Group comparisons, effect size analysis, receiver operating characteristic (ROC) curve analysis, and multivariable regression models were used to assess diagnostic performance and associations with maternal and neonatal outcomes. Results: The sFlt-1/PlGF ratio was significantly higher in women with preeclampsia compared with non-preeclamptic pregnancies (58.5 ± 17.3 vs. 34.6 ± 19.0; p < 0.001; Cohen's d = 1.31). ROC analysis demonstrated good discriminative ability for preeclampsia (AUC = 0.81, 95% CI: 0.75-0.87), with a high negative predictive value. Increasing sFlt-1/PlGF values were independently associated with earlier gestational age at delivery, lower birth weight, reduced Apgar (Appearance, Pulse, Grimace, Activity, and Respiration) score, and a higher likelihood of neonatal intensive care unit admission. Conclusions: The sFlt-1/PlGF ratio is a robust biomarker for preeclampsia, providing both diagnostic discrimination and prognostic information regarding maternal and neonatal outcomes. Its integration into clinical practice may support clinical risk awareness when interpreted in the context of standard clinical evaluation and support informed decision-making in pregnancies with suspected or confirmed preeclampsia.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7133559385",
       "doi": "10.3390/antibiotics15030267",
       "title": "Six Years of Acinetobacter Species in Critical Care: Carbapenem Resistance and Non-Susceptibility, Clinical Outcomes, and Lessons for Stewardship",
@@ -3578,6 +3643,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7131077716",
+      "doi": "10.23917/qist.v5i1.16140",
+      "title": "Reactualizing Qur'anic Environmental Ethics for Sustainable Urban River Management",
+      "journal": "QiST: Journal of Quran and Tafseer Studies",
+      "impact_proxy": 7.5,
+      "authors": "Muhammad Raihan Al Rasyid et al.",
+      "pub_date": "2026-02-22",
+      "is_oa": true,
+      "oa_url": "https://journals2.ums.ac.id/qist/article/download/16140/5298",
+      "abstract": "This article aims to reactualize Qur'anic environmental ethics as a normative foundation for sustainable urban river management. The study highlights three major problems contributing to river degradation in urban areas: (1) fraudulent practices by the community in constructing houses, shop-houses, and permanent buildings on river buffer zones, which are legally classified as state land and are not subject to private ownership or trade; (2) low public ecological awareness, as reflected in irresponsible behaviors such as disposing of household waste and garbage into rivers; and (3) the lack of trustworthiness (amanah) on the part of the government in carrying out its duties, particularly in the weak supervision and control of illegal buildings along riverbanks. These practices have led to river narrowing, sedimentation, and obstructed water flow, thereby increasing the risk of flooding during periods of heavy rainfall. Through a thematic exegetical approach with an ecotheological perspective, this study affirms that the Qur'an contains fundamental principles such as amanah (trust), justice, the prohibition of fasād fī al-ard (corruption on earth), and collective responsibility in maintaining environmental balance. The reactualization of these values is expected to foster moral awareness within society and strengthen governmental integrity, enabling the realization of sustainable, just, and ethically grounded urban river management in accordance with Islamic teachings.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7130926452",
       "doi": "10.1080/19490976.2026.2630475",
       "title": "Aging-caused the changes of the gut microbiota drive intestinal barrier dysfunction and increase sepsis susceptibility",
@@ -3665,6 +3743,19 @@
       "pub_date": "2026-02-17",
       "is_oa": true,
       "oa_url": "https://eprints.whiterose.ac.uk/id/eprint/238960/3/Wei%20et%20al.%20%282025%29%20NMED%20AB%20rx%20in%20Chinese%20Primary%20Care%20-%20clean.pdf",
+      "abstract": "",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7129247009",
+      "doi": "10.1016/j.bbi.2026.106493",
+      "title": "Targeting AARS1-dependent lactylation improves neuronal process plasticity and mitigates cognitive deficits in sepsis-associated encephalopathy",
+      "journal": "Brain, Behavior, and Immunity",
+      "impact_proxy": 5.65,
+      "authors": "Shiyuan Luo et al.",
+      "pub_date": "2026-02-17",
+      "is_oa": false,
+      "oa_url": "",
       "abstract": "",
       "ai_summary": ""
     },
@@ -3838,6 +3929,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7128778753",
+      "doi": "10.1016/j.freeradbiomed.2026.02.033",
+      "title": "Mitochondrial TRPV1 exacerbates cognitive deficits in sepsis-associated encephalopathy by driving microglial metabolic reprogramming",
+      "journal": "Free Radical Biology and Medicine",
+      "impact_proxy": 3.91,
+      "authors": "Zhongmin Fan et al.",
+      "pub_date": "2026-02-13",
+      "is_oa": false,
+      "oa_url": "",
+      "abstract": "",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7128679078",
       "doi": "10.3389/fpubh.2026.1722648",
       "title": "Application of digital technology in medical practice",
@@ -3900,6 +4004,19 @@
       "is_oa": false,
       "oa_url": "",
       "abstract": "Importance: Anastomotic leak remains a leading cause of morbidity and mortality following colon resection. There is increasing evidence to suggest that failure to rescue (FTR), defined as death after a complication, is the culmination of a series of cascading events, which may be exacerbated by delays in diagnosis. Timely identification and management of anastomotic leaks may represent a crucial strategy for reducing FTR after colon resection. Objective: To determine whether delayed diagnosis of anastomotic leak is associated with FTR following colon resection. Design, Setting, and Participants: This cohort study used the Veterans Affairs Surgical Quality Improvement Program dataset from 2004 to 2023 to assess the rate of FTR after postoperative organ space surgical site infection (OSSI) among patients who underwent colon resection at a Veteran Affairs hospital. Data were analyzed from September 1, 2024, to December 13, 2025. Exposure: Colon resection. Main Outcomes and Measures: FTR rate after diagnosis of OSSI. OSSI was used as a surrogate for anastomotic leak and categorized as delayed (occurring after a sepsis diagnosis) or early (before or without a sepsis diagnosis). FTR rate after delayed or early OSSI diagnosis was compared. Multivariable logistic regression was performed to identify factors associated with FTR after OSSI. Results: Of 39 175 patients (37 228 males [95.0%] and 1947 females [5.0%]; mean [SD] age, 65.3 [11.1] years) included in the analysis who underwent colon resection, 219 were Asian (0.6%) individuals, 6386 were Black (16.3%) individuals, 1820 were Hispanic (4.7) individuals, 24 612 were White (62.8%) individuals, and 6138 were individuals of other or unknown race and ethnicity (15.7%). The indication for resection was colon cancer in 17 067 patients (43.6%), diverticular disease in 4678 (11.9%), inflammatory bowel disease in 658 (1.7%) and colitis, ischemia, or other indication in 16 772 (42.8%). OSSI was diagnosed in 1227 patients (3.1%); of these diagnoses, 381 (31.1%) were delayed and 846 (68.9%) were early. On multivariable analysis, those with delayed OSSI had a significantly higher mean (95% CI) number of total discrete complications compared with those with early OSSI (3.0 [2.9-3.2] vs 1.7 [1.6-1.8], P < .001), higher probability of reoperation (62.1% vs 40.3%, P < .001), longer mean (95% CI) length of stay (22.6 [20.4-24.8] days vs 17.6 [16.5-18.7] days, P < .001), and higher probability of FTR (7.8% vs 2.2%, P < .001). Probability of FTR was 6.7% higher in patients who developed sepsis (8.1%) compared with those who never developed sepsis (1.4%). Conclusions and Relevance: Findings of this study suggest that FTR after OSSI, which served as a proxy for anastomotic leak, was associated with delayed diagnosis, not the leak itself. Early identification of leaks and avoidance of progression to sepsis could reduce FTR rates. Quality initiatives aimed at earlier identification and timely and appropriate management of anastomotic leak may improve the mortality associated with colon resection.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7128539440",
+      "doi": "10.1186/s12964-026-02724-3",
+      "title": "Extracellular vesicle-associated PD-L1 induces CD4+ T cell dysfunction and contributes to immunosuppression in sepsis",
+      "journal": "Cell Communication and Signaling",
+      "impact_proxy": 13.36,
+      "authors": "Junhong Huang et al.",
+      "pub_date": "2026-02-10",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1186/s12964-026-02724-3",
+      "abstract": "BACKGROUND: The upregulation of PD-1 on T lymphocytes is one of the key mechanisms driving sepsis-induced immunosuppression. Nevertheless although it is known that PD-L1 on antigen-presenting cells acts as a ligand for PD-1 on T lymphocytes, it remains to be determined whether extracellular vesicle-associated PD-L1 also serves as its ligand. METHODS: Plasma extracellular vesicles (EVs) were isolated via ultracentrifugation. We evaluated the relationship of EV-associated PD-L1 level to immune function and prognosis in septic patients. Additionally, we observed the effect of EV-associated PD-L1 on the proliferation and immune function of co-cultured CD4+ T cells in vitro. We further verified the role of EV-associated PD-L1 by knocking down PD-L1 in a mouse model. RESULTS: The peripheral circulating EV levels were significantly increased in septic patients compared with healthy volunteers. Enhanced PD-L1 protein content on these EVs was evident in septic patients, particularly in those exhibiting adverse prognostic features and pronounced immunosuppression. EVs secreted by LPS-stimulated monocytes were enriched with more PD-L1 than monocytes alone. Co-culture of CD4+ T cells with sepsis-derived EVs significantly downregulated the expression of CD69, IFN-γ and cell viability but upregulated the level of IL-4 and TGF-β. This was accompanied by heightened PD-1 expression and an increased Tregs/CD4+ T cell ratio. Conversely, this effect was partially reversed by inhibition of EV production or knockout of PD-L1 in EVs. Compared with LPS-treated EVs, PD-L1 knockout LPS-treated EVs alleviated the immunosuppressive state in CLP mice. CONCLUSION: The elevated level of circulating EV-associated PD-L1 was closely associated with poor prognosis and immunosuppression in septic patients. EV-associated PD-L1 engaged CD4+ T cells to induce CD4+ T cell dysfunction and may be one of the key mechanisms inducing immunosuppression in sepsis.",
       "ai_summary": ""
     },
     {
@@ -4254,6 +4371,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7129303193",
+      "doi": "10.1093/jac/dkag056",
+      "title": "Early targeted therapy guided by rapid phenotypic antimicrobial susceptibility testing in critically ill patients with Gram-negative bacterial bloodstream infections: a retrospective cohort study",
+      "journal": "Journal of Antimicrobial Chemotherapy",
+      "impact_proxy": 4.38,
+      "authors": "Salvatore Rotundo et al.",
+      "pub_date": "2026-02-02",
+      "is_oa": false,
+      "oa_url": "",
+      "abstract": "OBJECTIVES: This study assessed the real-world clinical impact of rapid antimicrobial susceptibility testing (RAST) compared with conventional susceptibility testing (AST) in critically ill patients with Gram-negative bloodstream infections (GNB BSIs), focusing on early optimization of therapy and clinical outcomes in a high multidrug-resistant (MDR) setting. METHODS: We conducted a retrospective, observational study including adult patients with GNB BSIs who were stratified according to the susceptibility testing strategy used (RAST or conventional AST). The primary outcome was 30-day all-cause mortality. Secondary outcomes included administration of early active antimicrobial therapy, clinical failure and length of both intensive care unit (ICU) and hospital stay. RESULTS: A total of 133 patients were included (RAST: 37; AST: 96). Thirty-day mortality was observed in 4/37 patients (10.8%) in the RAST group and in 30/96 (31.3%) in the AST group (P = 0.015). Early active therapy was administered to 32/37 (86.5%) RAST patients versus 44/96 (45.8%) in the AST group (P < 0.001). Clinical failure occurred in 0/37 RAST patients versus 20/96 (20.8%) AST patients (P = 0.003). Mean ICU stay was 30.3 ± 22.9 days (RAST) versus 36.9 ± 25.6 days (AST), P = 0.17. In Cox regression analysis, RAST-guided management (HR = 0.16, 95% CI 0.04-0.62) and early active therapy (HR = 0.51, 95% CI 0.19-0.94) were independently associated with survival. CONCLUSIONS: RAST may represent a valuable tool to optimize antimicrobial therapy in critically ill patients with GNB BSIs, particularly considering the increasing prevalence of MDR pathogens.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7128372857",
       "doi": "10.1002/jev2.70235",
       "title": "Endothelium‐Treg Communication Through Extracellular Vesicle Transfer Exacerbates Acute Respiratory Distress Syndrome",
@@ -4498,6 +4628,19 @@
       "is_oa": false,
       "oa_url": "",
       "abstract": "Importance: Frailty is associated with functional decline and increased postoperative morbidity. Prehabilitation may complement Enhanced Recovery After Surgery (ERAS) care to improve patient outcomes. Objective: To evaluate the effect of a multimodal prehabilitation program on functional capacity and clinical outcomes in older patients with frailty undergoing radical gastrectomy. Design, Setting, and Participants: This randomized clinical trial was conducted at 15 centers in China. Participants aged 65 to 85 years with frailty (Geriatric 8 screening tool score ≤14) scheduled for elective gastrectomy or neoadjuvant chemotherapy prior to elective gastrectomy were randomized 1:1 to ERAS care either with or without prehabilitation. Recruitment for the study began in September 2022 and was completed in April 2024; data analysis was completed from September 2024 to April 2025. Interventions: The prehabilitation group (PG) underwent multimodal prehabilitation for at least 2 weeks in combination with ERAS care, while the standard ERAS group (SG) followed a well-defined ERAS pathway. Main Outcomes and Measures: The primary outcome was the proportion of patients with postoperative complications within 30 days after surgery. Secondary outcomes included functional capacity, surgical resilience, and other short-term postoperative outcomes. Results: A total of 368 participants were randomized to either the PG or SG group. In the modified intention-to-treat population of 347 participants (PG: n = 169; SG: n = 178), overall compliance with prehabilitation was 93.75%; median (IQR) participant age was 70 (68-73) years, and 95 participants (27.4%) were female. The rate of complications was lower in PG compared to SG (17.2% vs 28.7%; P = .01). In particular, significant benefits were observed in minor complications (PG: 18 of 169 patients [10.7%]; SG: 36 of 178 patients [20.2%]; P = .01) and medical complications (PG: 14 of 169 patients [8.3%]; SG: 30 of 178 patients [16.9%]; P = .02). The PG showed increased functional capacity before surgery compared to baseline (mean [SD] 6-minute walk test change, +24 [12.5] m; P < .001). Four weeks after surgery, the mean walking distance of the PG remained above baseline levels. Moreover, secondary parameters, such as chronic low-grade inflammation, preoperative physical quality of life, length of intensive care unit stay, mechanical ventilation time, and length of hospital stay, generally favored prehabilitation compared with standard ERAS care. Conclusions and Relevance: Per the results of this randomized clinical trial, a multimodal prehabilitation program may enhance physiological reserve, reduce morbidity, and promote surgical resilience in older patients with frailty undergoing radical gastrectomy. Trial Registration: ClinicalTrials.gov Identifier: NCT05352802.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7125770105",
+      "doi": "10.1016/j.ejphar.2026.178608",
+      "title": "14,15-EET mitigates sepsis-induced cardiomyopathy by inhibiting cardiomyocyte ferroptosis via PPARα activation",
+      "journal": "European Journal of Pharmacology",
+      "impact_proxy": 6.27,
+      "authors": "Wenbin Nan et al.",
+      "pub_date": "2026-01-28",
+      "is_oa": false,
+      "oa_url": "",
+      "abstract": "",
       "ai_summary": ""
     },
     {
