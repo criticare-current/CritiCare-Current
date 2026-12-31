@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 12:42 UTC",
-  "count": 496,
+  "updated_at": "2026-12-31 12:58 UTC",
+  "count": 500,
   "articles": [
     {
       "id": "https://openalex.org/W7128908050",
@@ -653,6 +653,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7214729535",
+      "doi": "10.1001/jama.2026.19747",
+      "title": "Permissive Blood Pressure Targets in Pediatric Critical Care: The PRESSURE Randomized Clinical Trial",
+      "journal": "JAMA",
+      "impact_proxy": 10.42,
+      "authors": "David Philip Inwald et al.",
+      "pub_date": "2026-09-29",
+      "is_oa": true,
+      "oa_url": "https://discovery.ucl.ac.uk/id/eprint/10231575/1/JAMA%20submission%20pressure%20.pdf",
+      "abstract": "Importance: Vasoactive drugs are often given to critically ill children to treat hypotension. However, optimal mean arterial pressure (MAP) targets are unknown. Objective: To evaluate whether adopting a permissive MAP target, and thereby potentially reducing exposure to vasoactive drugs, improves outcomes in hypotensive critically ill children. Design, Setting, and Participants: This multicenter, unblinded, pragmatic randomized clinical trial was conducted in 23 pediatric intensive care units (PICUs) in 3 countries. Critically ill children receiving invasive ventilation and vasoactive drugs for hypotension were enrolled between November 2021 and May 2026. Follow-up to the 30-day outcome was completed in June 2026. Interventions: Patients randomized to the intervention (n = 957) were assigned a permissive MAP target greater than the fifth percentile for age. Patients in the control group (n = 943) received usual care with MAP target set by the attending physician. Main Outcomes and Measures: The primary outcome was a composite of mortality and duration of invasive ventilation at 30 days. Secondary outcomes included mortality at PICU discharge, time to cessation of invasive ventilation, receipt and duration of kidney replacement therapy in PICU at 30 days, and length of PICU and hospital stay. Results: Of 1900 randomized patients, 910 in the permissive MAP target group and 904 in the usual care group were included for analysis of the primary outcome. Participants had a median (IQR) age of 4 (0-10) years and 44.8% were female; baseline characteristics were similar between the groups. Median (IQR) MAP while receiving vasoactive drugs was 58 (51-63) mm Hg in the permissive MAP target group and 61 (54-67) mm Hg in the usual care group. A permissive MAP target led to a 37.5% reduction in median norepinephrine-equivalent total dose compared with the usual care group. There was no significant difference between the groups in the primary outcome (probabilistic index, 0.52 [95% CI, 0.49-0.54]; P = .23). Six of the 7 secondary outcomes were similar between the groups, except median (IQR) PICU length of stay was significantly shorter in survivors in the permissive MAP target vs usual care group (159 [79-286] vs 166 [92-319] hours); probabilistic index, 0.53 [95% CI, 0.50-0.56]). Receipt of kidney replacement therapy and adverse events did not differ between the groups. Conclusions and Relevance: Adopting a permissive MAP target resulted in no significant difference in mortality and duration of invasive ventilation at 30 days compared with usual care. Trial Registration: isrctn.org Identifier: ISRCTN20609635; Swiss National Clinical Trial Portal: SNCTP000006590.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W2945712350",
       "doi": "10.24875/ciru.m18000025",
       "title": "Emergencias y urgencias obstétricas en el Hospital Central Militar (I): nuestra visión y el horizonte epidemiológico",
@@ -731,6 +744,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7211898668",
+      "doi": "10.1186/s13054-026-06323-z",
+      "title": "Early multimodal vasopressor strategy in septic shock: results of the TRICYCLE randomized controlled trial",
+      "journal": "Critical Care",
+      "impact_proxy": 10.8,
+      "authors": "Žiga Kalamar et al.",
+      "pub_date": "2026-09-07",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1186/s13054-026-06323-z",
+      "abstract": "BACKGROUND: Given multifactorial mechanisms driving vasodilation in septic shock, there is a strong physiological rationale for early initiation of multiple vasopressors (angiotensin II, vasopressin and norepinephrine) with complementary mechanisms of action. Such an approach could more effectively counteract the complex pathophysiological processes characteristic of septic shock. Here we tested the physiological and clinical effects of an early multimodal vasopressor strategy in patients with septic shock. METHODS: We randomly assigned patients with septic shock receiving ≥ 0.15 µg/kg/min of norepinephrine base to either intervention (early multimodal vasopressor administration: angiotensin II, vasopressin, and norepinephrine) group or control (classic stepwise vasopressor administration: norepinephrine dose increase followed by vasopressin and then by angiotensin II or other vasopressors) group. The primary outcome was change in plasma renin concentrations. This phase II trial was not powered to detect differences in mortality. RESULTS: A total of 79 patients were included (intervention group: n = 38, control group: n = 41). We observed a faster decline in plasma renin concentrations (2.61% per hour vs. 1.67% per hour; p = 0.015) and lactate concentrations (1.53% per hour vs. 1.01% per hour; p = 0.006) during the first 72 h in the intervention group compared to the control group. At 72 h, Sequential Organ Failure Assessment (SOFA) score was reduced by 3 points in the intervention group vs. 0 in the control group (p = 0.018). In the additional non-prespecified analyses, norepinephrine equivalent (NEE) dose decreased at a similar rate in the intervention and control groups over 72 h (- 5.41% per hour vs. -5.19% per hour; p = 0.47), whereas over the first 24 h, NEE dose decreased significantly faster in the intervention group (- 6.87% per hour vs. -3.03% per hour; p < 0.0004). The incidence of tachyarrhythmias was significantly lower in the intervention group (15.6% vs. 68.6%; p < 0.01). Intensive care unit mortality (26.3% vs. 41.5%; RR 0.635; 95% CI 0.33 to 1.21; p = 0.235) and 28-day mortality (36.8% vs. 46.3%; RR 0.795; 95% CI 0.47 to 1.35; p = 0.494) were similar. CONCLUSION: Early multimodal vasopressor therapy with Ang II, vasopressin and norepinephrine in patients with septic shock demonstrated promising physiological effects. These findings provide a rationale for a larger trial to assess whether early multimodal vasopressor therapy improves patient-centered outcomes. TRIAL REGISTRATION: ClinicalTrials.gov ID: NCT06155812. URL: https://clinicaltrials.gov/study/NCT06155812?term=NCT06155812&rank=1 . Trial registration date: 4 December 2023.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7206207965",
       "doi": "10.1038/s41586-026-10982-x",
       "title": "Functional chimeric mRNAs encode proteins in mammalian immunity",
@@ -767,6 +793,19 @@
       "is_oa": true,
       "oa_url": "https://www.cell.com/immunity/pdf/S1074-7613(26)00325-0.pdf",
       "abstract": "Deeper understanding of the temporal immune response architecture in sepsis may enable effective therapeutic interventions. Here, we investigated longitudinal immune response programs in critically ill patients with sepsis, as compared with elective cardiac surgery patients. Although transcriptomic profiles obtained at four clinical time points between admission and recovery or death showed substantial overlap, pseudotime analysis revealed a trajectory comprising three sepsis temporal immune states (STImS1-3). Weighted gene co-expression network analysis and immunophenotypic and cytokine profiles identified distinct programs associated with each STImS, and corresponding hub genes mapped to putative immunomodulatory targets, including interleukin 6 blockade, iron chelation, and anthracyclines. STImS1 was characterized by the strongest innate immune responses, elevated resistance programs, variable disease tolerance programs, and enrichment of low-resilience features, including mortality-associated signatures. In contrast, STImS3 was enriched for adaptive immune responses. Thus, clinical time and immune response trajectory are partially decoupled in sepsis, illustrating the need to align therapeutic intervention with the temporal immune state in sepsis.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7203868158",
+      "doi": "10.1016/j.lanepe.2026.101823",
+      "title": "Acute viral bronchiolitis before and after implementation of nirsevimab prophylaxis in Italy: a multicentre retrospective cohort study",
+      "journal": "The Lancet Regional Health - Europe",
+      "impact_proxy": 12.64,
+      "authors": "Mattia Spatuzzo et al.",
+      "pub_date": "2026-08-21",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1016/j.lanepe.2026.101823",
+      "abstract": "Background: Acute viral bronchiolitis is the leading cause of hospitalisation in the first year of life, with Respiratory Syncytial Virus (RSV) accounting for more than 60% of cases. A long-acting monoclonal antibody (nirsevimab) has been introduced for infants entering their first epidemic season. 2024-2025 season was the first with nirsevimab availability in Italy. We assessed its impact on bronchiolitis-related utilisation and clinical and virological characteristics of hospitalised infants. Methods: We conducted a multicentre retrospective cohort study including infants <12 months with all-cause bronchiolitis during two seasons: pre-implementation (October 2023-April 2024) and post-implementation (October 2024-April 2025). Data were collected from 30 university hospitals across 15 regions using ICD-10 codes. Outcomes were compared using propensity score matching and multivariate regression analyses. Findings: Following implementation, emergency department visits decreased by 48% (5076 vs 2633), pediatric ward admissions by 48% (2734 vs 1473) and pediatric intensive care unit admissions by 61% (334 vs 131). Analyses adjusted for local rollout showed reductions of 82% (RR 0.18), 84% (RR 0.16) and 79% (RR 0.20), respectively. Post-implementation, infants were older (aOR 1.07, 95% CI 1.04-1.10) with lower odds for low- (aOR 0.67, 95% CI 0.55-0.82) and high-flow (aOR 0.8; 95% CI 0.65-0.99) oxygen-therapy. RSV remained predominant (934/1473, 63%), while non-RSV infections increased (334/2734, 12% vs 305/1473, 21%). Most infants had not received prophylaxis; 372 (25%) hospitalised despite nirsevimab were younger (5.2 ± 3.5 vs 2.8 ± 1.9, p < 0.001) and had more comorbidities (11%, 82/745 vs 22%, 37/168, p < 0.001). Interpretation: In Italy, nirsevimab was associated with reduced all-cause bronchiolitis-related utilisation and milder disease. Underlying conditions remained a determinant for severe outcomes despite prophylaxis. Funding: No funding was received for this study.",
       "ai_summary": ""
     },
     {
@@ -1105,6 +1144,19 @@
       "is_oa": true,
       "oa_url": "https://link.springer.com/content/pdf/10.1007/s00134-026-08492-5.pdf",
       "abstract": "BACKGROUND: Besides temperature management, there is currently no effective therapy to decrease the burden of post-cardiac arrest syndrome. The pleiotropic effects of vitamin C may improve clinical outcome. PURPOSE: This trial investigated whether early administration of 3 g or 10 g intravenous vitamin C attenuated organ dysfunction post-cardiac arrest. METHODS: In this double-blind, multi-center, phase 2 trial, comatose adults resuscitated from shockable out-of-hospital cardiac arrest randomly received intravenously placebo, supplementary (3 g) or supraphysiological dose (10 g) vitamin C daily for 96 h. The primary endpoint was the 96 h change in the resuscitation-sequential organ failure assessment (R-SOFA) score. Secondary endpoints included neurological outcome, myocardial injury, vasopressor- and ventilator-free days, renal function, ICU-acquired weakness, delirium, length of ICU and hospital stay, and 28- and 180-day mortality. RESULTS: 273 patients (93 on placebo, 91 on 3 g and 89 on 10 g) were included in the primary analysis. Mean (SD) change in R-SOFA score at 96 h was - 3.2 (5.7) in the placebo group, - 2.3 (7.4) in the 3 g group, and - 0.8 (7.6) in the 10 g group (p = 0.04 for overall difference). 10 g vitamin C resulted in 2.5 points less improvement in R-SOFA score compared with placebo (95% CI 0.5-4.5; p = 0.01), and 1.6 points less improvement compared with 3 g vitamin C (95% CI - 0.4 to 3.6; p = 0.12). Vitamin C 10 g led to higher troponin T release, worse renal function and worse neurological outcomes. CONCLUSION: In out-of-hospital cardiac arrest patients, intravenous vitamin C did not reduce organ dysfunction at 96 h, but even worsened organ function outcomes in the 10 g group. TRIAL REGISTRATION: NCT03509662.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7164830832",
+      "doi": "10.1016/j.bja.2026.04.056",
+      "title": "Impact of high versus low fraction of inspired oxygen for anaesthetic washout and extubation on postoperative pulmonary atelectasis formation and oxygenation: a randomised controlled trial",
+      "journal": "British Journal of Anaesthesia",
+      "impact_proxy": 5.23,
+      "authors": "Béla‐Simon Paschold et al.",
+      "pub_date": "2026-06-15",
+      "is_oa": false,
+      "oa_url": "",
+      "abstract": "",
       "ai_summary": ""
     },
     {
@@ -2135,6 +2187,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7154472164",
+      "doi": "10.1093/cid/ciag165",
+      "title": "Impact of Procalcitonin Testing on Antibiotic Use in Patients Hospitalized With Community-Acquired Pneumonia: A Multi-Hospital Cohort Study",
+      "journal": "Clinical Infectious Diseases",
+      "impact_proxy": 7.04,
+      "authors": "Abhishek Deshpande et al.",
+      "pub_date": "2026-04-15",
+      "is_oa": true,
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13537123/pdf/ciag165.pdf",
+      "abstract": "BACKGROUND: Procalcitonin (PCT) testing may guide antibiotic decisions in community-acquired pneumonia (CAP), but real-world evidence of its impact on antibiotic prescribing in the era of shorter antibiotic courses remains limited. METHODS: We conducted a retrospective cohort study of adults with CAP admitted to the wards of 12 hospitals between November 2022 and January 2025. Primary analyses included: (1) PCT testing rates at admission, (2) the association between PCT testing and duration of antibiotic therapy, and (3) among patients initiated on extended-spectrum antibiotics (ESAs), the relationship between PCT results and early de-escalation. We compared outcomes between PCT-tested and untested patients and between those with low (<0.1 μg/L) vs high (≥0.1 μg/L) PCT values using propensity score overlap weighting to control for potential confounders. RESULTS: Among 17 290 non-intensive care unit (ICU) admissions for CAP, PCT testing was performed for 10 658 patients (59.5%) within 24 hours of admission. After adjustments, PCT testing was associated with shorter antibiotic duration (adjusted mean difference, -0.32 days; 95% confidence interval [CI], -.52 to -.12) but was not significantly associated with ESA de-escalation compared with no PCT testing (hazard ratio, 1.05; 95% CI, .99-1.12). Patients with low PCT values received shorter antibiotic courses compared with those with high values (adjusted mean difference, -0.56 days; 95% CI, -.85 to -.49). CONCLUSIONS: In non-ICU patients with CAP, PCT testing was associated with modest differences in antibiotic duration, primarily when values were low.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7154481572",
       "doi": "10.3389/fmicb.2026.1784001",
       "title": "Prevalence and antimicrobial resistance of Acinetobacter baumannii isolated from endotracheal aspirates in a tertiary-care intensive care unit from South India",
@@ -3107,6 +3172,19 @@
       "is_oa": true,
       "oa_url": "https://www.science.org/doi/pdf/10.1126/sciadv.adz3266?download=true",
       "abstract": "Sepsis-induced cardiac dysfunction arises from complex intercellular communication networks that extend beyond direct cardiomyocyte damage, yet the nanoscale mechanisms governing these interactions remain poorly understood. Here, we identify tunneling nanotubes (TNTs) as dynamic biological nanostructures facilitating intercellular mitochondrial transfer, revealing their critical role in septic cardiac remodeling. Using a murine cecal ligation and puncture (CLP) model and single-cell RNA sequencing, we demonstrate that sepsis reprograms cardiac endothelial cells, fibroblasts, and macrophages, generating metabolically impaired subpopulations with dysfunctional mitochondrial respiration. We uncover a Drp1-driven cytoskeletal remodeling process that orchestrates TNT biogenesis, wherein Drp1 interacts with Filamin and Kinesin to regulate TNT formation and extension, enabling long-range organelle trafficking. Cardiac-specific Drp1 knockout disrupts TNT-mediated mitochondrial exchange, halting metabolic deterioration and reversing cellular reprogramming. These findings establish Drp1-mediated TNT networks as nanoscale conduits of organelle communication, offering insights into biological nanotube engineering, cellular-scale nanotechnology, and potential therapeutic interventions for mitochondrial dysfunction in sepsis.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7134954852",
+      "doi": "10.1001/jamanetworkopen.2026.0390",
+      "title": "Sivelestat and Incidence of Acute Respiratory Distress Syndrome After Cardiovascular Surgery: A Randomized Clinical Trial",
+      "journal": "JAMA Network Open",
+      "impact_proxy": 11.11,
+      "authors": "Tuo Pan et al.",
+      "pub_date": "2026-03-11",
+      "is_oa": true,
+      "oa_url": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2846209/pan_2026_oi_260030_1772645496.15938.pdf",
+      "abstract": "Importance: Acute respiratory distress syndrome (ARDS) represents a frequent and serious complication after cardiovascular surgery. Although sivelestat, a specific neutrophil elastase inhibitor, has demonstrated therapeutic potential in preliminary studies, the evidence remains limited by methodological constraints of observational designs and underpowered studies. Objective: To evaluate the efficacy of sivelestat vs placebo in reducing the incidence of postoperative ARDS and associated complications among patients undergoing major cardiovascular procedures. Design, Setting, and Participants: This single-center, randomized, placebo-controlled clinical trial conducted at a tertiary care academic medical center om China enrolled 424 participants between February 15, 2024, and April 16, 2025, with a 90-day postoperative follow-up period. Participants were consecutive patients scheduled for cardiovascular surgery, including coronary artery bypass grafting, valve surgeries, ascending aortic reconstruction, combined procedures, congenital heart defect repairs, and cardiac tumor resections. Interventions: Participants were randomly allocated (1:1) to receive either continuous intravenous sivelestat (0.2 mg/kg/h), initiated immediately on intensive care unit (ICU) admission postoperatively and continued for up to 7 days or until ICU discharge; or volume-matched 0.9% sodium chloride placebo administered on an identical schedule. Main Outcomes and Measures: The primary outcome was the incidence of ARDS. Secondary outcomes included serial measurements of inflammatory biomarkers, including interleukin 6 and interleukin 8, tumor necrosis factor, systemic immune-inflammation index, and serum neutrophil elastase, on postoperative days 1, 3, 5, and 7, along with ARDS-related clinical outcomes including death, pneumonia, and reintubation. Analysis was performed on an intention-to-treat basis. Results: Among 424 randomized patients, 382 completed the trial (mean [SD] age, 62.9 [6.2] years; 210 male [55.0%]). Adverse events monitored for safety did not differ between groups. The sivelestat group had significantly lower rates of ARDS (16.8% [32 of 190] vs 31.2% [60 of 192]; P < .001), and 90-day mortality (1.1% [2 of 190] vs 5.2% [10 of 192]; P = .02). Postoperative inflammatory biomarkers, including neutrophil elastase and interleukin 6, were significantly reduced in the sivelestat group. Conclusion and Relevance: In this single-center, randomized, placebo-controlled clinical trial of patients undergoing cardiovascular surgery, sivelestat significantly reduced ARDS incidence and 90-day all-cause mortality. Sivelestat attenuated neutrophil-driven inflammation by dynamically suppressing neutrophil elastase and reducing key downstream biomarkers. These preliminary findings suggest sivelestat may be a pharmacologic option to mitigate ARDS in cardiovascular procedures. Trial Registration: ClinicalTrials.gov Identifier: NCT06276569.",
       "ai_summary": ""
     },
     {
@@ -5281,6 +5359,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7124274814",
+      "doi": "10.3390/jcm15020690",
+      "title": "Acute Kidney Injury in Hospitalized Cancer Patients: Single-Centre Real-Life Analysis of Incidence and Clinical Impact",
+      "journal": "Journal of Clinical Medicine",
+      "impact_proxy": 4.94,
+      "authors": "Pasquale B. Esposito et al.",
+      "pub_date": "2026-01-15",
+      "is_oa": true,
+      "oa_url": "https://www.mdpi.com/2077-0383/15/2/690/pdf?version=1768455340",
+      "abstract": "Background: Acute kidney injury (AKI) is a frequent and clinically relevant complication in cancer patients, with highly variable incidence. AKI increases morbidity and mortality, prolongs hospitalization, and may limit access to oncologic therapies. This study evaluated the incidence, risk factors, and outcomes of AKI in hospitalized cancer patients. Methods: We retrospectively analyzed patients admitted between 1 January 2016 and 31 December 2019. Individuals with cancer were identified and categorized into three groups: hematologic malignancies, solid cancers with metastases, and solid cancers without metastases. Demographic, clinical, and laboratory data were collected, and AKI was defined and staged according to KDIGO criteria, evaluating serum creatinine changes. Results: Among 56,390 hospitalized patients, 6723 (11.9%) had a cancer diagnosis. AKI incidence was significantly higher in cancer versus non-cancer patients (30.1% vs. 19.6%). Hematologic cancers showed the highest incidence (39.3%). Among hematologic patients, ICU admission, sepsis, and diabetes were strongly associated with AKI. In non-metastatic solid cancers, more conventional factors-including female sex, older age, sepsis, and ICU admission-were significant predictors. In contrast, in metastatic solid cancers, traditional AKI risk factors did not correlate with increased AKI occurrence. In cancer patients overall, AKI per se did not increase mortality risk; however, stage 3 AKI was associated with significantly higher mortality (HR 1.37, 95% CI 1.13-1.66, p < 0.001). Conclusions: AKI is common in hospitalized cancer patients, with specific patterns and heterogeneous risk factors and impact on outcomes. Implementation of tailored preventive strategies and early recognition are necessary to mitigate progression and improve clinical trajectories.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7124170073",
       "doi": "10.1038/s41586-025-09923-x",
       "title": "Disease tolerance and infection pathogenesis age-related tradeoffs in mice",
@@ -6409,45 +6500,6 @@
       "is_oa": true,
       "oa_url": "https://doi.org/10.1186/s12951-025-03972-0",
       "abstract": "Sepsis-induced acute lung injury is a life-threatening complication with limited therapeutic options. Although the gut-lung axis is crucial in sepsis pathogenesis, effective interventions targeting this pathway remain scarce. Here, we developed multi-enzymatic platinum-doped emodin carbon dots (Pt-ECDs) via a hydrothermal method. Pt-ECDs exhibited superior catalase, superoxide dismutase, glutathione peroxidase and peroxidase-like activities, enabling potent reactive oxygen species (ROS) scavenging. In a murine sepsis model, oral Pt-ECDs significantly improved survival, reduced systemic inflammation, and ameliorated lung injury. Transcriptomic analysis revealed that Pt-ECDs suppressed oxidative stress and macrophage pyroptosis in lung tissues. Mechanistically, integrated metabolomic and microbiome analyses demonstrated that Pt-ECDs modulated the gut microbiota, specifically inhibiting g_Bacteroides-derived palmitic acid (PA) production. We further confirmed that PA exacerbates macrophage pyroptosis and pro-inflammatory polarization by directly binding to NOX2 and NLRP3. Crucially, fecal microbiota transplantation from Pt-ECDs-treated mice attenuated septic lung injury, whereas microbiota depletion abolished the therapeutic benefits. Collectively, our findings identify Pt-ECDs as a promising nanotherapeutic that alleviates septic lung injury by targeting the gut microbiota-palmitic acid-pyroptosis axis.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117294252",
-      "doi": "10.1001/jamanetworkopen.2025.50454",
-      "title": "Diagnostic Codes in AI Prediction Models and Label Leakage of Same-Admission Clinical Outcomes",
-      "journal": "JAMA Network Open",
-      "impact_proxy": 11.07,
-      "authors": "Bashar Ramadan et al.",
-      "pub_date": "2025-12-26",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.1001/jamanetworkopen.2025.50454",
-      "abstract": "Importance: Artificial intelligence models that predict same-admission outcomes for hospitalized patients, such as inpatient mortality, often rely on International Classification of Diseases (ICD) diagnostic codes, even when these codes are not finalized until after discharge. Objective: To investigate the extent to which the inclusion of ICD codes as features in predictive models are associated with inflated performance metrics via label leakage (eg, including the code for cardiac arrest into an inpatient mortality prediction model) and assess the prevalence and implications of this practice in existing literature. Design, Setting, and Participants: This prognostic study examined publicly available, deidentified inpatient electronic health record data from the Medical Information Mart for Intensive Care IV (MIMIC-IV) database. Patients admitted to an intensive care unit or emergency department at Beth Israel Deaconess Medical Center between January 1, 2008, and December 31, 2019, were included. These data were analyzed between December 18, 2024, and January 14, 2025. A targeted literature review of same-admission prediction models using MIMIC with ICD codes as features was performed between November 20 and 27, 2024. Main Outcome and Measures: Using a standard training-validation-test split procedure, prediction models were developed for inpatient mortality (logistic regression, random forest, and XGBoost) using only ICD codes as features. Performance in the test set was analyzed using areas under the receiver operating curve and variable importance. Frequencies of studies using same-admission prediction models using MIMIC with ICD codes were calculated from the targeted literature review. Results: The study cohort consisted of 180 640 patients (mean [SD] age at admission, 58.7 [19.2] years; 53.0% female), of whom 8573 (4.7%) died during the admission. The models using ICD codes predicted in-hospital mortality with high performance in the test dataset, with areas under the receiver operating curve of 0.976 (95% CI, 0.973-0.980) (logistic regression), 0.971 (95% CI, 0.967-0.974) (random forest), and 0.973 (95% CI, 0.968-0.977) (XGBoost). The most important ICD codes were subdural hemorrhage (OR, 389.99; 95% CI, 28.79-5283.59), cardiac arrest (OR, 219.58; 95% CI, 159.61-302.08), brain death (OR, 112.78; 95% CI, 13.42-947.70), and encounter for palliative care (OR, 98.04; 95% CI, 83.16-115.58). The literature review found that 37 of 92 studies (40.2%) using MIMIC to predict same-admission outcomes included ICD codes as features, even though both MIMIC publications and documentation clearly state that ICD codes are derived after discharge. Conclusions and Relevance: This prognostic study of the MIMIC-IV database suggests that using ICD codes as features in same-admission prediction models may be a severe methodological flaw associated with inflated performance metrics, rendering models incapable of clinically useful predictions. The literature review found that the practice is common. Addressing this challenge is essential for advancing trustworthy artificial intelligence in health care.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117300816",
-      "doi": "10.1001/jamaoncol.2025.5594",
-      "title": "Immune Checkpoint Inhibitor–Induced Diabetes Across National Cancer Institute Trials That Included PD-1 or PD-L1 Agents",
-      "journal": "JAMA Oncology",
-      "impact_proxy": 10.68,
-      "authors": "Zoe Quandt et al.",
-      "pub_date": "2025-12-26",
-      "is_oa": false,
-      "oa_url": "",
-      "abstract": "Importance: Immune-related adverse events (IRAEs) limit the use of cancer immunotherapy. Understanding the risk of severe IRAEs may help improve the use of cancer immunotherapy. Objective: To review and assess hyperglycemic events across thousands of patients to characterize immune checkpoint inhibitor (ICI)-induced diabetes (ICI-D) using a large-scale trial conglomerate. Design, Setting, and Participants: Adverse event (AE) reports related to diabetes, hyperglycemia, and acidosis were retrieved from the National Cancer Institute (NCI) Cancer Therapy Evaluation Program (CTEP) database. Trial data from June 2015 to December 2022 were analyzed. Clinical information was manually retrieved. Overall counts of patients on each trial were retrieved from central NCI data. NCI CTEP trials are hosted in both academic and community medical centers. This analysis includes patients across 158 trials who were treated with varying regimens that included programmed cell death 1 protein (PD-1) or programmed cell death 1 ligand 1 (PD-L1) inhibitors through an NCI CTEP trial for their cancer from June 2015 to December 2022. Data clarifications were requested and then data were analyzed from January 2023 to June 1, 2025. Main Outcomes and Measures: Clinical characteristics differentiating ICI-D from other causes of hyperglycemia were enumerated. Cumulative incidence rates of ICI-D were calculated using trial-level data. Logistic regression was used to calculate the odds of developing ICI-D. Results: In 13 966 patients across 158 trials, the overall cumulative incidence of ICI-D was low (0.52 per 100 treated patients), but incidence varied by treatment type and was lower if patients were exposed to concurrent chemotherapy (0.65% without chemotherapy vs 0.26% with chemotherapy; odds ratio [OR], 0.38; 95% CI, 0.21-0.71; P = .002) and higher if patients were exposed to combined immunotherapy (0.94% with combination immunotherapy vs 0.37% with PD-1/PD-L1 inhibitor monotherapy; OR, 2.68; 95% CI, 1.69-4.24). Despite these low rates, the health care burden of ICI-D was high, with 90% requiring hospitalization at diagnosis and 43% requiring intensive care. The degree of hyperglycemia can be used to differentiate different etiologies of hyperglycemia, with higher glucose levels being more likely to be due to ICI-D. Conclusions and Relevance: Results of this study suggest that ICI-D is a rare but morbid condition that varies based on the combination of ICIs with other agents.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117312553",
-      "doi": "10.1016/j.hrtlng.2025.102692",
-      "title": "Diaphragmatic ultrasound in guiding weaning from invasive mechanical ventilation in patients with acute exacerbation of chronic obstructive pulmonary disease",
-      "journal": "Heart & Lung",
-      "impact_proxy": 2.83,
-      "authors": "Shunnan Sun et al.",
-      "pub_date": "2025-12-26",
-      "is_oa": false,
-      "oa_url": "",
-      "abstract": "",
       "ai_summary": ""
     }
   ]
