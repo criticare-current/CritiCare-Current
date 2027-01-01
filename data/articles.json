@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 12:58 UTC",
+  "updated_at": "2027-01-01 13:32 UTC",
   "count": 500,
   "articles": [
     {
@@ -1108,6 +1108,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7166356943",
+      "doi": "10.1038/s41467-026-74828-w",
+      "title": "Targeting macrophage ferritin heavy chain mitigates ferroptosis and lung injury in experimental acute respiratory distress syndrome",
+      "journal": "Nature Communications",
+      "impact_proxy": 24.79,
+      "authors": "William Z. Zhang et al.",
+      "pub_date": "2026-06-27",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1038/s41467-026-74828-w",
+      "abstract": "Ferritin, composed of heavy chain (FTH1) and light chain (FTL) subunits, is a key intracellular iron storage protein, but the origin and biological role of extracellular ferritin (ex-ferritin) remain poorly understood. Elevated serum ex-ferritin is associated with worse outcomes in acute respiratory distress syndrome (ARDS). Here, we show that both FTH1 and FTL are significantly enriched in the serum, blood monocytes, and alveolar macrophages (AM) of individuals with ARDS, findings we replicate in a murine hyperoxia-induced acute lung injury model. Myeloid-specific FTH1 (Fth1ΔLysM) deletion attenuates lung injury, and is associated with reduced macrophage ferroptosis, altered airway inflammatory responses, lower extracellular iron and compensatory secretion of FTL-ex-ferritin. While pharmacologic ferroptosis inhibition prior to hyperoxia had no effect, transplantation of FTL-ex-ferritin-enriched bronchoalveolar lavage fluid conferred protection from lung injury. These findings identify macrophage ferritin metabolism and ex-ferritin secretion as critical regulators of lung injury, offering new insights into the pathobiology of ARDS.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W4402167172",
       "doi": "10.1038/s41467-026-74190-x",
       "title": "Pulmonary inflammation in severe pneumonia is characterised by compartmentalised and mechanistically distinct sub-phenotypes",
@@ -1134,6 +1147,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7165181714",
+      "doi": "10.3389/fmed.2026.1857973",
+      "title": "Comparative predictive value of nine inflammation-derived haematological indices for 28-day mortality in patients with sepsis: a multicentre retrospective cohort study",
+      "journal": "Frontiers in Medicine",
+      "impact_proxy": 5.67,
+      "authors": "Kaihuan Zhou et al.",
+      "pub_date": "2026-06-19",
+      "is_oa": true,
+      "oa_url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1857973/pdf",
+      "abstract": "Background: Sepsis is associated with high mortality, and early risk stratification is essential. Inflammation-derived hematological indices from routine complete blood count testing are readily available, inexpensive, and reproducible, but their comparative prognostic value in sepsis remains unclear. Methods: This multicenter retrospective cohort study used the MIMIC-IV database as the development cohort and the First Affiliated Hospital of Guangxi Medical University as the external validation cohort. Adult patients meeting Sepsis-3 criteria with an intensive care unit length of stay >24 h were included. Nine inflammation-derived hematological indices were evaluated: neutrophil-to-lymphocyte ratio, platelet-to-lymphocyte ratio, monocyte-to-lymphocyte ratio, neutrophil-to-monocyte ratio, neutrophil-to-platelet ratio, monocyte-to-platelet ratio, systemic immune-inflammation index, systemic inflammation response index, and aggregate index of systemic inflammation. Cox regression, restricted cubic spline analysis, receiver operating characteristic curves, calibration curves, decision curve analysis, and Sequential Organ Failure Assessment combined analyses assessed their prognostic value for 28-day all-cause mortality after the 24 h landmark time. Results: The development cohort included 26,512 patients with sepsis, among whom 2,669 died within 28 days. All nine indices were significantly associated with 28-day mortality after the landmark time. In the fully adjusted model, monocyte-to-lymphocyte ratio, neutrophil-to-platelet ratio, neutrophil-to-lymphocyte ratio, and systemic inflammation response index showed relatively larger effect estimates. Unadjusted discrimination was generally moderate, with the neutrophil-to-lymphocyte ratio showing the highest area under the curve. Restricted cubic spline analysis showed non-linear associations between all indices and mortality risk, although inflection points should not be interpreted as clinical thresholds. Fully adjusted and Sequential Organ Failure Assessment combined analyses suggested supplementary prognostic information, particularly from neutrophil-to-lymphocyte ratio, systemic inflammation response index, and monocyte-to-lymphocyte ratio. The external validation cohort included 850 patients, among whom 182 died within 28 days. After full adjustment, none of the indices remained significantly associated with 28-day mortality. Conclusion: Inflammation-derived hematological indices were associated with 28-day mortality and showed non-linear risk patterns in the development cohort. However, their standalone discriminatory ability was limited, and externally validated associations were not consistent. These indices may serve as supplementary markers alongside conventional severity scores rather than independent mortality prediction tools. Further prospective multicentre validation is warranted.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7164881794",
       "doi": "10.1007/s00134-026-08492-5",
       "title": "Early high-dose vitamin C for out-of-hospital cardiac arrest: the VITaCCA randomized clinical trial",
@@ -1144,6 +1170,19 @@
       "is_oa": true,
       "oa_url": "https://link.springer.com/content/pdf/10.1007/s00134-026-08492-5.pdf",
       "abstract": "BACKGROUND: Besides temperature management, there is currently no effective therapy to decrease the burden of post-cardiac arrest syndrome. The pleiotropic effects of vitamin C may improve clinical outcome. PURPOSE: This trial investigated whether early administration of 3 g or 10 g intravenous vitamin C attenuated organ dysfunction post-cardiac arrest. METHODS: In this double-blind, multi-center, phase 2 trial, comatose adults resuscitated from shockable out-of-hospital cardiac arrest randomly received intravenously placebo, supplementary (3 g) or supraphysiological dose (10 g) vitamin C daily for 96 h. The primary endpoint was the 96 h change in the resuscitation-sequential organ failure assessment (R-SOFA) score. Secondary endpoints included neurological outcome, myocardial injury, vasopressor- and ventilator-free days, renal function, ICU-acquired weakness, delirium, length of ICU and hospital stay, and 28- and 180-day mortality. RESULTS: 273 patients (93 on placebo, 91 on 3 g and 89 on 10 g) were included in the primary analysis. Mean (SD) change in R-SOFA score at 96 h was - 3.2 (5.7) in the placebo group, - 2.3 (7.4) in the 3 g group, and - 0.8 (7.6) in the 10 g group (p = 0.04 for overall difference). 10 g vitamin C resulted in 2.5 points less improvement in R-SOFA score compared with placebo (95% CI 0.5-4.5; p = 0.01), and 1.6 points less improvement compared with 3 g vitamin C (95% CI - 0.4 to 3.6; p = 0.12). Vitamin C 10 g led to higher troponin T release, worse renal function and worse neurological outcomes. CONCLUSION: In out-of-hospital cardiac arrest patients, intravenous vitamin C did not reduce organ dysfunction at 96 h, but even worsened organ function outcomes in the 10 g group. TRIAL REGISTRATION: NCT03509662.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7164828307",
+      "doi": "10.1038/s44401-026-00095-y",
+      "title": "A multimodal generative model for structured and unstructured electronic health records",
+      "journal": "npj Health Systems",
+      "impact_proxy": 19.52,
+      "authors": "Sonish Sivarajkumar et al.",
+      "pub_date": "2026-06-15",
+      "is_oa": true,
+      "oa_url": "https://www.nature.com/articles/s44401-026-00095-y.pdf",
+      "abstract": "Electronic health records (EHRs) are rich clinical data sources but complex repositories of patient data, spanning structured elements (demographics, vitals, lab results, codes), unstructured clinical notes and other modalities of data. Harnessing this heterogeneity for AI-driven clinical insight remains challenging: most current approaches either serialize numeric EHR data into text, risking loss of temporal and quantitative detail, or learn patient embeddings from structured data alone without generative capability. We present Generative Deep Patient (GDP), a multimodal generative model trained on Medical Information Mart for Intensive Care (MIMIC)-IV that jointly models structured EHR time-series and unstructured clinical texts. GDP encodes structured EHR events via a Convolutional Neural Network (CNN)-Transformer encoder and fuses them with clinical text representations through cross-modal attention into a Large Language Model Meta AI (LLaMA)-based generative decoder. GDP is trained using a combination of generative pretraining and auxiliary temporal objectives, followed by multi-task fine-tuning for clinical prediction and narrative generation. Evaluated on the MIMIC-IV dataset, GDP achieved strong predictive performance for heart failure (Area Under the Receiver Operating Characteristic [AUROC] = 0.923), type 2 diabetes (AUROC = 0.817), and 30-day readmission (AUROC = 0.627). In narrative generation, GDP produced clinically coherent discharge summaries with Recall-Oriented Understudy for Gisting Evaluation (ROUGE)-L = 0.135 and Bidirectional Encoder Representations from Transformers Score (BERTScore)-F1 = 0.545. Human evaluation demonstrated high faithfulness, fluency, and clinical utility. These findings demonstrate that unified multimodal generative modeling of structured EHR and clinical text is feasible and yields competitive performance on multiple downstream tasks in MIMIC-IV, informing future EHR-scale multimodal model development.",
       "ai_summary": ""
     },
     {
@@ -1849,6 +1888,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7160444094",
+      "doi": "10.70829/ijrmcs.v04.i01.023",
+      "title": "Design and Optimization of Mobile ECMO (Extracorporeal Membrane Oxygenation) Machine and Life Support Units",
+      "journal": "International Journal of Research in Medical and Clinical Science",
+      "impact_proxy": 2.83,
+      "authors": "Emin Taner ELMAS",
+      "pub_date": "2026-05-05",
+      "is_oa": true,
+      "oa_url": "https://www.journalserapublications.com/index.php/ijrmcs/article/download/212/149",
+      "abstract": "Developing an ECMO device following Dr. Emin Taner Elmas’s engineering principles is a complex, multi-phase endeavor that necessitates the integration of thermodynamics, fluid mechanics, and bio-robotics. Central to this process are his theoretical frameworks, particularly the Fifth Law of Thermodynamics and Medical Thermodynamics, which play a foundational role in the device’s design and functionality. The production requires several key engineering steps, outlined as follows: • Medical Thermodynamic Design (Heat Exchanger): Leveraging Dr. Elmas’s expertise in heat transfer, the heat exchanger unit of the device is designed to maintain precise temperature control and high energy efficiency. Using his “open system” models, the design ensures that blood does not cool during extracorporeal circulation. • Hemodynamic Pump Engineering: Applying principles from fluid mechanics, the centrifugal pump responsible for blood circulation is engineered to generate laminar flow patterns that minimize the risk of hemolysis and clot formation. These designs are fine-tuned using energy transfer analyses pioneered by Dr. Elmas. • Bio-Robotic Control Interface: Incorporating Dr. Elmas’s bio-robotic resonance theories, the software and control systems allow the ECMO device to dynamically respond to real-time patient data, such as heart rate and oxygen requirements. This results in a frequency-based adaptive control mechanism for optimal operation. • Material Selection and Manufacturing: Advanced biocompatible materials, such as medical-grade polyurethane, are selected for components in contact with blood. This choice aligns with Dr. Elmas’s commitment to sustainable engineering and high-performance material science. • Energy Management: Insights from Dr. Elmas’s work on energy management and renewable technologies inform the development of efficient, long-lasting power systems. This is especially critical for portable ECMO units, which benefit from low-energy motor drives and durable battery technologies. By synthesizing these innovative engineering approaches, an ECMO device can be developed that reflects Dr. Elmas’s pioneering contributions to medical technologies and sustainable design. Dr. Emin Taner Elmas’s expertise in energy management and renewable energy presents innovative avenues for improving the design and functionality of mobile ECMO (Extracorporeal Membrane Oxygenation) units. By focusing on key aspects such as energy independence, efficiency, and portability, his academic contributions—highlighted in his Google Scholar and ResearchGate profiles—can be applied as follows: Energy Analysis and Efficiency Dr. Elmas’s research on energy management at Iğdır University provides invaluable insights into optimizing the battery life of mobile ECMO units. His work enables detailed analysis of the power consumption profiles of these devices, facilitating efficient operation by incorporating features like adjustable energy-saving modes for non-critical systems such as screen brightness and data transmission frequency. Thermodynamic Battery Management Using principles from the “ELMAS Thermodynamic Theory,” Dr. Elmas introduces advanced energy transfer models applicable to open and closed systems for managing battery heating and minimizing efficiency loss. This ensures thermal stability for batteries during transport via ambulances or helicopters and contributes to uninterrupted device operation over extended periods. Renewable Energy Integration and Hybrid Systems Dr. Elmas’s expertise in renewable energy design and park management introduces the potential for integrating flexible solar panels into mobile ECMO units or transport ambulances. This innovation mitigates stress on primary power sources, particularly during lengthy patient transfers, enabling a hybrid energy system to sustain the device’s functions. Sustainable Mobility Solutions Drawing from his experience with unique mobile health systems such as the “Amphibious Mobile Snow Track Ambulance,” Dr. Elmas can provide guidance for designing durable, low-energy transportation platforms. These systems are especially useful for mobilizing sensitive ECMO equipment across challenging terrains. Collectively, Dr. Elmas’s multidisciplinary research enhances the safety, efficiency, and endurance of mobile ECMO operations in out-of-hospital settings. Transforming Battery Technologies Within Mobile ECMO Units Dr. Elmas’s thermodynamic and energy management studies offer groundbreaking solutions for improving the batteries inside mobile ECMO devices: Thermal Stability and Lithium-Ion Management By applying thermodynamic modeling to regulate heat during charging and discharging cycles, Dr. Elmas proposes innovations such as “smart thermal jackets” that enhance safety by minimizing risks of overheating or explosions in lithium-ion batteries, crucial for mobile applications. Energy Density Optimization Building on calculations from the fifth law of thermodynamics, Dr. Elmas identifies approaches for selecting battery cells capable of storing higher energy density in a compact form factor. This allows efficient energy transfer to ECMO pumps while reducing power losses, extending operational reliability. Integrating ECMO Devices Into Ambulance Systems Dr. Elmas’s experience in mobile health engineering informs essential upgrades for embedding mobile ECMO units into ambulance systems: Hybrid Energy Supply Flexible solar panels mounted on ambulance roofs, developed through his renewable energy research, enable continuous power supply to ECMO batteries during patient transportation. This safety-enhancing feature is invaluable for long-distance operations. Vibration and Resonance Control Through bio-robotic resonance studies, Dr. Elmas offers solutions to design suspension and isolation setups that reduce movement-induced vibrations and their effects on ECMO sensors and power management components. Centralized Energy Management Software Leveraging Dr. Elmas’s algorithms for energy management, a software system could dynamically optimize power sources—shifting between onboard battery packs, ambulance generators, or external solar input—to ensure maximum operational efficiency throughout the journey. The pioneering engineering applications stemming from Dr. Emin Taner Elmas’s expertise have the potential to revolutionize both battery technologies within mobile ECMO devices and their seamless integration into ambulance systems. These interdisciplinary contributions promise robust solutions for supporting life-saving technologies even under demanding conditions. [1-65].",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7160948422",
       "doi": "10.1038/s41591-026-04362-1",
       "title": "CRISPR−Cas9 CD33-deleted allogeneic hematopoietic cell transplantation with gemtuzumab ozogamicin maintenance in AML: a phase 1/2 trial",
@@ -2015,6 +2067,19 @@
       "is_oa": true,
       "oa_url": "https://doi.org/10.1016/j.jare.2026.04.065",
       "abstract": "INTRODUCTION: Sepsis is a life-threatening dysregulated host response to infection, lacks effective therapies. ChaC glutathione-specific γ-glutamylcyclotransferase 1 (CHAC1) is elevated in sepsis and correlates with severity, but its functional role in the pathogenesis of sepsis-induced organ damage is unclear. OBJECTIVES: We aimed to define the contribution of CHAC1 to sepsis-induced organ injury and elucidate the underlying mechanisms involving gut microbiota-derived metabolites and host immunity. METHODS: Chac1-/- mice were subjected to LPS-induced endotoxemia to evaluate organ injury. The gut microbiota's role was defined by 16S rRNA gene sequencing, microbiota depletion and fecal microbiota transplantation (FMT). The effect of microbiota-derived metabolite indole-3-carboxylic acid (ICA) was assessed in vivo. Underlying mechanisms were investigated via macrophage depletion, AHR pharmacological/genetic inhibition, and in vitro studies with RAW264.7 cells and bone marrow-derived macrophages. RESULTS: Serum CHAC1 was elevated in septic patients and mice, correlating with disease severity. Chac1 deficiency protected against sepsis-induced multi-organ injury, an effect that was gut microbiota-dependent. Chac1-/- mice exhibited a remodeled gut microbiota, with enrichment of Akkermansia muciniphila and increased levels of the tryptophan metabolite ICA. Exogenous ICA or A. muciniphila supplementation recapitulated the protective phenotype. ICA treatment improved survival, attenuated inflammation, and reduced organ injury by activating the aryl hydrocarbon receptor (AHR) in macrophages. This was evidenced by AHR nuclear translocation, and siRNA-mediated AHR knockdown abolished ICA's effects. ICA reprogrammed macrophage metabolism, inhibiting glycolysis (reduced lactate) and enhancing oxidative phosphorylation (increased ATP, oxygen consumption rate), leading to suppressed pro-inflammatory responses. CONCLUSION: Chac1 deficiency confers sepsis resistance by enriching protective gut microbiota and elevating ICA, which acts as a major downstream effector. ICA activates the AHR in macrophages, driving a metabolic shift from glycolysis to oxidative phosphorylation that dampens inflammation and organ injury. This CHAC1-microbiota-ICA-AHR-macrophage axis identifies ICA as a promising therapeutic candidate and CHAC1 as a potential prognostic biomarker for sepsis.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7155702084",
+      "doi": "10.65649/a5k5rw30",
+      "title": "Federated Clinical Learning Cooperative (FCLC)",
+      "journal": "Longevity Horizon",
+      "impact_proxy": 11.39,
+      "authors": "Jaba Tqemaladze",
+      "pub_date": "2026-04-26",
+      "is_oa": true,
+      "oa_url": "https://longevity.ge/longhoriz/article/download/164/pdf",
+      "abstract": "Background: Developing robust clinical artificial intelligence (AI) models requires large, diverse datasets that individual institutions cannot provide due to privacy regulations (GDPR, HIPAA) and institutional risk aversion. Existing federated learning (FL) platforms lack validated combinations of differential privacy, Byzantine robustness, fair contribution attribution, and secure aggregation. Objective: We present the Federated Clinical Learning Cooperative (FCLC), an open-source platform enabling multi-institutional clinical AI development without raw data leaving participating sites. Methods: FCLC implements a data preprocessing pipeline (Layers 1-3: direct identifier removal, quasi-identifier generalization, k-anonymity with k≥5) combined with differential privacy (Layer 4: DP-SGD, ε=2.0/round, δ=10⁻⁵, Rényi accountant α=4.0) and secure aggregation (Layer 5: SecAgg+ via CommonHealth). Validation used MIMIC-IV (N=12,543, 30-day readmission) and eICU-CRD (N=8,420, sepsis mortality) across IID and non-IID partitions (Dirichlet α ∈ {∞, 1.0, 0.5, 0.1, 0.01}) with logistic regression and multilayer perceptron architectures. Results: On MIMIC-IV, FCLC achieved AUC=0.758 [95% CI: 0.739–0.777] compared to centralized oracle 0.789 (Δ = −3.9%). Under severe non-IID conditions (Dirichlet α=0.1, EMD=0.31), FCLC preserved AUC=0.748 while FedAvg degraded to 0.694 (p_adj=0.003). Membership inference attack AUC with DP was 0.52±0.03 (indistinguishable from chance, p=0.31 vs. 0.50). At ΔAUC=0.03 — the minimum clinically important difference (MCID) corresponding to preventing approximately one readmission per 100 patients (NNT≈100) — the study had power >0.99. Conclusions: FCLC provides a validated, regulation-compliant infrastructure for federated clinical AI with full cryptographic privacy guarantees suitable for mutual-distrust deployments. The platform is open-source (Apache 2.0) and fully reproducible via Docker.",
       "ai_summary": ""
     },
     {
@@ -2239,6 +2304,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7154052262",
+      "doi": "10.1111/nicc.70497",
+      "title": "The Correlation of Nursing Informatics Competency and Demographic Characteristics With Evidence‐Based Practice Competency Among Palestinian Intensive Care Nurses in the West Bank",
+      "journal": "Nursing in Critical Care",
+      "impact_proxy": 4.97,
+      "authors": "Ahmad Ayed et al.",
+      "pub_date": "2026-04-13",
+      "is_oa": false,
+      "oa_url": "",
+      "abstract": "BACKGROUND: Evidence-based practice (EBP) refers to the combination of clinical expertise, the best available research and individual patient preferences. It is a fundamental aspect of contemporary nursing, designed to enhance patient outcomes through thoughtful and informed clinical decision-making. The specific correlation between nursing informatics competency, demographic characteristics and EBP competency, particularly in intensive care units (ICUs), remains largely unexplored in Palestine. AIM: This study aimed to assess the relationship between nursing informatics competency and EBP competency among ICU nurses in the West Bank. STUDY DESIGN: A cross-sectional, descriptive correlational design with a convenience sampling method was employed to recruit 250 nurses in intensive care units in 18 governmental hospitals across the West Bank during the period from April 10 to June 15. Data were collected using a self-reported survey consisting of the Self-Assessment of Nursing Informatics Competencies Scale (SANICS), the Evidence-Based Practice Competency Questionnaire and socio-demographic variables. Data were analysed using descriptive statistics, Pearson and point-biserial correlations and multiple linear regression. RESULTS: A total of 227 participants responded and reported levels of moderate nursing informatics competency (M = 3.1, SD = 0.2) and moderately high evidence-based practice competency (M = 79.0, SD = 12.8). A strong positive correlation was found between EBP competency and nursing informatics competency (r = 0.890, p < 0.001) and the number of hours spent using EMRs/shift (r = 0.748, p < 0.001). A positive correlation existed between EBP competency and the number of research articles read monthly (r = 0.356, p < 0.001). Age (r = -0.456, p < 0.001) and years of nursing experience (r = -0.447, p < 0.001) were negatively correlated with EBP competency. Additionally, previous EBP training (p.b.r = 0.482, p < 0.001) and holding higher education (p.b.r = 0.410, p < 0.001) were associated with EBP competency. Nursing informatics competency, number of articles read monthly, number of hours spent on EMR/shift, educational level and previous training in EBP were significant predictors of EBP. CONCLUSION: These results highlight the essential contribution of nursing informatics competency, ongoing professional growth and regular engagement with research to the development of EBP competency. RELEVANCE TO CLINICAL PRACTICE: To further strengthen EBP capabilities among nurses, it is important to design initiatives that enhance informatics training, expand access to research materials and cultivate educational environments that promote evidence-based care.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7153979101",
       "doi": "10.1111/nhs.70332",
       "title": "Perceptions of Intensive Care Nurses Toward Artificial Intelligence Technologies: A Qualitative Study",
@@ -2460,6 +2538,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7147633253",
+      "doi": "10.34133/research.1254",
+      "title": "Emerging Nanomedicine Strategies for Sepsis: Immunomodulation and Beyond",
+      "journal": "Research",
+      "impact_proxy": 15.97,
+      "authors": "Kerong Yang et al.",
+      "pub_date": "2026-03-31",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34133/research.1254",
+      "abstract": "Sepsis is defined as a life-threatening organ dysfunction caused by a dysregulated host immune response to infection, initiated by an excessive inflammatory cascade that frequently progresses to immunoparalysis characterized by immune cell dysfunction. In this review, we first provide an overview of the key elements and stages in the onset and progression of sepsis. Subsequently, we discuss the recent advances of biomaterial-based nanomedicine (including organic nanomaterials, inorganic nanomaterials, and natural bio-inspired nanomaterials) in the treatment of sepsis. The elimination of pathogens and the modulation of the immune response within the sepsis microenvironment through the design of diverse biomaterial systems were specifically summarized. Finally, we discuss the challenges and opportunities for biomaterial-based nanomedicine in the treatment of sepsis.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7143954402",
       "doi": "10.1016/j.jinf.2026.106742",
       "title": "Predictors of mortality and therapeutic efficacy in carbapenem-resistant Acinetobacter baumannii bacteremia",
@@ -2473,6 +2564,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W4416095533",
+      "doi": "10.11157/fohpe-vol27iss1id958",
+      "title": "ChatGPT for automated grading of short-answer questions in mechanical ventilation examinations",
+      "journal": "Focus on Health Professional Education: A Multi-Professional Journal",
+      "impact_proxy": 1.21,
+      "authors": "Tejas Jade et al.",
+      "pub_date": "2026-03-31",
+      "is_oa": true,
+      "oa_url": "https://fohpe.org/FoHPE/article/download/958/481",
+      "abstract": "Introduction: Standardised tests using short-answer questions (SAQs) are common in postgraduate education. Publicly available large language models (LLMs) are designed to simulate conversational language and interpret free-text responses and could potentially be used to grade SAQs. We evaluated the use of an LLM (ChatGPT 4o) to grade SAQs in a postgraduate medical setting. Methods: An observational retrospective study was performed using data from 215 students (557 short-answer responses) enrolled in an online unit of study on mechanical ventilation (2020–2024). Deidentified SAQ responses to three case-based scenarios on mechanical ventilation were presented to ChatGPT with a standardised grading prompt (see Appendix) and rubric. Analysis used mixed-effects modelling, variance component analysis, intraclass correlation coefficients (ICCs), Cohen's kappa, Kendall's W and Bland-Altman statistics. Results: ChatGPT consistently awarded lower marks than human graders, with a mean difference of -1.34 on a 10-point scale. Agreement was poor at the individual level (ICC1 = 0.086), and Cohen's kappa (-0.0786) indicated no meaningful agreement. While ChatGPT showed internal consistency across five sessions (G-value = 0.87), it diverged significantly from human graders. Agreement was poorest for evaluative and analytic items, while checklist and prescriptive rubric items showed less disagreement. Discussion: Though LLMs remain an attractive option for repetitive tasks involving reading and interpretation of language, we caution against the use of LLMs in grading postgraduate coursework. Over 60% of ChatGPT-assigned grades differed from human grades by more than acceptable boundaries for high-stakes assessments. ChatGPT performed best with rubric items that had clearly defined right and wrong answers, those that allocated marks according to the presence of specific terms or concepts in the answer or those that tested recall (e.g., asked for lists of items). Higher-weighted questions that test more complex learning outcomes are likely to be the most affected. Conclusion: Use of consumer-level LLMs with unmodified rubrics disagreed beyond acceptable standards (10% on 10-mark items) for high-stakes assessments. Promising results for certain rubric types (e.g., checklists) suggest prompt engineering and rubric refinement may play roles in improving future performance in automated grading.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7143295077",
       "doi": "10.1016/j.celrep.2026.117179",
       "title": "4-octyl itaconate inhibits cytokine-mediated inflammation via alkylation of TYK2 and JAK1",
@@ -2483,6 +2587,71 @@
       "is_oa": true,
       "oa_url": "https://doi.org/10.1016/j.celrep.2026.117179",
       "abstract": "Itaconate is a Krebs cycle-derived metabolite whose production is catalyzed by immune response gene 1 (IRG1). As an anti-inflammatory metabolite, itaconate primarily exerts its effects through alkylation of target proteins. Previous studies have identified the JAK-STAT pathway as a key therapeutic target in sepsis. Interestingly, we report that itaconate, a metabolite significantly upregulated during metabolic reprogramming, suppresses type I interferon (IFN-I) signaling. Exogenous supplementation with the itaconate derivative 4-octyl itaconate (4OI) inhibits the JAK-STAT pathway. Mechanistically, 4OI inhibits the binding of tyrosine kinase 2 (TYK2) to IFNAR1 and JAK1 to IFNAR2 by alkylating cysteine 192 in TYK2 and cysteine 189 in JAK1. Our research has identified the crucial role of itaconate produced by the tricarboxylic acid (TCA) cycle in restricting JAK-STAT signal transduction, thereby linking metabolism and innate immunity, and provides a theoretical basis for the therapeutic application of 4OI in sepsis.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7142872486",
+      "doi": "10.1097/mat.0000000000002686",
+      "title": "ELSO 2025 Narrative Guideline on ECMO Training and Continuing Education",
+      "journal": "ASAIO Journal",
+      "impact_proxy": 1.28,
+      "authors": "Elizabeth A. Moore et al.",
+      "pub_date": "2026-03-30",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1097/mat.0000000000002686",
+      "abstract": "DISCLAIMER: These guidelines are intended for educational use to build the knowledge of physicians and other health professionals in assessing the conditions and managing the treatment of patients undergoing extracorporeal life support (ECLS)/ECMO and describe what are believed to be useful and safe practice for ECLS and ECMO. The aim of clinical guidelines was to help clinicians to make informed decisions about their patients. However, adherence to a guideline does not guarantee a successful outcome. Healthcare professionals must make their own treatment decisions about care on a case-by-case basis, after consultation with their patients, using their clinical judgment, knowledge, and expertise. These guidelines do not take the place of physicians' and other health professionals' judgment in diagnosing and treatment of patients. These guidelines are not intended to and should not be interpreted as setting a standard of care or being deemed inclusive of all proper methods of care nor exclusive of other methods of care directed at obtaining the same results. The ultimate judgment must be made by the physician and other health professionals and the patient considering all the circumstances presented by the individual patient, and the known variability and biologic behavior of the clinical condition. These guidelines reflect the data at the time the guidelines were prepared; the results of subsequent studies or other information may cause revisions to the recommendations in these guidelines to be prudent to reflect new data, but ELSO is under no obligation to provide updates. In no event will ELSO be liable for any decision made or action taken in reliance upon the information provided through these guidelines.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7143308294",
+      "doi": "10.5281/zenodo.19334674",
+      "title": "ALKALOZ SHAROITIDA VIRUSLI YALLIG'LANISHDA NEYTROFIL ROLI NETS VA ALVEOLYAR SHIKAST",
+      "journal": "Latin American journal of education",
+      "impact_proxy": 1.14,
+      "authors": "Xikmatillaev Ruxilla Zabixullaevich et al.",
+      "pub_date": "2026-03-30",
+      "is_oa": true,
+      "oa_url": "https://lajoe.org/index.php/LAJoE/article/download/1078/1370",
+      "abstract": "Oʻtkir respirator distress sindromi (ARDS) yuqori o‘lim darajasiga ega bo‘lgan, tez rivojlanuvchi, diffuz alveolar shikastlanish bilan kechadigan klinik sindromdir. Virusli etiologiyali ARDS patogenezida neytrofillar va ular tomonidan hosil qilinadigan neytrofil hujayra tashqi tuzoqlari (NETs) markaziy o‘rin tutadi. So‘nggi yillarda olib borilgan tadqiqotlar, ARDSda kuzatiladigan metabolik va gaz almashinuvidagi o‘zgarishlar, xususan, alkaloz, neytrofillar funksiyasiga va NETs hosil bo‘lish jarayoniga (NETosis) sezilarli darajada ta’sir ko‘rsatishi mumkinligini ko‘rsatmoqda. Mazkur ilmiy maqola, alkaloz sharoitida virusli qo‘zg‘atuvchilar ta’sirida yuzaga keladigan ARDSda neytrofillarning patogen roli, ayniqsa NETs hosil bo‘lish mexanizmlari va bu jarayonning alveolyar shikastlanishdagi o‘rniga bag‘ishlangan. Maqolada, neytrofillarning biologiyasi, ularning yallig‘lanishdagi klassik funksiyalari (fagotsitoz, degranulyatsiya, reaktiv kislorod turlarining – ROS hosil bo‘lishi) va NETsning tuzilishi hamda shakllanish yo‘llari (suyuqsiz va mitoxondrial NETosis) haqida batafsil ma’lumot beriladi. Shuningdek, virusli infektsiyalar (xususan, SARS-CoV-2, gripp viruslari) neytrofillarni qanday qilib \"aldab\" NETs hosil qilishga undashi va bu jarayonning dastlab himoya mexanizmi bo‘lib, keyinchalik qanday qilib patologik tus olishi tahlil qilinadi. ARDSda keng tarqalgan alkaloziya holati (nafas olish alkalozidan tortib, aralash metabolik alkalozgacha) neytrofillar faoliyatiga ikki xil ta’sir ko‘rsatishi mumkin: hujayra ichi pH o‘zgarishi neytrofillarning apoptozini kechiktirishi, ularning yashash muddatini uzaytirishi va shu bilan yallig‘lanishni surunkali tusga keltirishi yoki ROS ishlab chiqarish va neytrofil elastaza (NE) faolligini oshirish orqali NETosisni kuchaytirishi mumkin. Maqolada, alkalozning NETs tarkibidagi proteinlar (citH3, MPO, NE) va DNKning barqarorligiga, ularning proteolitik faolligiga ta’siri haqidagi so‘nggi ilmiy farazlar muhokama qilinadi. Alveolyar shikastlanish nuqtai nazaridan, NETslarning to‘g‘ridan-to‘g‘ri alveolyar epiteliy va kapillyar endoteliy hujayralariga sitotoksik ta’siri, ular yordamida trombotsitlar bilan birgalikda mikrotrombozlar hosil qilib, o‘pka perfuziyasini buzishi va gialin membranalar shakllanishiga qo‘shgan hissasi yoritiladi. Shuningdek, NETslarning alveolyar makrofaglar bilan o‘zaro ta’siri, ularni yanada kuchli yallig‘lanishga (NLRP3 inflyamazomasi orqali) undashi va to‘qima remodeling jarayonlariga salbiy ta’siri tahlil qilinadi. Maqolaning maqsadi, alkaloz va virusli ARDS o‘rtasidagi murakkab bog‘liqlikni neytrofil-NETs aksi orqali tushuntirish va ushbu yo‘nalishdagi yangi terapevtik strategiyalarni (masalan, NETsni yo‘q qiluvchi DNase I, neytrofil elastaza ingibitorlari, pH ni normallashtirish) ishlab chiqish uchun nazariy asos yaratishdir. Xulosa qilib aytganda, alkaloz sharoitida virusli ARDSda neytrofillar va NETlar nafaqat yallig‘lanishni kuchaytiradi, balki to‘g‘ridan-to‘g‘ri alveolyar shikastlanishga olib kelib, kasallik prognozini og‘irlashtiradi.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7143329506",
+      "doi": "10.5281/zenodo.19333758",
+      "title": "QON GAZLARI (PH, HCO₃⁻, PCO₂) VA NEYTROFIL INDEKSLARI (NLR, NET MARKERLARI) ASOSIDA PROGNOZ MODELI YARATISH",
+      "journal": "Latin American journal of education",
+      "impact_proxy": 1.14,
+      "authors": "Xalilov Sanjar Abdivohid o'g'li et al.",
+      "pub_date": "2026-03-30",
+      "is_oa": true,
+      "oa_url": "https://lajoe.org/index.php/LAJoE/article/download/1066/1354",
+      "abstract": "So'nggi o'n yillikda kritik holatdagi bemorlarni stratifikatsiya qilish va prognozlashda individual biomarkerlarning cheklangan samaradorligi kuzatilmoqda. Ushbu maqola arterial qon gazlari tahlili (pH, HCO₃⁻, pCO₂) va neytrofilga bog'liq yallig'lanish indekslari (neytrofil-limfotsit nisbati - NLR, neytrofil hujayradan tashqari tuzoqlar - NET markerlari) asosida integrativ prognoz modelini yaratish kontseptsiyasini tizimli tahlil qiladi. 2015-2025 yillar oralig'ida PubMed, Scopus, Web of Science va Cochrane ma'lumotlar bazalarida nashr etilgan 40 dan ortiq tadqiqotlar asosida ushbu biomarkerlarning mustaqil va kombinatsiyalangan prognozlik qiymati o'rganildi. Tadqiqotlar shuni ko'rsatadiki, arterial qon gazlari parametrlari (ayniqsa pH va HCO₃⁻ ning past darajalari, pCO₂ ning yuqori darajalari) kritik bemorlarda mortalite va asoratlar rivojlanishining mustaqil prediktorlari hisoblanadi. Shu bilan birga, NLR va NET markerlari kabi neytrofil indekslari tizimli yallig'lanish va immun disfunksiyani aks ettirib, sepsis, onkologik kasalliklar va yurak-qon tomir patologiyalarida prognozni aniqlashda yuqori sezuvchanlikka ega. Ushbu ikki biomarker sinfining kombinatsiyasi gomeostazning ikki muhim komponentini – metabolik va immun tizimlarni bir vaqtda baholash imkonini beradi. Maqolada mavjud mashinani o'rganish algoritmlari (LASSO regressiya, random forest, neyron tarmoqlar) asosida qurilgan prognoz modellarining samaradorligi tahlil qilinib, ularning an'anaviy skoring tizimlaridan (APACHE, SOFA, LRINEC) ustunligi asoslab berilgan. Xususan, ko'p markazli tadqiqotlar natijalariga ko'ra, qon gazlari parametrlari va NLR ni o'z ichiga olgan kombinatsiyalangan modellarning AUC qiymati 0.85-0.92 oralig'ida bo'lib, bu alohida olingan biomarkerlarning prognozlik aniqligidan sezilarli darajada yuqori. Shuningdek, NET markerlarining (cell-free DNA, myeloperoxidase, citrullinated histone H3) qon gazlari parametrlari bilan korrelyatsiyasi tahlil qilinib, ularning sepsis va septik shokda 28 kunlik mortalite prognozidagi o'rni yoritilgan. Maqolada ushbu integrativ yondashuvning klinik amaliyotga joriy etilishi, individual terapiya strategiyalarini ishlab chiqish va resurslarni optimallashtirishdagi ahamiyati muhokama qilinadi. Xulosa qilib aytganda, qon gazlari va neytrofil indekslarining kombinatsiyalangan prognoz modeli kritik bemorlarni erta aniqlash va risk stratifikatsiyasida yuqori samaradorlikka ega bo'lib, bu yo'nalishda qo'shimcha ko'p markazli prospektiv tadqiqotlar o'tkazish zarur.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7143414319",
+      "doi": "10.5281/zenodo.19334236",
+      "title": "PH VA NEYTROFIL–TROMBOSIT \"CROSSTALK\" TROMBOZ, MIKROTSIRKULYATSIYA VA NETS",
+      "journal": "Latin American journal of education",
+      "impact_proxy": 1.14,
+      "authors": "Xalilov Sanjar Abdivohid o'g'li et al.",
+      "pub_date": "2026-03-30",
+      "is_oa": true,
+      "oa_url": "https://lajoe.org/index.php/LAJoE/article/download/1070/1455",
+      "abstract": "So‘nggi o‘n yillikda olib borilgan ilmiy tadqiqotlar tromboz patogeneziga oid qarashlarni tubdan o‘zgartirdi. An'anaviy qarashlar trombozni asosan koagulyatsion kaskad va trombosit agregatsiyasi bilan bog‘lagan bo‘lsa, zamonaviy tushunchalar bu jarayonni yallig‘lanish va immun tizimi bilan chambarchas bog‘liq holda, ya'ni immunotromboz konsepsiyasi doirasida talqin etmoqda. Ushbu maqola pH muhitining neytrofil va trombositlar o‘rtasidagi o‘zaro aloqa (crosstalk) ga ta'sirini, xususan, neytrofil hujayra tashqi tuzoqlari (NETs) shakllanishi, mikrotsirkulyatsiya buzilishlari va tromboz rivojlanishidagi rolini tizimli tahlil qilishga bag‘ishlangan. Yallig‘lanish o‘choqlari va ishemik to‘qimalarda kuzatiladigan atsidoz (pH 6.5-7.0) neytrofillar apoptozini sekinlashtirib, ularning funktsional faolligini oshirishi aniqlangan [4]. Ayni paytda, bunday atsidotik muhit neytrofillarda mitoxondrial reaktiv kislorod turlarining (mtROS) hosil bo‘lishini rag‘batlantirib, NADPH-oksidazaga bog‘liq bo‘lmagan NETozni kuchaytiradi [1]. Boshqa tomondan, faollashgan trombositlar neytrofillar bilan o‘zaro ta'sirga kirishib, ularning P-selektin va integrinlar orqali adgeziyasini ta'minlaydi va NETs hosil bo‘lishini induksiyalaydi [2]. Hosil bo‘lgan NETslar esa o‘z navbatida trombositlarning yanada faollashuvi va agregatsiyasiga sabab bo‘ladi, bu esa \"yallig‘lanish-tromboz\" doirasini yuzaga keltiradi [1, 3]. Ushbu o‘zaro ta'sir natijasida mikrotsirkulyator tomirlarda fibrin va hujayra elementlaridan iborat mikrotromblar hosil bo‘lib, to‘qimalar perfuziyasini izdan chiqaradi va ko‘p a'zoli yetishmovchilikka olib kelishi mumkin [3]. Maqolada, shuningdek, pH ga sezgir signal yo‘llari, jumladan NF-κB, PI3K/Akt va ERK MAPK kaskadlarining ushbu jarayonlarni boshqarishdagi ahamiyati yoritilgan [4]. Tadqiqotlarning yangi natijalari VWF (von Willebrand faktor) va trombositlar ishtirokidagi dastlabki bosqichlarda SLC44A2 neytrofil retseptorining o‘rni muhim ekanligini ko‘rsatmoqda [7]. Ushbu mexanizmlarni chuqur tushunish sepsis, insult, autoimmun kasalliklar va onkologik patologiyalarda kuzatiladigan trombotik asoratlarni oldini olishning yangi strategiyalarini ishlab chiqishga xizmat qiladi [1, 2, 3].",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7143459571",
+      "doi": "10.5281/zenodo.19334599",
+      "title": "SEPISDA NEYTROFIL GETEROGENLIGI VA ATSIDOZNI O'RGANISH",
+      "journal": "Latin American journal of education",
+      "impact_proxy": 1.14,
+      "authors": "Xalilov Sanjar Abdivohid o'g'li et al.",
+      "pub_date": "2026-03-30",
+      "is_oa": true,
+      "oa_url": "https://lajoe.org/index.php/LAJoE/article/download/1077/1368",
+      "abstract": "Sepsis butun dunyo bo‘ylab yuqori o‘lim ko‘rsatkichiga ega bo‘lgan, infeksiyaga qarshi buzilgan organizm javobi natijasida kelib chiqadigan hayot uchun xavfli organ disfunksiyasidir [1]. So‘nggi o‘n yillikda (2015-2025) immunologiya va molekulyar biologiyadagi yutuqlar, ayniqsa, yagona hujayra (single-cell) va ko‘p qatlamli molekulyar profillash (multi-omics) texnologiyalarining joriy etilishi, sepsis patogeneziga oid qarashlarni tubdan o‘zgartirdi [2]. Ushbu sharh maqolasi sepsisda neytrofil hujayralarining heterogenligi va kasallik bilan chambarchas bog‘liq bo‘lgan atsidoz “imzosi”ni aniqlashda qo‘llanilgan zamonaviy multi-omika yondashuvlarining keng qamrovli tahlilini taqdim etadi. An’anaviy qarashlar neytrofillarni bir xil, qisqa umr ko‘radigan va faqat patogenlarni yo‘q qilishga ixtisoslashgan hujayralar deb hisoblasa-da, so‘nggi tadqiqotlar ularning fenotipik va funksional jihatdan nihoyatda xilma-xil ekanligini ko‘rsatdi [3, 4]. Yagona hujayra RNK-sekvenirlash (scRNA-seq) va boshqa yuqori o‘tkazuvchanlik texnologiyalari yordamida sepsis sharoitida turli xil neytrofil subpopulyatsiyalari, jumladan, yallig‘lanishni qo‘llab-quvvatlovchi (pro-inflammator), yallig‘lanishni bostiruvchi (immunosuppressiv), yetuk va yetilmagan neytrofillar aniqlangan [5, 6]. Xususan, yetilmagan va immunosuppressiv neytrofillar (masalan, PD-L1+ va IL1R2+ subpopulyatsiyalari) sepsisning kechki bosqichlarida ko‘payib, T-hujayralar faoliyatini susaytiradi va ikkilamchi infeksiyalar rivojlanish xavfini oshiradi [7, 8]. Multi-omika integratsiyasi, ya’ni genomika, transkriptomika, proteomika va metabolomika ma’lumotlarini birgalikda tahlil qilish, neytrofil heterogenligining molekulyar mexanizmlarini, jumladan, epigenetik o‘zgarishlar va transkripsiya omillari (STAT3, CEBPB) rolini ochib berishda muhim ahamiyat kasb etdi [9]. Shu bilan birga, sepsisda rivojlanadigan atsidoz (qon pH ning pasayishi) holati neytrofil funksiyasiga va ularning heterogenligiga ta’sir ko‘rsatuvchi muhim omil sifatida e’tirof etilmoqda [10]. Atsidoz sharoitida neytrofillarning migratsiya qobiliyati susayadi, neytrofil hujayradan tashqari tuzoqlar (NETs) hosil qilish jarayoni (NETosis) o‘zgaradi va ularning yallig‘lanishga qarshi sitokinlar ishlab chiqarishi kamayadi [11, 12]. Atsidozning neytrofil metabolizmiga va guruhlashuviga ta’siri multi-omika yordamida o‘rganilib, atsidoz bilan bog‘liq gen va oqsil profillari (“atsidoz imzosi”) aniqlanmoqda [13]. Ushbu “imzo” sepsisning og‘irligi va prognozi bilan bog‘liq bo‘lib, yangi biomarkerga aylanish potensialiga ega [14]. Maqolada, shuningdek, neytrofil heterogenligi va atsidoz imzosiga asoslangan holda sepsisni erta tashxislash, bemorlarni stratifikatsiya qilish va shaxsiylashtirilgan terapiya yondashuvlarini ishlab chiqish istiqbollari muhokama qilinadi [15, 16]. Xulosa qilib aytganda, single-cell va multi-omika yondashuvlari sepsisda neytrofil heterogenligi va atsidoz o‘rtasidagi murakkab munosabatlarni tushunishda inqilobiy o‘zgarishlarga olib keldi va bu bilimlar klinik amaliyotga tatbiq etilganda sepsis oqibatlarini yaxshilashga xizmat qilishi mumkin [17].",
       "ai_summary": ""
     },
     {
@@ -2587,6 +2756,19 @@
       "is_oa": true,
       "oa_url": "https://www.sciencedirect.com/science/article/pii/S0897189726000467/pdf",
       "abstract": "BACKGROUND: Alarm burden and excessive environmental noise are persistent challenges in intensive care units (ICUs) and may adversely affect healthcare staff performance and well-being. Nurses, as continuous bedside caregivers, are particularly exposed to frequent alarms that may contribute to cognitive overload and alarm fatigue. Although alarm fatigue has been widely discussed, limited data exist regarding occupational and perceptual contributors across multidisciplinary ICU staff, particularly in Asian settings. This study examined factors associated with alarm fatigue among ICU healthcare staff prior to the implementation of a Quiet ICU intervention. METHODS: A cross-sectional survey was conducted among 110 ICU healthcare professionals (nurses, respiratory therapists, and physicians) in a tertiary ICU in Singapore. Structured survey instruments assessed alarm fatigue, cognitive workload (NASA-TLX), perceived environmental noise, and noise sensitivity. Descriptive statistics, correlation analyses, and multivariable linear regression were performed. RESULTS: Nurses tended to report higher alarm fatigue scores than respiratory therapists, although score distributions overlapped across professional groups. The Alarm Fatigue Index demonstrated strong internal consistency (Cronbach's α = 0.88). Cognitive workload was independently associated with alarm fatigue (β = 0.44, 95% CI 0.23-0.66). ICU experience and perceived environmental noise were also independently associated with alarm fatigue, whereas professional role contributed little additional explanatory value. CONCLUSION: Alarm fatigue among ICU healthcare staff was associated with higher cognitive workload and greater perceived environmental noise in this pre-intervention baseline study. These findings suggest potentially modifiable human factors relevant to Quiet ICU initiatives and support prospective evaluation of workload-sensitive alarm management approaches.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7140286130",
+      "doi": "10.5281/zenodo.19213363",
+      "title": "KISLOTA-ISHQOR MUVOZANATINI TUZATISH (BIKARBONAT TERAPIYASI VA VENTILYATSIYA STRATEGIYASI) NEYTROFIL FUNKSIYASINI YAXSHILAYDIMI",
+      "journal": "Latin American journal of education",
+      "impact_proxy": 1.14,
+      "authors": "Tilyabov Ikrom Akrom o`g`li et al.",
+      "pub_date": "2026-03-25",
+      "is_oa": true,
+      "oa_url": "https://lajoe.org/index.php/LAJoE/article/download/1021/1302",
+      "abstract": "Kislota-ishqor muvozanatining buzilishi, xususan metabolik va respirator atsidoz, kritik holatdagi bemorlarda eng keng tarqalgan laborator anomaliyalardan biri hisoblanadi. So'nggi o'n yillikda olib borilgan tadqiqotlar atsidozning nafaqat yurak-qon tomir va markaziy asab tizimiga salbiy ta'sirini, balki immun tizimi hujayralari, ayniqsa neytrofillar funksional faolligiga ham jiddiy zarar yetkazishini ko'rsatdi [1, 3]. Neytrofillar organizmning bakterial va zamburug'li infeksiyalarga qarshi birinchi himoya chizig'i bo'lib, ularning fagotsitar faolligi, oksidlovchi portlash qobiliyati va neytrofil hujayradan tashqari tuzoqlar (NETs) hosil qilishi pH qiymatiga sezgirligi bilan ajralib turadi [5, 8]. Ushbu sharhli maqolada 2015-2025-yillar oralig'ida nufuzli ilmiy bazalarda (PubMed, Web of Science, Scopus, Cochrane Library) chop etilgan tadqiqotlar asosida atsidoz/alkalozni tuzatish strategiyalarining neytrofil funksiyasiga ta'siri tahlil qilingan. Tadqiqot natijalari shuni ko'rsatadiki, og'ir metabolik atsidoz (pH < 7,2) sharoitida neytrofillarning apoptozga chidamliligi pasayadi, migratsion faolligi (kemotaksis) susayadi va mikroblarni o'ldirish qobiliyati 40-60% gacha kamayadi [7, 12]. Bikarbonat terapiyasi orqali pH ni 7,35-7,45 darajasiga tiklash neytrofillarning fagotsitar indeksini sezilarli darajada oshirishi va ularning bakteritsid faolligini normallashtirishi aniqlangan [15, 18]. Shu bilan birga, agressiv bikarbonat infuziyasi natijasida yuzaga keladigan metabolik alkaloz (pH > 7,55) ham neytrofillarning adezyon molekulalari (CD11b/CD18) ekspressiyasini pasaytirib, ularning yallig'lanish joyiga migratsiyasini buzishi mumkin [20, 22]. Ventilyatsiya strategiyalari nuqtai nazaridan, yuqori chastotali ossillyator ventilyatsiya (YECHV) va protektiv o'pka ventilyatsiyasi nafaqat gaz almashinuvini yaxshilaydi, balki alveolyar makrofaglar va neytrofillarning aktivatsiyasini kamaytirib, ventilator-assotsiatsiyalangan o'pka shikastlanishining oldini oladi [25, 28]. Ayniqsa, sepsis va septik shok bilan og'rigan bemorlarda pH va bikarbonat darajasini nazorat qilish neytrofil funksiyasini saqlab qolishda muhim ahamiyat kasb etadi [30, 32]. Ushbu maqola, shuningdek, neytrofillarning proton-sezuvchi retseptorlari (GPR4, TDAG8) orqali pH o'zgarishlariga javob berish mexanizmlarini va bu jarayonlarning klinik ahamiyatini yoritib beradi [35, 38]. Xulosa qilib aytganda, kislota-ishqor muvozanatini maqsadli tuzatish, xususan pH ni fiziologik chegaralarda ushlab turish, neytrofil funksiyasini optimallashtirish va kritik holatlarda kasallik prognozini yaxshilashning muhim komponenti hisoblanadi.",
       "ai_summary": ""
     },
     {
@@ -3136,6 +3318,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7135079169",
+      "doi": "10.1186/s13054-025-05753-5",
+      "title": "Perpetual observational study of the clinical and microbiological epidemiology of ventilator-associated pneumonia in Europe",
+      "journal": "Critical Care",
+      "impact_proxy": 11.45,
+      "authors": "Holly Jackson et al.",
+      "pub_date": "2026-03-12",
+      "is_oa": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1186/s13054-025-05753-5.pdf",
+      "abstract": "BACKGROUND: The clinical and microbiological epidemiology of ventilator-associated pneumonia (VAP) is not well studied in intensive care units (ICUs) European wide. The European Clinical Research Alliance on Infectious Diseases (Ecraid), a warm-base clinical research network investigating infectious diseases, aimed to track the implementation of VAP prevention strategies and quantify the incidence, aetiology, and clinical outcome of VAP, across several European countries. METHODS: Overall, 25 ICUs from 11 European countries participating in Ecraid’s perpetual observational study prospectively enrolled adult patients with an expected length of invasive mechanical ventilation (IMV) of at least 48 h, between August 2022 and September 2024. VAP was defined according to the US Food and Drug Administration guidelines. Patients were followed until ICU discharge or 28 days after VAP diagnosis. Routine clinical and microbiological data were prospectively collected. Mortality was calculated using cumulative incidence functions. RESULTS: Of the 3,446 patients at-risk of VAP, 590 developed VAP (cumulative incidence: 17.1%, 95% CI 15.9%-18.4% and incidence rate per 1000 ventilator days: 18.6, 95% CI 17.1–20.1). Importantly, VAP cumulative incidence varied widely between countries recruiting at least 100 patients (range: 7.6% (Croatia)-29.6% (Romania)). Microbiological documentation was available for 359 (60.8%) VAP patients, predominantly showing Staphylococcus aureus (26.2%), Haemophilus influenzae (16.2%), and Pseudomonas aeruginosa (15.0%). Methicillin resistance was confirmed in 14 (18.2%) of 77 VAP cases due to S. aureus. Ceftazidime and carbapenem resistance for P. aeruginosa was reported in 10/46 (21.7%) and 8/47 (17.0%) cases, respectively. Cumulative incidence of ICU mortality was 34.2% (95% CI 30.4%-38.0%) among VAP patients versus 29.3% (95% CI 27.6%-30.9%) in non-VAP patients. The overall median IMV duration until first extubation was 17 days in VAP patients (including ventilation before and after diagnosis) versus 7 days for non-VAP patients. The most widely implemented VAP prevention measure was head-of-bed elevation (3207 patients, 93.1%); only 4 patients (0.1%) did not have any prevention measures implemented. CONCLUSION: In European ICUs, there is a considerable and heterogeneous incidence of VAP, with methicillin susceptible S. aureus most frequently identified as a causative pathogen. VAP is associated with poor clinical prognosis, highlighting the need for better VAP prevention and management strategies.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7135183795",
       "doi": "10.2807/1560-7917.es.2026.31.10.2500457",
       "title": "Hospital outbreak sustained by Klebsiella pneumoniae sequence type 147 co-producing NDM-1 and OXA-48, Rome, Italy, February to March 2025: molecular tracing and control measures",
@@ -3432,6 +3627,19 @@
       "is_oa": false,
       "oa_url": "",
       "abstract": "RATIONALE: Neuromuscular blocking agents (NMBAs) show potential benefits on mortality and other complications of acute respiratory distress syndrome (ARDS) in adult patients. Evidence-based decisions and processes ensure appropriate use of neuromuscular blockade in adult patients with ARDS. OBJECTIVES: The objective of these guidelines was to develop evidence-based recommendations for the administration of NMBAs in critically ill adult patients with ARDS. DESIGN: The American College of Critical Care Medicine Board convened a 21-member multidisciplinary panel of experts in critical care medicine, nursing, respiratory therapy, pharmacology, surgery, neurology, and anesthesiology. The panel included two expert methodologists specialized in developing evidence-based recommendations in alignment with the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) methodology. Conflict-of-interest policies were strictly followed during all phases of guidelines development including task force selection and voting. METHODS: The panel members identified and formulated five Population, Intervention, Comparison, and Outcome questions. We conducted a systematic review for each question to identify the best available evidence, statistically analyzed the evidence, and assessed the certainty of the evidence using the GRADE methodology. We used the GRADE evidence-to-decision framework to formulate the recommendations. RESULTS: The panel generated two conditional recommendations. One recommendation is to use NMBAs in adults with ARDS with Pao2/Fio2 less than 150. For the other recommendations, there was equipoise in the recommendation for and against using titratable vs. fixed-dose NMBA dosing, a monitoring-based strategy for assessing depth of sedation and analgesia in adults with ARDS before initiating or while receiving neuromuscular blockade, and administration of NMBAs for patients who are proned, due to overall lack of evidence in critically ill patients and due to considerations of patient safety and experience concerns. CONCLUSIONS: These guidelines provide additional perspectives on the use of NMBA in patients with ARDS, recognizing that institutional and patient-specific considerations must help to guide the decision-making process.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7220223380",
+      "doi": "",
+      "title": "INTEGRASI KONSEP KHALĪFAH FĪ AL-ARḌ DALAM PENDIDIKAN AGAMA ISLAM SEBAGAI BASIS EKOPEDAGOGI",
+      "journal": "ABDUSSALAM : Jurnal Pendidikan Dan Kebudayaan Islam",
+      "impact_proxy": 5.92,
+      "authors": "Zainul Muflihin",
+      "pub_date": "2026-02-28",
+      "is_oa": true,
+      "oa_url": "https://journal.iai-daraswaja-rohil.ac.id/index.php/abdussalam/article/download/217/108",
+      "abstract": "The global environmental crisis calls for educational approaches that are capable of fostering ecological awareness grounded in religious values. In the Islamic worldview, the concept of khalīfah fī al-arḍ constitutes a fundamental theological principle that defines humanity’s role as a trustee responsible for preserving and cultivating the earth. This article aims to examine the integration of the concept of khalīfah fī al-arḍ into Islamic Religious Education as a foundation for the development of ecopedagogy in madrasahs. This study employs a qualitative approach through library research, analyzing Qur’anic texts, classical and contemporary tafsir, literature on Islamic education, and scholarly works on ecopedagogy. The findings indicate that Islamic Religious Education plays a strategic role in internalizing eco-theological values through their integration into the curriculum, the application of contextual and participatory learning methods, and the strengthening of madrasah culture. The ecopedagogical approach enables Islamic education to move beyond normative instruction toward the formation of ecological piety that integrates spiritual, social, and environmental dimensions. Therefore, the integration of the concept of khalīfah fī al-arḍ within Islamic Religious Education is not only theologically relevant but also contextually significant in responding to contemporary environmental challenges and in promoting sustainable Islamic education.",
       "ai_summary": ""
     },
     {
@@ -4020,6 +4228,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7128726180",
+      "doi": "10.1186/s12913-026-14150-9",
+      "title": "Forecasting blood supply and demand under population aging: implications and challenges for healthcare resource allocation",
+      "journal": "BMC Health Services Research",
+      "impact_proxy": 7.48,
+      "authors": "Yangwen Lin et al.",
+      "pub_date": "2026-02-12",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1186/s12913-026-14150-9",
+      "abstract": "BACKGROUND: Population aging poses major challenges to health-care systems by increasing the prevalence of chronic diseases and raising the demand for blood transfusion. Blood is essential in surgery, cancer therapy, and critical care, which are frequently used in older adults. However, declining birth rates and diminishing younger cohorts threaten the sustainability of the blood donor pool. METHODS: In this study, we integrated demographic data from the Taiwanese household registration system, annual blood supply and demand data from the Taiwan Blood Services Foundation, and national population projection data from the National Development Council of Taiwan to forecast the supply-and-demand dynamics of blood in Taiwan through 2060. RESULTS: An analysis of population pyramids revealed Taiwan’s progression toward a superaged society, with profound implications for blood supply management. It also revealed a marked reduction in the absolute number and proportion of young first-time donors. According to population projections, the number of individuals eligible to donate blood (aged 17–65 years) is expected to decrease from 16 million in 2025 to approximately 8.7 million by 2060. We identified a projected crossover point around 2027, when demand is expected to exceed supply. If current trends persist, this shortfall is forecasted to surpass 1 million units annually by 2060. CONCLUSIONS: The SWOT analysis further identified internal strengths and weaknesses, alongside external opportunities and threats. Based on this, some strategic directions were proposed to enhance recruitment, optimize utilization, adopt emerging technologies, and safeguard long-term sustainability. Ensuring blood availability is essential for healthy aging, as equitable access to transfusion supports medical interventions that preserve functional ability and improve quality of life in older adults. Overall, these findings highlight the urgent need for developing proactive donor recruitment strategies, reconsidering transfusion eligibility criteria, and enhancing patient management to ensure the availability of blood as a key resource.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7128679078",
       "doi": "10.3389/fpubh.2026.1722648",
       "title": "Application of digital technology in medical practice",
@@ -4459,6 +4680,19 @@
       "is_oa": false,
       "oa_url": "",
       "abstract": "OBJECTIVES: This study assessed the real-world clinical impact of rapid antimicrobial susceptibility testing (RAST) compared with conventional susceptibility testing (AST) in critically ill patients with Gram-negative bloodstream infections (GNB BSIs), focusing on early optimization of therapy and clinical outcomes in a high multidrug-resistant (MDR) setting. METHODS: We conducted a retrospective, observational study including adult patients with GNB BSIs who were stratified according to the susceptibility testing strategy used (RAST or conventional AST). The primary outcome was 30-day all-cause mortality. Secondary outcomes included administration of early active antimicrobial therapy, clinical failure and length of both intensive care unit (ICU) and hospital stay. RESULTS: A total of 133 patients were included (RAST: 37; AST: 96). Thirty-day mortality was observed in 4/37 patients (10.8%) in the RAST group and in 30/96 (31.3%) in the AST group (P = 0.015). Early active therapy was administered to 32/37 (86.5%) RAST patients versus 44/96 (45.8%) in the AST group (P < 0.001). Clinical failure occurred in 0/37 RAST patients versus 20/96 (20.8%) AST patients (P = 0.003). Mean ICU stay was 30.3 ± 22.9 days (RAST) versus 36.9 ± 25.6 days (AST), P = 0.17. In Cox regression analysis, RAST-guided management (HR = 0.16, 95% CI 0.04-0.62) and early active therapy (HR = 0.51, 95% CI 0.19-0.94) were independently associated with survival. CONCLUSIONS: RAST may represent a valuable tool to optimize antimicrobial therapy in critically ill patients with GNB BSIs, particularly considering the increasing prevalence of MDR pathogens.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7127111926",
+      "doi": "10.1007/s12094-026-04224-9",
+      "title": "Is mortality truly higher for oncology patients admitted to intensive care units? A matched cohort observational study",
+      "journal": "Clinical & Translational Oncology",
+      "impact_proxy": 3.63,
+      "authors": "Marta Zafra Poves et al.",
+      "pub_date": "2026-02-02",
+      "is_oa": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s12094-026-04224-9.pdf",
+      "abstract": "BACKGROUND: Cancer patients often develop life-threatening events that prompt intensive care unit (ICU) admission. However, uncertainty regarding prognosis may hinder timely referral. We compared ICU survival in adults with solid tumors admitted emergently for medical or urgent surgical reasons with that of non-cancer controls. METHODS: We retrospectively analyzed 167 consecutive adults with solid tumors emergently admitted to a mixed ICU in a single center between 2010 and 2016, and compared them with two propensity-matched non-cancer cohorts. We made two 1:1 comparisons: (1) cancer and non-cancer patients matched for age, sex and do-not-intubate order; (2) the same cancer cohort matched additionally for admission diagnosis, maximum SOFA, SAPS II and Charlson Comorbidity Index. Primary outcome was ICU mortality; hospital mortality and 90-day survival were secondary endpoints. RESULTS: Cancer cases represented 4.8% of all ICU admissions; 54% had metastatic disease, 41% acute respiratory failure, and 28.7% sepsis/shock. When matched only for demographic and functional factors, cancer patients had higher intensive care unit and hospital mortality rates than controls (27.5% vs 10.8%, p < 0.001, and 35.3% vs 16.2%, p < 0.001, respectively). After matching for severity and comorbidity, ICU and hospital mortality no longer differed significantly (27.5% vs 19.8%; p = 0.094, and 35.3% vs 28.7%; p = 0.4). 90-day survival was significantly lower for cancer patients (64.7% vs 80.2%, p < 0.001), but no differences were found with controls matched for severity and comorbidity (64.7% vs 71.3%, p = 0.4). CONCLUSIONS: Solid-tumor patients admitted to the ICU are generally more severely ill and thus present higher crude mortality than non-cancer patients. However, when severity and comorbidity are equivalent, outcomes are similar. Therefore, intensive care should be offered to cancer patients with reversible critical illness and acceptable baseline status, and a cancer diagnosis alone should not be considered a contraindication for ICU admission.",
       "ai_summary": ""
     },
     {
@@ -4995,6 +5229,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7125498233",
+      "doi": "10.25259/ijn_541_2025",
+      "title": "Epidemiology and Outcome of Acute Kidney Injury in Critical Care Unit: A Prospective Observational Study",
+      "journal": "Indian Journal of Nephrology",
+      "impact_proxy": 1.12,
+      "authors": "Koushik Bhattacharjee et al.",
+      "pub_date": "2026-01-23",
+      "is_oa": true,
+      "oa_url": "https://indianjnephrol.org/content/170/2026/0/1/pdf/IJN_541_2025.pdf",
+      "abstract": "Background Acute kidney injury (AKI), an important and challenging problem in critical care units (CCUs), remains relatively underexplored in developing countries. This study was conducted to understand the spectrum, outcomes, and prognostic factors of AKI in CCU. Materials and Methods A single-center prospective observational study, conducted from February 2023 to July 2024, included adult patients admitted to CCU with AKI. Data were recorded on days 0, 3, 7, 30, and 180. Outcome assessed included both short-(in-hospital mortality) and long-term (renal recovery at 6 months). Results AKI incidence was 35.0% (n=350), and the mean age was 45.1 years. The population was 60% male, and the mean CCU stay was 15.3 days. The prevalent AKI patterns were hospital-acquired (HA-AKI) (50.9%), stage 3 (38.0%), and sepsis-related (61.71%), and 72% required dialysis. In-hospital mortality was 42.0%; complete recovery and no recovery at 6 months were 34.3% and 38.9%, respectively. Both short- and long-term outcomes were influenced by demographic factors like age, sex; clinical parameters like hypotension, oliguria, positive fluid overload; disease related factors like AKI subtype, severity, and etiology; laboratory parameters like increased inflammatory markers, low serum albumin; and treatment related factors like drugs, specific intravenous fluid and inotrope, dialysis support and mechanical ventilator requirement. Conclusion AKI in CCU is common, mostly sepsis-related, and frequently severe. AKI in CCU has high in-hospital mortality and poor long-term renal outcomes.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7125424904",
       "doi": "10.1056/aioa2500588",
       "title": "TARGET-AI: A Foundational Approach for the Targeted Deployment of Artificial Intelligence Electrocardiography in the Electronic Health Record",
@@ -5057,6 +5304,19 @@
       "is_oa": true,
       "oa_url": "https://www.mdpi.com/2227-9067/13/1/156/pdf",
       "abstract": "BACKGROUND/OBJECTIVES: A neonatal intensive care units (NICU) admission of a premature infant is lifesaving; however, it can also be emotionally devastating experiences for parents. Family-centered care (FCC) interventions are designed to support parents and infants in the NICUs by integrating families into care delivery through partnerships with healthcare professionals. Heterogeneity in outcome reporting across FCC studies limits comparability. Developing a core outcome set (COS) for FCC is essential to address this gap. AIM: The aim of this study was to explore the views of former neonatal patients, parents, and healthcare professionals who have experiences with FCC in neonatal settings and elucidate outcomes that are important to them. METHODS: This study followed the Core Outcome Measures Effectiveness Trial Handbook, which suggests involving stakeholders in identifying outcomes to reflect what is important to them rather than to researchers. Nine focus group discussions were conducted with 27 international key stakeholders from multiple countries (former neonatal patient n = 1; parents n = 8; healthcare professionals n = 18), reflecting FCC experiences across different neonatal settings. Data were analyzed using a modified framework analysis. FINDINGS: Five outcome domains were identified including 42 distinct outcomes: (1) Emotional functioning/wellbeing of parents, infants, and healthcare professionals, reflecting emotional responses to a NICU admission of an infant; (2) Role functioning of parents, healthcare professionals, and others, highlighting that FCC strengthens their roles; (3) Delivery of care, highlighting the role of staff attitudes and organizational factors in supporting FCC; (4) Physiological health, reflecting infant physical health; (5) Hospital environment and resource use, reflecting healthcare utilization outcomes. CONCLUSIONS: Participants' experiences provide meaningful insights into outcomes that should be evaluated in neonatal research and practice. These findings will inform the development of a COS for FCC in neonatal settings.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7125587459",
+      "doi": "10.1097/mat.0000000000002657",
+      "title": "2025 ELSO Consensus Statement for the Provision and Management of Nutrition Therapy in Critically Ill Adult Patients Requiring Extracorporeal Membrane Oxygenation",
+      "journal": "ASAIO Journal",
+      "impact_proxy": 1.28,
+      "authors": "Danielle E. Bear et al.",
+      "pub_date": "2026-01-22",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1097/mat.0000000000002657",
+      "abstract": "International guidelines for the nutrition management of critically ill adults do not sufficiently cover the unique challenges and considerations of patients receiving extracorporeal membrane oxygenation (ECMO). The aim of the current guideline is to assess the literature informing nutrition provision and practice for patients receiving ECMO and provide clinicians with consensus-based recommendations to inform clinical practice. A group of international experts was convened by the Extracorporeal Life Support Organization (ELSO) to systematically develop consensus-based recommendations for nutrition therapy. Questions of interest were developed by the authors based on those included in guideline recommendations for general critically ill patients on key clinical areas of nutrition provision and practice during critical illness, but specific to the context of patients receiving ECMO. Following question development, a systematic review of the literature was undertaken, recommendations were developed accordingly, and blind voting was undertaken to determine consensus. Study quality was assessed using the National Institute for Health (NIH) Quality Assessment Tool for Observational Cohort and Cross-Sectional Studies. A total of 31 publications informed the recommendations with no randomized controlled trials found. Sixteen consensus-based recommendations were formulated for 10 clinical questions, of which 11 reached \"strong consensus\" (100%) and five \"consensus\" (87.5%). A total of 26 studies were eligible for quality assessment with 24 (92.3%) rated \"fair,\" 1 (3.8%) rated \"good,\" and 1 (3.8%) rated \"poor.\" There is limited high-level evidence to inform nutrition practice in adult patients receiving ECMO. However, these consensus recommendations have been developed using the available observational data, relevant studies of nutrition in general critically ill patients, and the clinical expertise of those working in high-volume ECMO centers and will help to guide nutrition practices in this patient group.",
       "ai_summary": ""
     },
     {
@@ -5460,6 +5720,19 @@
       "is_oa": true,
       "oa_url": "https://doi.org/10.1097/ccm.0000000000007034",
       "abstract": "OBJECTIVES: Evaluate the predictive and prognostic performance of the Phoenix Sepsis Criteria (PSC) and Phoenix Sepsis Score (PSS) compared with International Pediatric Sepsis Consensus Conference (IPSCC) criteria and other organ dysfunction scores in children admitted to the PICU with suspected infection. DESIGN: Multicenter, prospective cohort study. SETTING: Eight PICUs within the Italian Network of PICU Study Group (TIPNet). PATIENTS: Patients younger than 18 years admitted with suspected infection (from February 2022 to April 2024). INTERVENTIONS: None. MEASUREMENTS AND MAIN RESULTS: Vital signs, organ dysfunction markers, and organ support requirements were collected during day 1 and day 2 of PICU admission. Sepsis was assessed using IPSCC criteria and PSC. IPSCC Severe Sepsis, PSS, Phoenix-8, Pediatric Logistic Organ Dysfunction-2 (PELOD-2), pediatric Sequential Organ Failure Assessment, and Pediatric Multiple Organ Dysfunction Score were calculated as organ dysfunction scores. Sepsis criteria predictive performance was assessed using sensitivity and positive predictive value (PPV). Organ dysfunction scores prognostic performance was assessed using the area under the precision-recall curve (AUPRC). Primary outcome was PICU mortality. Among 687 patients, PSC showed higher predictive performance than IPSCC sepsis criteria, with improved sensitivity and PPV for mortality on day 1 (PSC: sensitivity, 96.4%; 95% CI, 95.0-97.8%; PPV, 7.6%; 95% CI, 5.6-9.6% and IPSCC: sensitivity, 82.1%; 95% CI, 79.3-85.0%; PPV, 6.2%; 95% CI, 4.4-8.0%) and day 2 (PSC: sensitivity, 100.0%; 95% CI, 100.0-100.0%; PPV, 10.0%; 95% CI, 7.6-12.5% and IPSCC: sensitivity, 75.0%; 95% CI, 71.5-78.5%; PPV, 9.0%; 95% CI, 6.7-11.3%). PELOD-2 exhibited the highest AUPRC for mortality (day 1, 0.45; 95% CI, 0.26-0.63 and day 2, 0.59; 95% CI, 0.38-0.77). IPSCC Severe Sepsis score was outperformed by all other organ dysfunction scores, including PSS and Phoenix-8. All prognostic performances improved from day 1 to day 2. CONCLUSIONS: PSC and PSS performed superior to IPSCC criteria in diagnosing and prognosticating pediatric sepsis, with improved performance at day 2 of PICU admission. This study first validated PSC and PSS in a European cohort.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7124136982",
+      "doi": "10.5281/zenodo.18238829",
+      "title": "IMMUNOTROMBOZ VA MIKROTOMIRLAR ANATOMIYASI NETOZISNING TOMIR O'TKAZUVCHANLIGI VA TROMBOGENEZGA TA'SIRI",
+      "journal": "Latin American journal of education",
+      "impact_proxy": 1.14,
+      "authors": "Xalilov Sanjar Abdivohid o'g'li et al.",
+      "pub_date": "2026-01-14",
+      "is_oa": true,
+      "oa_url": "https://lajoe.org/index.php/LAJoE/article/download/545/709",
+      "abstract": "Immunotromboz – bu yallig‘lanish va qon ivishining o‘zaro bog‘liq holda ishlashi natijasida hosil bo‘ladigan patologik jarayon bo‘lib, mikrotomirlar darajasida rivojlanadigan asosiy klinik hodisalardan biridir. Ushbu jarayonda neytrofillarning o‘ziga xos o‘limi – NETozis (neytrofil ekstrasellyulyar tuzoqlari) muhim rol o‘ynaydi. NETozis jarayonida faollashgan neytrofillarning yadrolari parchalanishi va sitoplazmatik granulalaridan chiqqan DNK tolalari, gistonlar va mikrobitsid oqsillarning (MPO, neytrofil elastaza va boshqalar) ekstrasellyulyar tarmoqqa (NET) chiqishi kuzatiladi. Ushbu tarmoqlar dastlab patogenlarni ushlab qolish va yo‘q qilish vazifasini bajaradi. Biroq, patologik sharoitda, ayniqsa tomir devori (endoteliy) shikastlangan yoki yallig‘langan joyda, NETlar tomir o‘tkazuvchanligini va qon ivish kaskadini chuqur modulyatsiya qiladi. Maqolaning maqsadi 2015-2025-yillar oralig‘ida o‘tkazilgan ilmiy tadqiqotlar asosida NETozisning mikrotomirlar anatomiyasi va funksiyasiga, shuningdek, uning tromb hosil bo‘lishi (trombogenez) jarayonlariga ta’sirini tizimli tahli qilishdan iborat. Tadqiqotlar shuni ko‘rsatadiki, NETlar endotelial bo‘shliqlarning kengayishiga sabab bo‘lib, plazma oqsillari va qon hujayralarining tomir devoridan chiqib ketishini osonlashtiradi, bu esa mikrotomirlarda to‘qimalarning shishishi va ishemiyasiga olib keladi. Bundan tashqari, NET tarmoqlarining o‘zida joylashgan sitokitik oqsillar endotelial hujayralarga toksik ta’sir ko‘rsatadi va ularning apoptozini rag‘batlantiradi. Trombogenez nuqtai nazaridan, NETlar IV faktor va XII faktor kabi plazma oqsillarini faollashtirib, kontakt tizimi orqali qon ivishini boshlaydi. Ular, shuningdek, trombotsitlarning adgeziyasi va agregatsiyasini kuchaytiradi, shu bilan birga plazminogenning faollashishini ingibirlaydi, natijada fibrinolitik tizimning susayishi va barqaror tromb massalarining shakllanishi kuzatiladi. Ushbu maqola NETozisning mikrosirkulyator tomir yotog‘i va uning o‘tkazuvchanligiga ta’sir etadigan anatomik-morfologik o‘zgarishlar, shu jumladan bazal membrananing buzilishi, perisit funksiyasining yetishmovchiligi va kapillyar kanallarning torayishi kabi jihatlarni yoritadi. Xulosa qilib aytganda, NETozis tomir o‘tkazuvchanligi va trombogenezning asosiy tashkilotchisi sifatida nafaqat septik shok, qondiabetik angiopatiya, o‘tkir respirator distress sindromi (ARDS), COVID-19 bilan bog‘liq asoratlar, balki trombotik mikroangiopatiya va ko‘plab autoimmun kasalliklarning patogenezida ham muhim ahamiyatga ega. Ushbu jarayonlarni maqsadli nazorat qilish yangi terapevtik strategiyalarni ishlab chiqishga yo‘l ochishi mumkin.",
       "ai_summary": ""
     },
     {
@@ -5931,6 +6204,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7118457753",
+      "doi": "10.1002/pmf2.70202",
+      "title": "Neonatal impact of maternal biomarker screening for risk of preterm birth with targeted interventions (PRIME): A multicenter, randomized, controlled trial",
+      "journal": "Pregnancy",
+      "impact_proxy": 1.57,
+      "authors": "Brian K. Iriye et al.",
+      "pub_date": "2026-01-06",
+      "is_oa": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pmf2.70202",
+      "abstract": "Background: Preterm birth remains a leading cause of neonatal morbidity and mortality, yet clinicians possess limited tools to identify at-risk pregnancies and implement effective interventions. This study evaluated whether knowledge of a mid-second-trimester maternal blood biomarker test result, combined with an intervention bundle for those identified as being at higher risk, improves neonatal outcomes in a population at low overall risk for spontaneous preterm birth. Methods: PRIME was a multicenter, randomized, controlled trial at 19 US sites. Participants with singleton pregnancies at 18-206/7 weeks' gestation underwent biomarker testing with the previously validated insulin-like growth factor-binding protein 4 to sex hormone-binding globulin (IGFBP4/SHBG) ratio and were randomized to an open-label screen-guided care arm or a blinded routine care arm. Higher-risk participants in the screen-guided care arm received a bundled intervention consisting of daily vaginal progesterone, low-dose aspirin, and weekly telephonic nurse support. The co-primary outcomes, analyzed in an intent-to-treat population, were: (1) a composite index of neonatal morbidity and mortality and (2) neonatal hospital length of stay. Additional outcomes were gestational age at birth, neonatal intensive care unit (NICU) admissions, and NICU length of stay. Outcomes were adjusted for parity, pre-enrollment aspirin use, and COVID positivity. Recruitment was halted for efficacy at the interim analysis, and all enrolled participants were followed to delivery and neonatal outcome assessment. Results: The enrolled population included 5018 participants with delivery data available for 4806, comprising the intent-to-treat population (2416 screen-guided care, 2390 routine care). Screen-guided care was associated with reduced composite neonatal morbidity (odds ratio [OR], 0.80; 95% confidence interval [CI], 0.66-0.96; p = 0.015), shortened neonatal hospital stays (incidence rate ratio [IRR], 0.95; 95% CI, 0.92-0.98; p = 0.004), and fewer NICU admissions. Conclusion: In low-risk pregnancies, care guided by a maternal IGFBP4/SHBG blood test with targeted interventions improved neonatal outcomes. These findings suggest a potential role for IGFBP4/SHBG screen-guided care in enhancing early risk detection and informing strategies to reduce events related to preterm birth. Trial Registration: ClinicalTrials.gov identifier: NCT04301518.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7118178009",
       "doi": "10.1021/acsnano.5c21151",
       "title": "TA-Zr/Ce Nanozyme-Mediated Lipopolysaccharide Dephosphorylation: A Targeted Strategy for Sepsis Treatment with Hemoperfusion Applications",
@@ -6214,292 +6500,6 @@
       "is_oa": true,
       "oa_url": "https://www.degruyterbrill.com/document/doi/10.1515/biol-2025-1285/pdf",
       "abstract": "In autoimmune rheumatic diseases (ARDs), T cells mistakenly attack the body's own joints, skin, blood vessels, and other tissues, leading to chronic inflammation and tissue damage. Among these, the immune balance between T helper 17 lymphocytes (Th17) and regulatory T lymphocytes (Treg) is a foundation for maintaining normal immune function in the human body. An immune imbalance between Th17 and Treg cells is one of the key pathogenic mechanisms in ARDs. The percentages of Th17 and Treg cells can serve as important indicators for the severity of autoimmune diseases and treatment response. Therefore, by studying the origin and function of Th17 and Treg cells as well as the cytokine microenvironment that regulates their differentiation, we aim to modulate the immune state by restoring cellular balance. This approach is particularly relevant in ARDs such as rheumatoid arthritis, Sjögren's syndrome, systemic lupus erythematosus, scleroderma, and ankylosing spondylitis. It also summarizes the current clinical application of disease-modifying anti-rheumatic drugs in regulating the balance between Th17 and Treg cells, with the aim of providing guidance for clinical practice.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7118763793",
-      "doi": "10.1016/j.trsl.2026.01.001",
-      "title": "Neutrophil extracellular traps exacerbate endothelial tight junction dysfunction via the Wnt7a/β-catenin/HDAC5 pathway in sepsis-associated lung injury",
-      "journal": "Translational research",
-      "impact_proxy": 2.94,
-      "authors": "Qianya Hong et al.",
-      "pub_date": "2026-01-01",
-      "is_oa": false,
-      "oa_url": "",
-      "abstract": "",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7124445063",
-      "doi": "10.1155/bmri/9348199",
-      "title": "Biofilm Formation in Clinical Acinetobacter baumannii Is Influenced by Isolate Source and Is Inversely Correlated With Antibiotic Resistance",
-      "journal": "BioMed Research International",
-      "impact_proxy": 1.96,
-      "authors": "Qutaiba O. Ababneh et al.",
-      "pub_date": "2026-01-01",
-      "is_oa": true,
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/bmri/9348199",
-      "abstract": "Acinetobacter baumannii is a troublesome bacterium that is highly prevalent in hospital settings, particularly in intensive care units (ICUs). Biofilm is one of the main virulence factors that makes A. baumannii a successful pathogen, enabling it to survive the harshest environments. This study aimed to corrolate the biofilm-forming capacity of clinical A. baumannii isolates with their antibiotic resistance phenotypes and isolation sources. A total of 327 clinical isolates originated from different hospitals, were recovered from diverse clinical specimens collected from patients admitted to the ICU and non-ICU wards. The isolates were characterized for their resistance phenotypes and biofilm formation capacities. Most A. baumannii isolates showed high resistance patterns against all examined antibiotics. Based on the resistance profiles, 81.2% and 12.3% of isolates were classified into extensively resistant (XDR) and multidrug-resistant (MDR), respectively. Moreover, the number of the ICU isolates exhibiting the XDR phenotype (86.7%) was higher than non-ICU XDR isolates (76.4%). The biofilm-forming capacity varied among the isolates, with most of the isolates forming either strong (44.3%) or weak biofilms (25.7%). Additionally, the fraction of ICU isolates with a strong capacity to form biofilms (60.7%, 91/150) was higher compared with the non-ICU isolates (30.5%, 54/177). We found a significantly higher tendency to form biofilms in isolates that are susceptible to 10 out of the 17 antibiotics (p = 0.014-0.002), including three carbapenems. In addition, a significant difference in the ability to form biofilms was revealed between the isolates originating from different hospitals and clinical specimens. Notably, a higher tendency to form biofilms was associated with susceptible strains isolated from blood (p = 0.024-0.04) and cerebrospinal fluid (p = 0.001-0.009). Our findings indicate that investigating the biofilm formation capacity of clinical A. baumannii strains could help identify patients requiring short or extended therapeutic treatments.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117655559",
-      "doi": "10.1038/s41598-025-34126-9",
-      "title": "Single-cell analysis of B cell dysregulation in pediatric sepsis stratified by disease severity",
-      "journal": "Scientific Reports",
-      "impact_proxy": 6.75,
-      "authors": "Fahd Alhamdan et al.",
-      "pub_date": "2025-12-31",
-      "is_oa": true,
-      "oa_url": "https://www.nature.com/articles/s41598-025-34126-9_reference.pdf",
-      "abstract": "Sepsis is a life-threatening condition arising from a dysregulated host response to infection, characterized by a complex interplay between pro-inflammatory and anti-inflammatory immune mechanisms. B cells, that are key components of humoral immunity, are essential for antibody production, antigen presentation, and immune modulation. Sepsis is commonly associated with B cell lymphopenia, particularly in severe cases, as evidenced by a marked reduction in circulating B cells in both adult and pediatric patients. However, the mechanisms driving this depletion have not been completely understood, particularly in pediatric sepsis. In this study, we employed single-cell RNA sequencing (scRNA-seq) to profile peripheral blood leukocytes from pediatric patients with sepsis (three with mild and three with severe condition) alongside four healthy controls. Our analysis revealed a broad depletion of immune cells in sepsis, with B cells showing the most pronounced reduction and the strongest capacity to discriminate between mild and severe disease states. Subset-level analysis identified significant loss and transcriptional reprogramming of natural killer-like B cells (ΝΚΒ), MHC IIhighnaïve, and MHC IIlownaïve B cells in severe sepsis, accompanied by signatures indicative of intrinsic and extrinsic apoptosis, disrupted differentiation, and enhanced migratory potential. Importantly, we identified and validated the population of NKB cells in both pediatric and adult cohorts, broadening the known landscape of B cell phenotypes in human sepsis. We also explored intercellular communications, focusing on B cell-neutrophil interactions, given the notable neutrophilia observed, revealing potential crosstalk that may contribute to the overall immune dysregulation in sepsis. Collectively, these findings offer new insights into the cellular and molecular drivers of immune dysfunction in pediatric sepsis, shedding light on B cell depletion as a central feature of disease severity. This work lays the foundation for future diagnostic and therapeutic strategies targeting B cell-mediated immunity in septic children. The study was registered on ClinicalTrials.gov (NCT04103268), with registration date on 2019-09-23, before the first patient was enrolled.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7123583509",
-      "doi": "10.33549/physiolres.935751",
-      "title": "Skeletal Muscle as an Auto-, Para- and Endocrine Organ: The Role of Myokines in Muscle Metabolism and Other Metabolic Organs",
-      "journal": "Physiological Research",
-      "impact_proxy": 3.55,
-      "authors": "L Horváth et al.",
-      "pub_date": "2025-12-31",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.33549/physiolres.935751",
-      "abstract": "Skeletal musculature represents the largest organ in the human body, playing a vital role in systemic metabolism, physiological functions, and glucose homeostasis. Skeletal muscles are also a significant source of multiple humoral factors, including myokines, which are, as part of the muscular secretome, involved in cellular signaling within and outside of the muscle. Myokines are a group of cytokines that exert a major influence on muscle metabolism through autocrine mechanisms and are involved in para- or endocrine regulation in organs outside of muscle tissue, such as the pancreas, adipose tissue, liver, heart, bone, gastrointestinal tract, and brain. In the future, these findings could be crucial for the identification of important biomarkers used for the monitoring of physical activity in the treatment of pathologies such as intensive care-associated muscle wasting, sarcopenia, diabetes, neurodegenerative diseases, etc. As skeletal muscle tissue is intrinsically linked to multiple types of tissues and organs metabolically, functionally, and most importantly, regionally, there can be a significant overlap between the auto- and paracrine effects of myokines, depending on the presence of that myokine. The following section will discuss the auto-, para-, and endocrine effects of some of the myo-inducible cytokines on skeletal muscles and adjacent tissue types. Key words Skeletal muscle cells \" Myokines \" Secretome \" Autocrine effect \" Paracrine effect.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117689839",
-      "doi": "10.1002/jpen.70041",
-      "title": "Combined intravenous bolus amino acid supplementation and mobilization on early muscle loss in critically ill adults: A randomized controlled trial",
-      "journal": "Journal of Parenteral and Enteral Nutrition",
-      "impact_proxy": 3.18,
-      "authors": "Lizl Veldsman et al.",
-      "pub_date": "2025-12-31",
-      "is_oa": true,
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jpen.70041",
-      "abstract": "BACKGROUND: Muscle wasting is a hallmark of critical illness. We evaluated the effect of amino acid supplementation and mobilization on early muscle loss in critically ill patients. METHODS: We conducted a randomized parallel-group trial involving adult patients admitted to the surgical intensive care unit of a tertiary hospital. Participants were randomly assigned to two groups, both receiving standard care nutrition and mobilization. The intervention group also received a daily intravenous amino acid bolus with 45 min of cycle ergometry, starting on days 3-4 for a mean of 6 days. The primary co-outcomes were changes in vastus lateralis myofiber cross-sectional area (from biopsies) and ultrasound-derived rectus femoris cross-sectional area, measured between the preintervention (day 2) and postintervention (day 8) time points. Analyses were conducted using mixed-model analysis of variance and least significant difference testing. Secondary outcomes included the protein-to-DNA ratio, muscle echogenicity, whole-body phase angle, muscle strength (Medical Research Council sum score) and physical capability (6-min walk test). RESULTS: Fifty patients (90% male, age 37 ± 12 years) were included. Standard of care participants received 1.23 ± 0.18 g/kg/day protein; intervention participants 1.57 ± 0.27 g/kg/day, including 0.37 ± 0.05 g/kg/day from the supplement. Muscle loss occurred significantly over time (biopsy P = 0.01; ultrasound P < 0.001), with no significant differences between groups. Similarly, no significant differences were observed in protein-to-DNA ratio, muscle echogenicity, phase angle, muscle strength, or physical capability. CONCLUSION: A short-duration combined intervention of intravenous bolus amino acids and cycle ergometry, limited to the acute phase of critical illness, did not reduce muscle loss or improve muscle quality, strength, or physical capability.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117735250",
-      "doi": "10.20408/jti.2025.0125",
-      "title": "Comparing the Full Outline of Unresponsiveness (FOUR) score and the Glasgow Coma Scale (GCS) for predicting outcomes in traumatic brain injury: a comparative study",
-      "journal": "Journal of Trauma and Injury",
-      "impact_proxy": 1.3,
-      "authors": "Harsh Jain et al.",
-      "pub_date": "2025-12-31",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.20408/jti.2025.0125",
-      "abstract": "PURPOSE: Traumatic brain injuries (TBIs) are a leading cause of morbidity, mortality, socioeconomic loss, and diminished quality of life among survivors of all injury types. The Glasgow Coma Scale (GCS), though commonly used in the intensive care unit (ICU), has limitations that may be addressed by the Full Outline of Unresponsiveness (FOUR) score. We compared the ability of the FOUR and GCS scores to predict outcomes in patients with TBI. METHODS: This prospective observational study included all patients presenting with head injury who survived beyond 24 hours between 2020 and 2022. Basic demographic data, prehospital care details, and neurological findings were collected. TBI severity was assessed using both the GCS and FOUR scores, and outcomes were graded using the Glasgow Outcome Score (GOS). RESULTS: Among 225 patients (mean age, 42.4±19.7 years; male sex, 77.8%) with TBIs, the mortality rate was 4.4%, and 15.1% experienced a poor outcome (GOS ≤2). Receiver operating characteristic curve analysis showed good predictive ability for both the FOUR score (area under the curve [AUC], 0.85) and GCS (AUC, 0.88). FOUR score ≤12 and GCS ≤10 were identified as optimal cutoff values for predicting poor outcomes (P<0.001), with the FOUR score demonstrating sensitivity and specificity of 79.4% and 77.5%, respectively. A FOUR score ≤12 at admission was significantly associated with intubation (odds ratio [OR], 8.2; 95% confidence interval [CI], 4.6-14.4; P<0.001), tracheostomy (OR, 21.8; 95% CI. 6.9-68.8; P<0.001), and neurological complications, including mental function deficits (OR, 7.5; 95% CI, 3.2-17.7; P<0.001), cranial nerve palsy (OR, 4.1; 95% CI, 1.6-10.4; P=0.002), and motor deficits (OR, 9.4; 95% CI, 4.6-19.2; P<0.001). A strong correlation was observed between the FOUR score and GOS (r=0.7). CONCLUSIONS: The FOUR score is a reliable tool for assessing TBI severity and predicting outcomes, with performance comparable to the GCS. An admission FOUR score ≤12 was associated with poor neurological outcomes, increased need for advanced airway management, and long-term disability. By capturing additional neurological parameters beyond the GCS, the FOUR score may offer clinical advantages in ICU settings for early prognostication and management of patients with TBI.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117548202",
-      "doi": "10.1186/s13054-025-05615-0",
-      "title": "A systematic meta-review of interventions to prevent and manage delirium in the Intensive Care Unit: Part 1 – Pharmacological interventions",
-      "journal": "Critical Care",
-      "impact_proxy": 10.76,
-      "authors": "Katherine Louise Jones et al.",
-      "pub_date": "2025-12-30",
-      "is_oa": true,
-      "oa_url": "https://link.springer.com/content/pdf/10.1186/s13054-025-05615-0.pdf",
-      "abstract": "BACKGROUND: Intensive Care Unit (ICU) delirium is a multifactorial syndrome associated with prolonged hospitalization, increased morbidity and mortality, cognitive decline, and higher healthcare costs. Many randomised controlled trials of interventions to prevent or manage ICU delirium have been combined in systematic reviews. We aimed to collate and map the meta-analysed evidence for pharmacological interventions. METHODS: Eligible reviews included RCTs of any pharmacological intervention designed to prevent or manage critically ill adults with, or at risk of, ICU delirium. We searched 8 databases from inception to 26 September 2023. Two reviewers independently screened search results and confirmed eligibility of full texts. We then mapped the effects for pharmacological interventions (single or combined drugs and sedation strategies) along with the certainty of the evidence for outcomes in the Del-CorS core outcome set, ICU and hospital length of stay. RESULTS: Of 3,381 studies, we identified 56 relevant systematic reviews reporting our outcomes (17 included in mapping). Thirteen reviews with GRADE assessments were mapped for delirium outcomes (occurrence, duration or severity), six for ICU or hospital mortality, and 15 for ICU or hospital length of stay. The α2-adrenoceptor agonist drug class (primarily dexmedetomidine) had the largest evidence base and was probably favourable over placebo for preventing or reducing delirium occurrence (moderate to high-certainty evidence; 2 systematic reviews). The α2-adrenoceptor agonist drug class (primarily dexmedetomidine) was also probably favourable over placebo for reducing ICU and hospital length of stay (moderate-certainty evidence; one systematic review). The evidence was more variable for other pharmacological comparisons. For ICU mortality, there may have been little or no difference between dexmedetomidine and a non-dexmedetomidine comparator (low certainty), while the evidence was very uncertain on hospital mortality (one systematic review). No meta-analyses reported outcomes for cognition or emotional distress. Co-interventions, in particular non-pharmacological interventions, were often incompletely reported. CONCLUSIONS: Mapped evidence suggests the α2-adrenoceptor agonist drug class (primarily dexmedetomidine), is most likely to be effective at managing delirium in the ICU. However, underlying conditions indicating or precluding intervention, and the impact of loss to follow-up, remain unclear. We found a lack of synthesised evidence for important core outcomes of cognition and emotional distress, and for deprescribing sedatives/analgesia as part of optimising sedation strategies.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117648023",
-      "doi": "10.1016/j.celrep.2025.116749",
-      "title": "Aromatic microbial metabolite hippuric acid enhances inflammatory responses in macrophages via TLR-MyD88 signaling and lipid remodeling",
-      "journal": "Cell Reports",
-      "impact_proxy": 9.22,
-      "authors": "Gauri Mirji et al.",
-      "pub_date": "2025-12-30",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.1016/j.celrep.2025.116749",
-      "abstract": "The gut microbiome produces diverse metabolites shaping immunity, yet their pro-inflammatory potential remains unclear. Using untargeted liquid chromatography-tandem mass spectrometry (LC-MS/MS) metabolomics, we identified hippuric acid-an aromatic, microbe-derived metabolite-as a potent enhancer of inflammatory responses during Escherichia coli infection. Hippuric acid administration heightened inflammation, activated innate immune cells, and reduced survival in infected mice. In vitro, hippuric acid selectively potentiated M1-like (lipopolysaccharide [LPS] or LPS+interferon gamma [IFNγ]) macrophage pro-inflammatory responses but had no effect on M2-like (interleukin [IL]-4) polarization. It enhanced responses to myeloid differentiation primary response 88 (MyD88)-dependent Toll-like receptor (TLR) ligands but not TRIF-, STING-, or NOD2-mediated stimuli. Genetic deletion of MyD88 abolished hippuric-acid-induced pro-inflammatory responses. Transcriptomic and lipidomic analyses revealed increased cholesterol biosynthesis and lipid accumulation, while reducing cellular cholesterol blunted the pro-inflammatory effects of hippuric acid. Notably, hippuric acid also enhanced pro-inflammatory responses in human macrophages, and its elevated levels correlated with sepsis mortality, linking microbial metabolism, lipid remodeling, and innate immunity.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117474079",
-      "doi": "10.1038/s41564-025-02223-0",
-      "title": "Microbial collagenase activity is linked to oral–gut translocation in advanced chronic liver disease",
-      "journal": "Nature Microbiology",
-      "impact_proxy": 15.88,
-      "authors": "Shen Jin et al.",
-      "pub_date": "2025-12-29",
-      "is_oa": true,
-      "oa_url": "https://www.nature.com/articles/s41564-025-02223-0.pdf",
-      "abstract": "Microbiome perturbations are associated with advanced chronic liver disease (ACLD), but how microorganisms contribute to disease mechanisms is unclear. Here we analysed metagenomes of paired saliva and faecal samples from an ACLD cohort of 86 individuals, plus 2 control groups of 52 healthy individuals and 14 patients with sepsis. We identified highly similar oral and gut bacterial strains, including Veillonella and Streptococcus spp., which increased in absolute abundance in the gut of patients with ACLD compared with controls. These microbial translocators uniquely share a prtC gene encoding a collagenase-like proteinase, and its faecal abundance was a robust ACLD biomarker (area under precision-recall curve = 0.91). A mouse model of hepatic fibrosis inoculated with Veillonella and Streptococcus prtC-encoding patient isolates showed exacerbation of gut barrier impairment and hepatic fibrosis. Furthermore, faecal collagenase activity was increased in patients with ACLD and experimentally confirmed for the prtC gene of translocating Veillonella parvula. These findings establish mechanistic links between oral-gut translocation and ACLD pathobiology.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117467632",
-      "doi": "10.1016/j.lanepe.2025.101573",
-      "title": "Efficacy of anakinra in reducing progression to organ dysfunction in patients with pneumonia (INSPIRE): a randomised, double-blind, placebo-controlled, phase IIa trial",
-      "journal": "The Lancet Regional Health - Europe",
-      "impact_proxy": 12.57,
-      "authors": "Georgios Tavoulareas et al.",
-      "pub_date": "2025-12-29",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.1016/j.lanepe.2025.101573",
-      "abstract": "Background: Early recognition of risk of death in pneumonia and start of precision immunotherapy to improve outcomes is an unmet need. We hypothesized that a precision strategy approach combining early recognition of interleukin (IL)-1 activation coupled with Anakinra treatment may improve pneumonia outcome. Methods: INSPIRE is a prospective, double-blind randomized placebo-controlled trial which recruited hospitalized adults with community-acquired or hospital-acquired pneumonia, with qSOFA (quick sequential organ failure assessment) equal to 1 and plasma presepsin (soluble CD14) more than 350 pg/ml. Patients were 1:1 randomised to standard-of-care medication plus either subcutaneous placebo or subcutaneous Anakinra 100 mg once daily for 10 days. The primary endpoint was progression into organ dysfunction defined as meeting at least one of the following two conditions; (i) at least 2-point increase of the baseline SOFA score by day 7 and/or (ii) death by day 90. This was analyzed in the intention-to-treat (ITT) population. This trial is registered with the EU Clinical Trials Register (2022-002390-28) and ClinicalTrials.gov (NCT05785442). Findings: Patients were enrolled between March 2023 and June 2024; 30 patients in the placebo arm and 30 patients in the Anakinra arm were the ITT population. The primary endpoint was met in 50·0% (15 patients) of placebo-treated and in 20·0% (6 patients) of Anakinra-treated patients (difference 30·0% [5·9 to 49%]; p: 0·011). 90-day mortality was 43·3% (13 patients) and 20·0% (6 patients) (difference 23·3% [0 to 43·7%]; p: 0·029). The overall incidence of serious treatment-emergent adverse events (TEAEs) in the placebo group was 50% and in the Anakinra group 33·3%. None of the serious TEAEs was judged to be related to treatment assignment. Production of TNFα and ΙFNγ by blood mononuclear cells was decreased. Interpretation: Presepsin-guided Anakinra treatment prevents progression of pneumonia to organ dysfunction and death. The mechanism of benefit is associated with attenuation of cytokine production. Funding: Hellenic Institute for the Study of Sepsis; PHC Europe BV; Swedish Orphan Biovitrum AB.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117465557",
-      "doi": "10.1186/s12916-025-04511-2",
-      "title": "Impact of fiber-containing enteral nutrition on microbial community dynamics in critically ill trauma patients: a pilot-randomized trial",
-      "journal": "BMC Medicine",
-      "impact_proxy": 11.12,
-      "authors": "Mara A. Serbanescu et al.",
-      "pub_date": "2025-12-29",
-      "is_oa": true,
-      "oa_url": "https://link.springer.com/content/pdf/10.1186/s12916-025-04511-2.pdf",
-      "abstract": "BACKGROUND: Gut microbial dysbiosis is common in the intensive care unit and certain derangements, like expansion of Enterobacteriaceae and other potential pathogens (pathobionts), are associated with increased morbidity. In other populations, dysbiosis is improved by enteral nutrition supplemented with prebiotic short-chain fructooligosaccharides (scFOS-EN). The impact of scFOS-EN on the microbiota in critical illness is unknown and difficult to predict in a dysbiotic environment. Thus, we conducted a pilot randomized control trial (RCT) in critically ill trauma patients to evaluate the effects of scFOS-EN versus a fiber-free enteral formula (NF-EN) on gut microbial dynamics. METHODS: In this single-center, prospective, double-blind RCT, mechanically ventilated trauma ICU patients received scFOS-EN or a similar fiber-free formula (NF-EN). Microbial communities in longitudinally collected stool samples were characterized using 16S rRNA gene sequencing. We used linear mixed-effects models to assess microbial dynamics in the 10-day study period after scFOS-EN or NF-EN initiation, as well as a time-informed dimensionality reduction method to identify patient-specific temporal responses and clinical correlates and network approaches for microbe:microbe interactions. RESULTS: A total of 57 stool samples were analyzed from 17 patients (7 NF-EN, 10 scFOS-EN). All participants had profound baseline dysbiosis and received broad-spectrum antibiotics. Compared to NF-EN, scFOS-EN was associated with an accelerated loss of Bifidobacterium (- 0.6%/day p = .026) and Firmicutes (3.5%/day, p < .001) and greater increases in several Bacteroidaceae members, with expansion of pathobiont Enterobacteriaceae (0.3%/day, p = .003) unique to scFOS-EN participants. Detrimental microbial responses to scFOS-EN, including high Enterobacteriaceae burden, were dictated by pre-existing and ongoing antibiotic exposure and associated with enhanced microbial competition. CONCLUSIONS: In the dysbiotic gut of critically ill trauma patients, the effect of scFOS-EN is context-dependent. Prior exposure to anaerobic antibiotics appears to modify the microbial response from beneficial to detrimental. These findings challenge a universal approach to prebiotic therapy and underscore the need for personalized nutritional strategies in the ICU. TRIAL REGISTRATION: The trial was prospectively registered at ClinicalTrials.gov (Identifier: NCT03153397; first posted May 15, 2017) prior to participant enrollment and approved by the Duke Health Institutional Review Board (IRB Pro00081414).",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117475899",
-      "doi": "10.1186/s12912-025-04232-0",
-      "title": "The impact of ambidextrous leadership on innovative work behavior among critical care nurses: a cross-sectional study",
-      "journal": "BMC Nursing",
-      "impact_proxy": 9.89,
-      "authors": "Ahmed Abdelwahab Ibrahim El‐Sayed et al.",
-      "pub_date": "2025-12-29",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.1186/s12912-025-04232-0",
-      "abstract": "BACKGROUND: Innovation is vital in high-acuity healthcare settings, yet engagement in innovative work behavior (IWB) among nurses remains limited. Ambidextrous leadership, which integrates explorative and exploitative styles, may enhance nurses’ innovation capacity. AIM: To examine the influence of ambidextrous leadership behaviors on innovative work behavior among critical care nurses. METHODS: A cross-sectional correlational study was conducted with 360 nurses in critical care units at a major educational hospital in Egypt. Data was collected over 2 months in 2024 using the Ambidextrous Leadership Questionnaire and the Innovative Behavior Inventory. Descriptive statistics, Pearson correlation, and regression analyses were used to assess relationships between study variables. RESULTS: The mean score for nurses’ perception of ambidextrous leadership was 40.10 ± 5.69, and for innovative work behavior was 66.03 ± 8.35. Both values reflect moderate levels. Ambidextrous leadership was positively correlated with IWB (r = 0.483, p < 0.001). Exploitative leadership showed a stronger correlation with IWB (r = 0.466) compared with explorative leadership (r = 0.381). Regression analysis further confirmed that ambidextrous leadership significantly predicted IWB (β = 0.304, R² = 0.625, p < 0.001). CONCLUSION: Ambidextrous leadership is a significant driver of innovative behavior among critical care nurses. By balancing creativity with clinical discipline, nurse leaders can foster innovation without compromising care quality. These findings highlight the importance of developing ambidextrous leadership skills to promote innovation in critical care practice. CLINICAL TRIAL NUMBER: Not applicable.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117508555",
-      "doi": "10.1038/s41598-025-29061-8",
-      "title": "Analysis of Candida auris resistance and associated risk factors in hospitalized patients at a tertiary care hospital in China",
-      "journal": "Scientific Reports",
-      "impact_proxy": 6.75,
-      "authors": "Ting Fan et al.",
-      "pub_date": "2025-12-29",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.1038/s41598-025-29061-8",
-      "abstract": "Candida auris (Candidozyma auris, C. auris) is a significant concern in infection prevention. This study aims to analyze the antifungal susceptibility of C. auris isolates and risk factors of C. auris-associated infections in hospitalized patients at a tertiary care hospital in China, providing evidence to guide infection control strategies and effectively prevent in-hospital transmission. A retrospective analysis was conducted to evaluate the quarterly trends in newly identified Candida isolates from January 1, 2022, to March 31, 2025. Antifungal susceptibility profiles of C. auris were assessed and compared with those of other Candida species. In addition, the clinical characteristics of hospitalized patients infected with C. auris were analyzed and compared to those of patients infected with other Candida species. The number of newly identified C. auris infections demonstrated an upward trend over the study period. In our hospital, C. auris showed a fluconazole resistance rate of 77.42% and an amphotericin B resistance rate of 3.23%. Patients with C. auris infection had a significantly longer median hospital stay [17 (14-25) days] compared to those infected with other Candida species [12 (7-19) days] (p < 0.001), as well as a significantly higher mortality rate (p < 0.001). A multivariable regression analysis of Candida infections showed that intensive care unit admission (OR 1.502, 95% CI 1.273-1.923), hypertension (OR 1.476, 95% CI 1.207-1.807), immunosuppressive status (OR 1.179, 95% CI 1.036-1.483), and the presence of indwelling medical devices (OR 1.265, 95% CI 1.065-1.422) were all independently associated with infection risk, with statistical significance (p < 0.05). Ongoing vigilance is warranted for fluconazole-resistant C. auris, and stringent implementation of infection prevention and control measures remains essential to limit its spread and impact in healthcare settings.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117471666",
-      "doi": "10.1038/s41598-025-33289-9",
-      "title": "Elevated lactate-to-albumin ratio predicts short- and long-term mortality in trauma and surgical intensive care patients: a retrospective MIMIC-IV cohort study",
-      "journal": "Scientific Reports",
-      "impact_proxy": 6.75,
-      "authors": "Zhiting Song et al.",
-      "pub_date": "2025-12-29",
-      "is_oa": true,
-      "oa_url": "https://www.nature.com/articles/s41598-025-33289-9.pdf",
-      "abstract": "The lactate-to-albumin ratio (LAR), as a composite biomarker of integrated metabolic stress and systemic inflammation, has demonstrated prognostic utility in critical illnesses like sepsis and acute pancreatitis. However, its role in surgical/trauma intensive care unit (SICU/TSICU) patients remains underexplored. This study aimed to investigate the relationship between LAR and mortality in SICU/TSICU patients. A retrospective cohort analysis was conducted using the MIMIC-IV database. Adult SICU/TSICU patients with lactate and albumin measurements within 24 h of admission were included. Exclusion criteria were: repeat ICU admissions, ICU stay < 24 h, and missing lactate or albumin data. Ultimately, 2,665 patients were categorized into quartiles based on LAR. Multivariable Cox regression, restricted cubic spline (RCS), and Kaplan-Meier analyses were employed to evaluate the relationship between LAR and 28-day and 365-day mortality. Subgroup and sensitivity analyses assessed interactions and robustness. The 28-day mortality and 365-day mortality rates reached 17.94% and 31.26%, respectively. Multivariate Cox proportional hazards analysis revealed that elevated LAR independently predicted higher mortality risks (adjusted HR = 1.26, 95% CI:1.19-1.33 for 28-day; HR = 1.20, 95% CI:1.14-1.26 for 365-day), with a dose-response relationship across quartiles (P for trend < 0.001). RCS analysis showed a nonlinear association between LAR and 28-day mortality (P for nonlinear = 0.032). The 365-day RCS analysis demonstrated a significant overall positive association between LAR and mortality risk (P for overall < 0.001). Subgroup analyses confirmed consistency and robustness. Elevated LAR shows significant association with both short- and long-term mortality in SICU/TSICU patients, suggesting potential utility as a complementary prognostic tool. Further validation is warranted before clinical implementation.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117699357",
-      "doi": "10.3390/atmos17010045",
-      "title": "Concentration of PM2.5 and PM10 Particulate Matter in Various Indoor Environments: A Literature Review",
-      "journal": "Atmosphere",
-      "impact_proxy": 3.75,
-      "authors": "Angelika Baran et al.",
-      "pub_date": "2025-12-29",
-      "is_oa": true,
-      "oa_url": "https://www.mdpi.com/2073-4433/17/1/45/pdf",
-      "abstract": "Indoor exposure to particulate matter (PM2.5 and PM10) remains a significant public health problem, especially in high-traffic areas, where outdoor pollution, building characteristics, and user activity jointly influence indoor air quality. This study aims to synthesise and compare the effectiveness of key technical solutions to reduce indoor PM concentrations in different types of buildings. A comprehensive review and comparative analysis of published experimental and field studies were conducted, covering residential, educational, office, medical, sports, and heritage buildings. The interventions evaluated included mechanical ventilation and filtration systems, portable HEPA air cleaners, integrated building envelope solutions, airflow optimisation strategies, and selected auxiliary technologies. Reported performance metrics such as baseline indoor and outdoor PM concentrations, air exchange rate (ACH), filter class, clean air delivery rate (CADR), and percentage reduction were systematically analysed. The results indicate that mechanical filtration, particularly high-efficiency HVAC (Heating Ventilation and Air-Conditioning) systems and HEPA filters, provide the most reliable and repeatable reductions in PM2.5 and PM10, especially under controlled airflow and recirculation conditions. Integrated approaches that combine airtight building envelopes, mechanical ventilation, and local air purification achieved the highest overall effectiveness. The findings confirm that successful PM mitigation requires context-specific multicomponent strategies tailored to building type, outdoor pollution load, occupancy, and ventilation design.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7126067593",
-      "doi": "10.30631/jrm.v4i2.4916",
-      "title": "Islamic Moderation and Eco-Pesantren in Indonesia : A Theological and Socio-Ecological Praxis",
-      "journal": "Al-Wasatiyah: Journal of Religious Moderation",
-      "impact_proxy": 1.65,
-      "authors": "Ni’mah Afifah et al.",
-      "pub_date": "2025-12-29",
-      "is_oa": true,
-      "oa_url": "https://e-journal.lp2m.uinjambi.ac.id/ojp/index.php/jrm/article/download/4916/2685",
-      "abstract": "Studies on Islamic moderation have largely emphasized normative theological approaches and interreligious social harmony, while the ecological dimension has not been widely positioned as an integral part of everyday religious practice. In particular, eco-pesantren practices in Indonesia—as efforts to integrate Islamic theological values with ecological responsibility—are still more often understood as institutional environmental programs, and have rarely been examined as socio-religious praxis that actively shapes and sustains Islamic moderation. Therefore, this article aims to interpret eco-pesantren movement not merely as an innovation in environmental education, but as a living socio-religious praxis that integrates Islamic theological teachings, ecological ethics, and community participation. Employing a qualitative approach that combines a literature review on Islamic ecotheology with field research through observations and interviews at selected eco-pesantren, this study examines both the theological foundations and everyday ecological practices implemented within pesantren environments. The findings show that eco-pesantren function as sites of praxis where Islamic moderation is realized through daily ecological practices grounded in the principles of khalīfah fī al-arḍ (God’s vicegerent on earth) and wasaṭiyyah (Islamic moderation). Through the development of green curricula, sustainable environmental management, and active community involvement, eco-pesantren integrate spirituality, education, and ecological ethics. This article contributes to the discourse on Islamic moderation by presenting a socio-ecological praxis-based perspective that demonstrates that Islamic moderation is not limited to social and doctrinal concerns, but is also embodied in sustainability-oriented religious practice.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117477968",
-      "doi": "10.3390/ijms27010332",
-      "title": "Mitochondrial Transplantation Restores Immune Cell Metabolism in Sepsis: A Metabolomics Study",
-      "journal": "International Journal of Molecular Sciences",
-      "impact_proxy": 7.21,
-      "authors": "Tae Nyoung Chung et al.",
-      "pub_date": "2025-12-28",
-      "is_oa": true,
-      "oa_url": "https://www.mdpi.com/1422-0067/27/1/332/pdf",
-      "abstract": "Sepsis induces severe immune and metabolic dysfunction driven by mitochondrial failure. Mitochondrial transplantation (MT) has emerged as a promising strategy to restore mitochondrial bioenergetics, but its metabolic impact on immune cells remains unclear. Here, we used gas chromatography-time-of-flight mass spectrometry (GC-TOF-MS)-based metabolomics to evaluate metabolic alterations in peripheral blood mononuclear cells (PBMCs) and splenocytes from a rat polymicrobial sepsis model treated with MT. Principal component and partial least-squares discriminant analyses revealed distinct clustering between sham, sepsis, and MT groups. Sepsis markedly suppressed metabolites related to amino acid, carbohydrate, and lipid metabolism, including aspartic acid, glutamic acid, AMP, and myo-inositol, reflecting mitochondrial metabolic paralysis. MT partially restored these metabolites toward sham levels, reactivating tricarboxylic acid (TCA) cycle, nucleotide, and lipid pathways. Pathway analysis confirmed that exogenous mitochondria reversed sepsis-induced metabolic suppression and promoted bioenergetic recovery in immune cells. These findings provide direct metabolomic evidence that MT reprograms immune metabolism and restores oxidative and biosynthetic function during sepsis, supporting its potential as a mitochondrial-based metabolic therapy.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117454646",
-      "doi": "10.1111/nicc.70273",
-      "title": "Navigating Quiet Quitting Among Critical Care Nurses in the Digital Era: The Impact of Techno‐Stress and Digital Resilience",
-      "journal": "Nursing in Critical Care",
-      "impact_proxy": 3.73,
-      "authors": "Boshra Karem Mohamed Elsayed et al.",
-      "pub_date": "2025-12-28",
-      "is_oa": false,
-      "oa_url": "",
-      "abstract": "BACKGROUND: The digitalisation of healthcare introduces both opportunities and stressors for nurses, especially in critical care settings where technological complexity is high. Excessive digital demands can cause techno-stress, potentially eroding engagement and promoting quiet quitting behaviours. Conversely, digital resilience may protect nurses against such effects. AIM: To examine the relationship between techno-stress and quiet quitting among critical care nurses and to assess the moderating role of digital resilience. STUDY DESIGN: A descriptive cross-sectional study was conducted among critical care nurses from 12 intensive care units in five tertiary hospitals. Validated Arabic versions of the Techno-Stress Questionnaire, Quiet Quitting Scale and Digital Resilience Scale were used. Data were analysed using PROCESS Macro Model 1 regression controlling for education, experience and working hours. RESULTS: Data were analyzed from 392 critical care nurses participated in the study, who reported a moderate level of techno-stress (M = 3.50 ± 0.32), quiet quitting (M = 3.53 ± 0.52) and digital resilience (M = 3.37 ± 0.42). Techno-stress positively correlated with quiet quitting (r = 0.55, p < 0.001), whereas digital resilience correlated negatively with both. Regression analysis confirmed techno-stress as a significant predictor of quiet quitting (B = 0.348, 95% CI [0.27-0.43], p < 0.001). Digital resilience reduced disengagement (B = -0.492, 95% CI [-0.58 to -0.40], p < 0.001) and moderated the techno-stress-quiet quitting relationship (interaction B = 0.182, 95% CI [0.09-0.27], p < 0.001). The model explained 48.2% of variance in quiet quitting. CONCLUSIONS: Techno-stress significantly increases quiet quitting among critical care nurses; however, digital resilience mitigates this effect. Quiet quitting may represent an early behavioural signal of digital overload. RELEVANCE TO CLINICAL PRACTICE: Strengthening nurses' digital resilience through structured training, supportive leadership and user-friendly technologies can reduce techno-stress and disengagement. Policies should integrate digital well-being and resilience strategies to sustain workforce engagement and safeguard mental health in technology-driven healthcare systems.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117373641",
-      "doi": "10.1186/s12967-025-07588-8",
-      "title": "Multi-omics analysis reveals distinct spatial compartmentalization of lung repair niches in pediatric ARDS",
-      "journal": "Journal of Translational Medicine",
-      "impact_proxy": 10.8,
-      "authors": "Licheng Song et al.",
-      "pub_date": "2025-12-27",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.1186/s12967-025-07588-8",
-      "abstract": "BACKGROUND: Pediatric acute respiratory distress syndrome (PARDS), often triggered by viral infections, is a life-threatening condition. Despite its severity, children demonstrate significantly better survival rates and superior lung repair compared to adults. However, the mechanisms underlying this age-specific advantage remain incompletely understood. PATIENTS AND METHODS: We conducted a pilot multi-omics study of influenza-associated PARDS integrating single-cell RNA sequencing (scRNA-seq) of pediatric lung tissue and bronchoalveolar lavage fluid (BALF), spatial transcriptomics, and plasma proteomics. Analyses were harmonized with the Human Lung Cell Atlas (HLCA) reference, reanalysis of public pediatric PARDS airway scRNA-seq, and contextual comparisons to adult lethal COVID-19 lung. RESULTS: Tissue scRNA-seq and spatial data indicated outcome-linked divergence in PARDS. Survivor showed spatially restricted repair with preserved alveolar type II (AT2) cells, AT2-to-alveolar type I (AT1) differentiation signatures, and higher KRT17, whereas fatal case and adults exhibited diffuse immune activation with pro-fibrotic and pro-apoptotic signaling. In BALF, KRT17-positive airway stress–repair epithelial cells (hillock-like) increased from the acute to recovery phase, and plasma proteomics showed higher circulating KRT17 in survivors. HLCA-based label transfer strengthened cell-type definitions and enabled pediatric–adult comparisons suggesting biological and developmental differences; the adult lethal COVID-19 atlas provided a benchmark with attenuated epithelial repair and prominent collagen CTHRC1-pathologic fibroblasts. Fibroblast programs were regionally compartmentalized, with injury-enriched CTHRC1+ states versus alveolar fibroblasts in preserved areas, and showed stronger injury–homeostasis anti-correlation in fatalities. Myeloid remodeling included BALF transitions from FCN1-high inflammatory states toward FABP4-positive resident-like states, consistent with public pediatric datasets showing reduced inflammatory and interferon-stimulated gene (ISG) modules and severity-linked increases in aged neutrophils. CONCLUSIONS: This pilot multi-omics case series outlines putative pediatric lung repair niches in influenza-associated PARDS. KRT17-positive transitional epithelium, preserved AT2 differentiation, and restoration of resident-like macrophages may align with recovery, whereas diffuse immune activation and CTHRC1-enriched fibroblast programs may accompany worse outcomes. HLCA-guided annotations and adult benchmarks indicate possible age-related differences, warranting validation in larger multi-center cohorts.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117362608",
-      "doi": "10.1016/j.ijmedinf.2025.106244",
-      "title": "Construction and validation of a machine learning-based risk prediction model for invasive mechanical ventilation in AECOPD patients complicated with respiratory failure",
-      "journal": "International Journal of Medical Informatics",
-      "impact_proxy": 8.11,
-      "authors": "Xin Jiang et al.",
-      "pub_date": "2025-12-27",
-      "is_oa": false,
-      "oa_url": "",
-      "abstract": "",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117366253",
-      "doi": "10.1016/j.iccn.2025.104325",
-      "title": "“Unsafe and unspoken”- Exploring barriers to patient safety and incident reporting in resource-limited intensive care units: A qualitative study",
-      "journal": "Intensive and Critical Care Nursing",
-      "impact_proxy": 4.61,
-      "authors": "Gelana Fekadu et al.",
-      "pub_date": "2025-12-27",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.1016/j.iccn.2025.104325",
-      "abstract": "INTRODUCTION: The burden of patient harm from unsafe care is disproportionately high in low-income countries, particularly in intensive care units (ICUs). Despite this, there is limited empirical evidence explaining the underlying challenges that make patient safety difficult to achieve in resource-limited ICUs. OBJECTIVES: To explore the barriers to patient safety and incident-reporting in ICUs at Ethiopian university hospital. METHODS: An exploratory qualitative descriptive study was conducted using in-depth interviews guided by a semi-structured protocol and informed by the Theoretical Domains Framework (TDF). Participants were purposively selected, and sample size was determined based on principles of data sufficiency. Reflexive thematic analysis with inductive orientation was employed following Braun and Clarke's approach. RESULTS: Thirty-nine healthcare professionals participated: 23 (59 %) nurses, 13 (33 %) physicians, and 3 (8 %) clinical pharmacists. The mean age of participants was 32 ± 5 years. Three overarching themes captured the barriers to patient safety and incident reporting in ICUs: (i) Fragile systems: Governance failure and resource constraints; (ii) Normalisation of deviance: teaching-hospital dynamics and clinical oversight, normalised communication lapses, and weak teamwork and relational context; and (iii) Silence trap: Fear in punitive and blame-oriented culture and lack of incident-reporting systems. CONCLUSION: Patient safety in Ethiopian ICUs is undermined by systemic, operational, and clinician-related obstacles. Structural and cultural barriers further hinder incident-reporting creating a vicious cycle where unsafe care remains hidden and opportunities for learning and improvements are lost. Breaking this cycle requires strong governance, coordinated resource investment, enhancing just culture, strengthening teamwork, establishing robust incident-reporting systems, and ongoing professional development focused on patient safety. IMPLICATIONS FOR CLINICAL PRACTICE: Identifying barriers to patient safety and incident reporting in ICUs may enables targeted interventions that reduce preventable harm, improve care quality, and promote incident reporting and learning to sustain safe clinical practice.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117325155",
-      "doi": "10.1186/s12951-025-03972-0",
-      "title": "Platinum-doped emodin carbon dots mitigate sepsis-induced lung injury by targeting the gut-lung axis",
-      "journal": "Journal of Nanobiotechnology",
-      "impact_proxy": 16.68,
-      "authors": "Honghao Song et al.",
-      "pub_date": "2025-12-26",
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.1186/s12951-025-03972-0",
-      "abstract": "Sepsis-induced acute lung injury is a life-threatening complication with limited therapeutic options. Although the gut-lung axis is crucial in sepsis pathogenesis, effective interventions targeting this pathway remain scarce. Here, we developed multi-enzymatic platinum-doped emodin carbon dots (Pt-ECDs) via a hydrothermal method. Pt-ECDs exhibited superior catalase, superoxide dismutase, glutathione peroxidase and peroxidase-like activities, enabling potent reactive oxygen species (ROS) scavenging. In a murine sepsis model, oral Pt-ECDs significantly improved survival, reduced systemic inflammation, and ameliorated lung injury. Transcriptomic analysis revealed that Pt-ECDs suppressed oxidative stress and macrophage pyroptosis in lung tissues. Mechanistically, integrated metabolomic and microbiome analyses demonstrated that Pt-ECDs modulated the gut microbiota, specifically inhibiting g_Bacteroides-derived palmitic acid (PA) production. We further confirmed that PA exacerbates macrophage pyroptosis and pro-inflammatory polarization by directly binding to NOX2 and NLRP3. Crucially, fecal microbiota transplantation from Pt-ECDs-treated mice attenuated septic lung injury, whereas microbiota depletion abolished the therapeutic benefits. Collectively, our findings identify Pt-ECDs as a promising nanotherapeutic that alleviates septic lung injury by targeting the gut microbiota-palmitic acid-pyroptosis axis.",
       "ai_summary": ""
     }
   ]
