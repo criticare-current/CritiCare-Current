@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 13:32 UTC",
+  "updated_at": "2027-01-02 12:02 UTC",
   "count": 500,
   "articles": [
     {
@@ -910,6 +910,19 @@
       "is_oa": true,
       "oa_url": "https://doi.org/10.1177/21925682261470356",
       "abstract": "Study DesignRetrospective Cohort Study. Objectives Perioperative immunosuppression management in spine surgery lacks robust evidence. Most NSQIP-based ACDF models utilize a binary steroid variable, failing to distinguish corticosteroids from biologics or synthetic DMARDs. This study uses the granular NSQIP immunosuppression category and propensity score matching (PSM) to validate these risks. Methods Primary ACDF patients were identified in ACS NSQIP (2015-2021; N=66,162). The primary exposure was preoperative corticosteroid use; a secondary analysis utilized the 2021 granular immunosuppression variable (n=9,761). The primary outcome was a 30-day composite adverse event (complication, readmission, reoperation, or mortality). Analysis included multivariable logistic regression and 1:3 PSM.ResultsPreoperative corticosteroid exposure (3.8%) independently predicted the composite outcome (aOR 1.35, 95% CI 1.16-1.56), readmission (aOR 1.37), and medical complications (aOR 1.38; all p<0.001). Risk was driven by sepsis (aOR 2.00), UTI (aOR 1.67), and pneumonia (aOR 1.44), while wound complications and reoperation rates were not elevated. PSM confirmed these findings and revealed a mortality signal (aOR 2.10, p=0.03). Among 2021 patients, corticosteroids significantly increased risk (aOR 1.95; p=0.004), whereas biologic and synthetic DMARDs showed no significant elevation, though these subgroups were severely underpowered (<10%). Conclusions Corticosteroid use is independently associated with increased 30-day infectious complications, readmission, and mortality following ACDF. Null findings for biologics and synthetic DMARDs reflect inadequate power rather than proven safety. Perioperative risk modification should prioritize minimizing corticosteroid burden over the cessation of biologic therapies.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7172419358",
+      "doi": "10.1016/j.iccn.2026.104493",
+      "title": "Humanizing care in the ICU: Implementation insights from the Footprints Project",
+      "journal": "Intensive and Critical Care Nursing",
+      "impact_proxy": 4.55,
+      "authors": "Jorden Younger et al.",
+      "pub_date": "2026-08-04",
+      "is_oa": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0964339726001618/pdf",
+      "abstract": "BACKGROUND & OBJECTIVES: The Footprints Project is a humanizing initiative that elicits and displays personal information from patients and families about a patient's life before illness. Key details recorded on a form are then written on a whiteboard in the patient's room to support person-centered care. The whiteboard keeps personal identity, preferences, and daily plans visible. The objective of this study was to explore how the Footprints Project evolved over time and to identify contextual determinants and practical strategies that may support its ongoing sustainability from the perspectives of patients, families, and clinicians. METHODS: This qualitative descriptive study was co-designed with patients and families in a 23-bed university-affiliated medical-surgical Intensive Care Unit (ICU). Implementation followed a preparatory audit, staff surveys, multi-directional communication, and volunteer integration. We enrolled survivors of critical illness, family members of ICU patients, and clinicians to participate in focus groups and individual interviews. Transcripts were analyzed using conventional qualitative content analysis and interpreted with attention to constructs within the Clinical Sustainability Framework as a sensitizing lens. FINDINGS: Participant interviews and focus groups with 7 patients, 19 family members and 40 clinicians identified four transitions reflecting the evolution and embedding of the Footprints Project: 1) transition from a nurse-led tool to an intentional interprofessional intervention; 2) transition from a patient-centered tool to a patient and family-partnered intervention; 3) transition from a stand-alone intervention to one embedded into daily workflows; and 4) transition in the format and content of the form and whiteboard. CONCLUSIONS: In this qualitative study, patients, families, and clinicians identified practical strategies and contextual features that supported the evolution and ongoing use of the Footprints Project through interprofessional and family-partnered efforts, workflow alignment and refreshed tools. IMPLICATIONS FOR CLINICAL PRACTICE: Embedding Footprints into daily ICU workflows may strengthen person-centered care by making patient identity visible at the bedside. Interprofessional ownership and explicit family partnership can enhance consistency and sustainability. Updating and intentionally embedding tools may support staff engagement in high-acuity environments. These strategies may help ICUs to operationalize other humanizing practices in practice.",
       "ai_summary": ""
     },
     {
@@ -3240,6 +3253,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7138121593",
+      "doi": "10.1038/s41372-026-02619-8",
+      "title": "Trends in admissions and costs for neonatal intensive care in US children’s hospitals, 2017–2022",
+      "journal": "Journal of Perinatology",
+      "impact_proxy": 3.41,
+      "authors": "Ashlee J. Vance et al.",
+      "pub_date": "2026-03-17",
+      "is_oa": true,
+      "oa_url": "https://www.nature.com/articles/s41372-026-02619-8.pdf",
+      "abstract": "OBJECTIVES: To evaluate trends in neonatal intensive care unit (NICU) admissions, illness acuity, and hospitalization costs among U.S. children's hospitals from 2017 to 2022. METHODS: This retrospective cohort study used data from the Pediatric Health Information System (PHIS) and included all NICU admissions. We examined trends in patient characteristics (e.g., gestational age, complex chronic conditions), illness severity scores, and standardized hospital costs. Interrupted time series analyses assessed changes in NICU costs over time. RESULTS: There were 234,571 infants admitted to NICUs in US children's hospitals between 2017 and 2022. NICU admissions shifted significantly by gestational age with admissions increasing by 10-18% among extremely, very, and late preterm infants. Term infants remained the largest admission group, averaging 45% annually (p < 0.001). Infants with ≥1 complex chronic condition increased from 46.6% in 2017 to 50.9% in 2022 (p < 0.001). NICU-specific illness severity increased modestly over time (1.14-1.24, p < 0.001). Median standardized NICU hospital costs rose by approximately 20% over the study period, with notable inflections in early 2020 and 2021. CONCLUSIONS: Among US children's hospitals in the PHIS database, NICU admissions were increasingly complex and costly. These findings highlight the importance of ongoing monitoring of resource use and patient mix in specialized NICU settings.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7136080593",
       "doi": "10.1172/jci197346",
       "title": "Pathogen characteristics are key determinants of distinct host response phenotypes of sepsis",
@@ -3601,6 +3627,19 @@
       "is_oa": true,
       "oa_url": "https://www.nature.com/articles/s41746-026-02364-4_reference.pdf",
       "abstract": "Sepsis prediction models trained on ICU data often fail to generalize under external validation because of distribution shift. Prior studies have focused on direct model deployment or conventional transfer learning methods (e.g., fine-tuning), yet systematic exploration of alternative strategies remains limited. We quantify shifts across three harmonized adult ICU cohorts (HiRID, MIMIC-IV, eICU; 216,536 stays) and compare five deployment strategies: generalization, fine-tuning/retraining, target training, supervised domain adaptation (DA), and fusion-training, across multiple deep learning architectures, and four target-data regimes (none; small ≤ 8k; medium 8-32k; large ≥ 32k stays). Fine-tuning consistently underperforms, even though it has been the go-to method in literature. Retraining and fusion perform best in small and large target data regimes, while DA yields the most stable gains with medium target data, improving AUROC and normalized AUPRC over other methods. These results argue for moving beyond routine fine-tuning for sepsis prediction and selecting strategies by target-data availability and operational context.",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7133186549",
+      "doi": "10.1186/s12879-026-12960-0",
+      "title": "Risk factors for bloodstream infections and mortality in carbapenem-resistant versus susceptible Klebsiella pneumoniae: a six-year retrospective cohort study",
+      "journal": "BMC Infectious Diseases",
+      "impact_proxy": 5.05,
+      "authors": "Debao Li et al.",
+      "pub_date": "2026-03-02",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1186/s12879-026-12960-0",
+      "abstract": "BACKGROUND: Carbapenem-resistant Klebsiella pneumoniae (CRKP) is a critical global health threat, with rising resistance rates and high mortality in bloodstream infections (BSIs). In China, the prevalence of CRKP has increased, particularly in Henan Province, where resistance rates are among the highest. However, regional epidemiological data are limited. In the present study, CRKP-BSI and carbapenem-susceptible Klebsiella pneumoniae BSIs (CSKP-BSI) were investigated, resistance patterns were analyzed, and risk factors for CRKP-BSI and KP-BSI were evaluated. The primary objective was to identify the risk factors for CRKP-BSI, while the secondary objective was to determine the risk factors for in-hospital mortality among patients with KP-BSI. METHODS: The present study included patients with KP-BSI who were hospitalized in a tertiary hospital in Henan with 1,800 beds from January 1, 2019, to December 31, 2024. A retrospective analysis of patients with KP-BSI was conducted, and clinical data on patient demographics, comorbidities, and discharge outcomes were collected. Univariate and multivariate regression analyses were performed to identify independent risk factors for CRKP-BSI and in-hospital mortality rates associated with KP-BSI. RESULTS: A total of 414 patients with KP-BSI were included in the study, comprising 90 patients with CRKP-BSI and 324 patients with CSKP-BSI. The independent risk factors for CRKP-BSI included a history of intensive care unit (ICU) admission (OR = 10.49, p = 0.0002), hospital-acquired infection (OR = 9.34, P < 0.0001), hypertension (OR = 2.85, P = 0.0106), and surgery within 30 days prior to infection (OR = 5.88, P = 0.0002). The overall in-hospital mortality rate was 11.8%. The mortality rates of patients with CRKP-BSI and CSKP-BSI were 21.1% and 9.3%, respectively. The independent risk factors for in-hospital mortality due to KP-BSI were a history of ICU admission (OR = 6.03, P < 0.0001) and the presence of lower respiratory tract infections (OR = 2.44, P = 0.0103). CONCLUSIONS: In this comprehensive study, we identified several critical risk factors for CRKP-BSI, including ICU admission, healthcare-associated infection, hypertension, and recent surgical intervention. Moreover, ICU admission and lower respiratory tract infection were identified as independent predictors of in-hospital mortality in patients with KP-BSI. CLINICAL TRIAL NUMBER: Not applicable.",
       "ai_summary": ""
     },
     {
@@ -4160,6 +4199,19 @@
       "is_oa": false,
       "oa_url": "",
       "abstract": "",
+      "ai_summary": ""
+    },
+    {
+      "id": "https://openalex.org/W7128918000",
+      "doi": "10.1053/j.jvca.2026.02.017",
+      "title": "Enhanced Recovery After Cardiac Surgery: Society of Cardiovascular Anesthesiologists (SCA) and American Society of Anesthesiologists (ASA) Membership Survey",
+      "journal": "Journal of Cardiothoracic and Vascular Anesthesia",
+      "impact_proxy": 1.72,
+      "authors": "Alexander J. Gregory et al.",
+      "pub_date": "2026-02-14",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1053/j.jvca.2026.02.017",
+      "abstract": "OBJECTIVES: To assess the implementation rates within 2 society memberships of enhanced recovery elements for cardiac surgery. DESIGN: Survey on individual and institutional practice patterns of perioperative recommendations from the Enhanced Recovery After Surgery (ERAS) Cardiac Society. SETTING: International, multi-institutional; academic, public, and private. PARTICIPANTS: Members of the Society of Cardiovascular Anesthesiologists (SCA) and the American Society of Anesthesiologists (ASA). INTERVENTION: Anonymous electronic survey with 45 questions on 30 enhanced recovery elements. PRIMARY OUTCOME: Quantifying degrees of implementation of the ERAS recommendations into high (>70%), intermediate (25-69%), or low (<25%). MEASUREMENTS AND MAIN RESULTS: Data were summarized with descriptive statistics and margins of error. A total of 399 members responded (SCA, n = 138; ASA, n = 261). Reported rates of implementation vary between elements. Elements reported as highly implemented include limiting nil per os status, postoperative nausea and vomiting prevention, early extubation, and multimodal analgesia. Those reported as intermediate implementations include goal-directed therapy, regional analgesia, and prevention of acute kidney injury. Low implemented elements include the use of digital technology, prehabilitation, and standardized nutritional support. CONCLUSIONS: While a low response rate and other biases limit generalizable conclusions, the subset of SCA and ASA members who responded report implementing enhanced recovery elements heterogeneously. Complex, costly, transdisciplinary elements seem to be applied to a lesser degree. These results identify potential areas of perioperative care that could be candidates for further research, education, and advocacy.",
       "ai_summary": ""
     },
     {
@@ -5593,6 +5645,19 @@
       "ai_summary": ""
     },
     {
+      "id": "https://openalex.org/W7124445063",
+      "doi": "10.1155/bmri/9348199",
+      "title": "Biofilm Formation in Clinical Acinetobacter baumannii Is Influenced by Isolate Source and Is Inversely Correlated With Antibiotic Resistance",
+      "journal": "BioMed Research International",
+      "impact_proxy": 1.71,
+      "authors": "Qutaiba O. Ababneh et al.",
+      "pub_date": "2026-01-16",
+      "is_oa": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/bmri/9348199",
+      "abstract": "Acinetobacter baumannii is a troublesome bacterium that is highly prevalent in hospital settings, particularly in intensive care units (ICUs). Biofilm is one of the main virulence factors that makes A. baumannii a successful pathogen, enabling it to survive the harshest environments. This study aimed to corrolate the biofilm-forming capacity of clinical A. baumannii isolates with their antibiotic resistance phenotypes and isolation sources. A total of 327 clinical isolates originated from different hospitals, were recovered from diverse clinical specimens collected from patients admitted to the ICU and non-ICU wards. The isolates were characterized for their resistance phenotypes and biofilm formation capacities. Most A. baumannii isolates showed high resistance patterns against all examined antibiotics. Based on the resistance profiles, 81.2% and 12.3% of isolates were classified into extensively resistant (XDR) and multidrug-resistant (MDR), respectively. Moreover, the number of the ICU isolates exhibiting the XDR phenotype (86.7%) was higher than non-ICU XDR isolates (76.4%). The biofilm-forming capacity varied among the isolates, with most of the isolates forming either strong (44.3%) or weak biofilms (25.7%). Additionally, the fraction of ICU isolates with a strong capacity to form biofilms (60.7%, 91/150) was higher compared with the non-ICU isolates (30.5%, 54/177). We found a significantly higher tendency to form biofilms in isolates that are susceptible to 10 out of the 17 antibiotics (p = 0.014-0.002), including three carbapenems. In addition, a significant difference in the ability to form biofilms was revealed between the isolates originating from different hospitals and clinical specimens. Notably, a higher tendency to form biofilms was associated with susceptible strains isolated from blood (p = 0.024-0.04) and cerebrospinal fluid (p = 0.001-0.009). Our findings indicate that investigating the biofilm formation capacity of clinical A. baumannii strains could help identify patients requiring short or extended therapeutic treatments.",
+      "ai_summary": ""
+    },
+    {
       "id": "https://openalex.org/W7124595245",
       "doi": "10.1038/s41590-025-02390-6",
       "title": "Metabolic adaptations rewire CD4+ T cells in a subset-specific manner in human critical illness with and without sepsis",
@@ -6435,71 +6500,6 @@
       "is_oa": true,
       "oa_url": "https://doi.org/10.1177/23779608251410070",
       "abstract": "Introduction: Inadequate nursing management of critical area alarms negatively impacts patients' health and increases the risk of adverse outcomes. There is a lack of studies examining clinical alarm management-related knowledge and practices among Palestinian critical care nurses (CCN) in the West Bank. Objectives: This study aimed to assess CCNs' knowledge and practices regarding clinical alarm management and identify associated demographic factors among Palestinian CCNs in Southern West Bank hospitals. Methods: A cross-sectional study was conducted in critical care units of governmental and non-governmental hospitals in May 2024. A total of 155 nurses were recruited through convenience sampling. Data were collected using a self-administered questionnaire consisting of three sections: socio-demographic characteristics, knowledge of clinical alarms, and practices related to clinical alarm management. Data analysis was performed using SPSS. Results: Of the 155 nurses, 60.6% experienced a lack of alarm-related training. Only 16.1% of the participants demonstrated good knowledge and 35.5% had good practices. Nurses with Master`s degree or higher showed significantly better knowledge (p < 0.001). Younger, less-experienced, female, single nurses, who received alarm-related training, had better practices (p < 0.05). Conclusion: The critical gaps in nurses' knowledge and practices concerning clinical alarms demand immediate attention. Educational and training initiatives are essential for improving alarm management for enhancing patient safety.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7122514222",
-      "doi": "10.1155/nrp/4564347",
-      "title": "Critical Care Nurses’ Practices in Clinical Alarm Management: Barriers and Predictors From a Mixed‐Methods Study in the Southern West Bank, Palestine",
-      "journal": "Nursing Research and Practice",
-      "impact_proxy": 6.08,
-      "authors": "Fuad Farajalla et al.",
-      "pub_date": "2026-01-01",
-      "is_oa": true,
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/nrp/4564347",
-      "abstract": "Background: Clinical alarms serve as vital safety mechanisms in Critical Care Units (CCUs); however, alarm fatigue and ineffective management remain global safety concerns. Evidence from Palestine is scarce, where staffing shortages and limited resources may further affect alarm management practices. Aim: This study aimed to assess critical care nurses' practices regarding clinical alarm management, identify perceived barriers, and examine predictors influencing these practices in the southern West Bank, Palestine. Methods: A cross-sectional design was used, involving 146 critical care nurses who completed a structured questionnaire assessing alarm management practices and barriers, with two open-ended questions. Quantitative data were analyzed using SPSS for descriptive and inferential statistics, while qualitative responses were thematically analyzed. Results: The mean alarm-practice score was 3.56 out of 5. The majority of participating nurses had poor alarm management practices (65.8%). Female (β = 0.31, p < 0.001), alarm training (β = 0.22, p = 0.004), and younger age (β = -0.21, p = 0.025) significantly predicted better practices. Major barriers were inadequate staffing and frequent false alarms. Four themes emerged: alarm fatigue, workload issues, limited training/support, and environmental or technical obstacles. Conclusion: Alarm management practices among critical care nurses were below the expected standard. Addressing staffing limitations, strengthening training programs, and implementing supportive policies are essential to enhance alarm safety in Palestinian CCUs.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7117888466",
-      "doi": "10.1016/j.iccn.2025.104327",
-      "title": "Single-use vs. reusable products for six respiratory procedures in an intensive care unit: A retrospective evaluation of plastic waste implications",
-      "journal": "Intensive and Critical Care Nursing",
-      "impact_proxy": 4.61,
-      "authors": "Alberto Lucchini et al.",
-      "pub_date": "2026-01-01",
-      "is_oa": false,
-      "oa_url": "",
-      "abstract": "",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7126051166",
-      "doi": "10.1093/annalsats/aaoaf007",
-      "title": "A “PalliPulm” framework to improve palliative care education and practice in pulmonary–critical care medicine: an official American Thoracic Society Workshop Report",
-      "journal": "Annals of the American Thoracic Society",
-      "impact_proxy": 4.02,
-      "authors": "Anand S. Iyer et al.",
-      "pub_date": "2026-01-01",
-      "is_oa": true,
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13368820/pdf/aaoaf007.pdf",
-      "abstract": "Despite numerous calls to action, palliative care remains inadequately integrated into pulmonary-critical care medicine (PCCM) practice and is de-emphasized in PCCM education. Barriers to specialty palliative care demonstrate a clear need for efficient and effective primary palliative care delivered by PCCM clinicians with advanced training. This American Thoracic Society Workshop Report builds on our policy statement on the proactive integration of palliative care in serious respiratory illness with 2 goals: (1) Develop a scalable \"PalliPulm\" framework to improve palliative care education and practice in PCCM and (2) inform palliative care-focused education and training programs in PCCM to guide future initiatives. We convened an interdisciplinary and interprofessional group of experts between May 2024 and February 2025 over 4 phases: (1) hybrid workshop; (2) virtual breakout groups; (3) nominal group technique and rapid qualitative analysis; and (4) workshop report development. We identified core primary palliative care skills that PCCM trainees and clinicians should obtain and prioritized the most essential skills-that is, symptom management, serious illness communication, and caregiver support in ambulatory settings and serious illness communication, symptom management, palliative care fundamentals, and end of life care in inpatient settings. We describe pragmatic ways to integrate palliative care into PCCM education and offer advanced educational resources. We provide recommendations for framing palliative care to patients and caregivers, illustrate ways to deliver culturally appropriate palliative care, and offer a path for the future of PalliPulm. This report guides PCCM leaders, trainees, and clinicians to establish scalable PalliPulm educational and practice initiatives and improve its integration into practice.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7119468988",
-      "doi": "10.1111/nicc.70302",
-      "title": "A Real‐Time Prospective Evaluation of the Prognostic Accuracy of SIRS, MEWS, NEWS2 and qSOFA in Predicting ICU Admission and Mortality in an Emergency Department: Implications for Nursing Practice",
-      "journal": "Nursing in Critical Care",
-      "impact_proxy": 3.73,
-      "authors": "Dimitrios Xythalis et al.",
-      "pub_date": "2026-01-01",
-      "is_oa": true,
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/nicc.70302",
-      "abstract": "BACKGROUND: Early identification of emergency department (ED) patients with suspected infection who are at risk for adverse outcomes is a core nursing responsibility during triage and early observation. Scoring systems vary in sensitivity and specificity, with limited prospective, real-time comparisons in Greek EDs. AIM: To compare the prognostic accuracy of SIRS, MEWS, NEWS2 and qSOFA for predicting prolonged ICU stay (≥ 3 days) and 28-day in-hospital mortality and to assess performance across clinically relevant subgroups that shape nursing decision-making. STUDY DESIGN: Prospective observational study in the ED of a public general hospital in Athens, Greece. Consecutive adults (≥ 18 years) with suspected infection were enrolled. Scores were calculated in real time at triage by trained ED nurses using only presentation data. Primary outcomes were ICU stay ≥ 3 days and 28-day in-hospital mortality. Discrimination was assessed by AUROC (95% CI) with DeLong pairwise comparisons; prespecified subgroups included age (≥ 65 years), comorbidities, and COPD. RESULTS: Five hundred and thirty patients who met the inclusion criteria were analysed (mean age 63.7 ± 18.5 years; 53.96% female). For predicting ICU ≥ 3 days, NEWS2 demonstrated the highest sensitivity, NPV and AUROC (0.72) with no significant differences compared to MEWS or qSOFA, but better than SIRS (p = 0.001). For 28-day in-hospital mortality, qSOFA and NEWS2 achieved the highest AUROC (0.79 and 0.77, respectively), both significantly outperforming SIRS and MEWS. NEWS2 maintained the highest sensitivity and NPV, whereas qSOFA showed the highest specificity and PPV. In subgroup analyses, comorbid patients exhibited elevated risk even with negative NEWS2/MEWS; qSOFA-positive younger patients (< 65) had higher ICU admission; COPD was associated with higher mortality in qSOFA-negative and MEWS-negative strata. CONCLUSIONS: NEWS2 and qSOFA outperformed SIRS and MEWS. NEWS2 is well suited for ruling out risk (very high sensitivity/NPV), whereas qSOFA provides more specific identification of high-risk patients. RELEVANCE TO CLINICAL PRACTICE: NEWS2 can help nurses quickly rule out high-risk infection cases, whereas qSOFA highlights patients most likely to need urgent escalation or ICU care. Using both scores together supports faster triage decisions and better allocation of monitoring and critical care resources.",
-      "ai_summary": ""
-    },
-    {
-      "id": "https://openalex.org/W7133624117",
-      "doi": "10.1515/biol-2025-1285",
-      "title": "The Th17/Treg axis: a key to understanding and treating autoimmune disorders",
-      "journal": "Open Life Sciences",
-      "impact_proxy": 3.07,
-      "authors": "Xi Xie et al.",
-      "pub_date": "2026-01-01",
-      "is_oa": true,
-      "oa_url": "https://www.degruyterbrill.com/document/doi/10.1515/biol-2025-1285/pdf",
-      "abstract": "In autoimmune rheumatic diseases (ARDs), T cells mistakenly attack the body's own joints, skin, blood vessels, and other tissues, leading to chronic inflammation and tissue damage. Among these, the immune balance between T helper 17 lymphocytes (Th17) and regulatory T lymphocytes (Treg) is a foundation for maintaining normal immune function in the human body. An immune imbalance between Th17 and Treg cells is one of the key pathogenic mechanisms in ARDs. The percentages of Th17 and Treg cells can serve as important indicators for the severity of autoimmune diseases and treatment response. Therefore, by studying the origin and function of Th17 and Treg cells as well as the cytokine microenvironment that regulates their differentiation, we aim to modulate the immune state by restoring cellular balance. This approach is particularly relevant in ARDs such as rheumatoid arthritis, Sjögren's syndrome, systemic lupus erythematosus, scleroderma, and ankylosing spondylitis. It also summarizes the current clinical application of disease-modifying anti-rheumatic drugs in regulating the balance between Th17 and Treg cells, with the aim of providing guidance for clinical practice.",
       "ai_summary": ""
     }
   ]
